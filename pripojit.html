@@ -72,7 +72,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 @media (max-width:1180px){
   .listaVnutro{grid-template-columns:auto 1fr auto;grid-template-areas:"znacka jazyk cta" "nav nav nav";row-gap:2px}
   .jazyk-menu{justify-self:end}
-  .lista nav{justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin:0 -12px;padding:0 12px 8px}
+  .lista nav{justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin:0 -12px;padding:0 12px 8px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent)}
+  .lista nav a:last-child{margin-right:32px}
   .lista nav::-webkit-scrollbar{display:none}
 }
 @media (max-width:767px){.listaVnutro{padding:0 16px;column-gap:12px}.listaCta{padding:10px 14px;font-size:15px}}
@@ -193,8 +194,8 @@ details.novinky ul{margin:0;padding:0 24px 20px 44px}
 .pata p{color:var(--inkSoft);font-size:15px;margin:12px 0 0;max-width:36ch}
 .pata h3{font-size:15px;margin:4px 0 12px;color:var(--ink)}
 .pata ul{list-style:none;padding:0;margin:0}
-.pata li{margin:0 0 8px}
-.pata a{color:var(--inkSoft);text-decoration:none;font-size:15px}
+.pata li{margin:0 0 4px}
+.pata a{color:var(--inkSoft);text-decoration:none;font-size:15px;display:inline-block;padding:4px 0}
 .pata a:hover{color:var(--ink);text-decoration:underline}
 .pataDrobne{grid-column:1/-1;border-top:1px solid var(--line);padding-top:20px;font-size:13px;color:var(--inkSoft)}
 .pataDrobne a{font-size:13px}
@@ -443,56 +444,64 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
 .obchod.ios{background:#14213D;color:#fff}
 .kod-box{font-family:'Baloo 2',sans-serif;font-size:40px;letter-spacing:4px;text-align:center;background:#FFC400;border:3px solid #14213D;border-radius:18px;padding:18px;margin:12px 0;box-shadow:5px 5px 0 #14213D}
 .otvorit{display:block;text-align:center;padding:14px;border:3px solid #14213D;border-radius:14px;background:#C93C0A;color:#fff;font-weight:800;text-decoration:none;box-shadow:4px 4px 0 #14213D;margin-top:8px}
+.otvorit[hidden],.kopirovat[hidden],[data-zariadenie][hidden],[data-pozvanka][hidden]{display:none}
 .kopirovat{display:block;width:100%;margin-top:10px;padding:10px;border:2px solid #14213D;border-radius:12px;background:#fff;font:inherit;font-weight:800;cursor:pointer}
-</style><div class="card"><h2>Family invitation</h2>
+</style><div class="card"><h2 data-pozvanka>Family invitation</h2><h2 data-zariadenie hidden>Connect a child’s device</h2>
   <p class="kod-stitok"><strong>Your code</strong></p>
   <div class="kod-box" data-kod></div>
   <button class="kopirovat" type="button" data-kopirovat data-hotovo="Copied ✓">Copy code</button>
   <p class="bez-kodu" hidden>The link has no code. Ask the parent to send it again.</p>
   <a class="otvorit" data-otvorit href="#">I have the app, open with code</a>
-  <ol><li>Install the PointJar app (links below).</li><li>Sign in with Google or Apple.</li><li>Enter the code. Valid 7 days, single use.</li></ol><div class="obchody"><a class="obchod ios" href="https://apps.apple.com/app/id6806119044"> App Store (iPhone, iPad)</a><a class="obchod" data-play href="https://play.google.com/store/apps/details?id=com.pointjar.app&amp;referrer=utm_source%3Dpozvanka%26utm_campaign%3Dpripojit">▶ Google Play (Android)</a></div></div></div>
+  <ol data-pozvanka><li>Install the PointJar app (links below).</li><li>Sign in with Google or Apple.</li><li>Enter the code. Valid 7 days, single use.</li></ol>
+  <ol data-zariadenie hidden><li>Install the PointJar app (links below).</li><li>Open it and tap “My child”. No account or e-mail needed.</li><li>Enter the code (if it is not filled in). Valid 15 minutes, then ask the parent for a new one.</li></ol><div class="obchody"><a class="obchod ios" href="https://apps.apple.com/app/id6806119044"> App Store (iPhone, iPad)</a><a class="obchod" data-play href="https://play.google.com/store/apps/details?id=com.pointjar.app&amp;referrer=utm_source%3Dpozvanka%26utm_campaign%3Dpripojit">▶ Google Play (Android)</a></div></div></div>
 <div data-lang="sk"><style>
 .obchody{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
 .obchod{display:inline-block;padding:12px 20px;border:3px solid #14213D;border-radius:14px;background:#fff;color:#14213D;font-weight:800;text-decoration:none;box-shadow:4px 4px 0 #14213D}
 .obchod.ios{background:#14213D;color:#fff}
 .kod-box{font-family:'Baloo 2',sans-serif;font-size:40px;letter-spacing:4px;text-align:center;background:#FFC400;border:3px solid #14213D;border-radius:18px;padding:18px;margin:12px 0;box-shadow:5px 5px 0 #14213D}
 .otvorit{display:block;text-align:center;padding:14px;border:3px solid #14213D;border-radius:14px;background:#C93C0A;color:#fff;font-weight:800;text-decoration:none;box-shadow:4px 4px 0 #14213D;margin-top:8px}
+.otvorit[hidden],.kopirovat[hidden],[data-zariadenie][hidden],[data-pozvanka][hidden]{display:none}
 .kopirovat{display:block;width:100%;margin-top:10px;padding:10px;border:2px solid #14213D;border-radius:12px;background:#fff;font:inherit;font-weight:800;cursor:pointer}
-</style><div class="card"><h2>Pozvánka do rodiny</h2>
+</style><div class="card"><h2 data-pozvanka>Pozvánka do rodiny</h2><h2 data-zariadenie hidden>Pripojenie zariadenia dieťaťa</h2>
   <p class="kod-stitok"><strong>Tvoj kód</strong></p>
   <div class="kod-box" data-kod></div>
   <button class="kopirovat" type="button" data-kopirovat data-hotovo="Skopírované ✓">Kopírovať kód</button>
   <p class="bez-kodu" hidden>V odkaze chýba kód. Popros rodiča, nech ti ho pošle znova.</p>
   <a class="otvorit" data-otvorit href="#">Mám appku, otvoriť s kódom</a>
-  <ol><li>Nainštaluj appku PointJar (odkazy nižšie).</li><li>Prihlás sa cez Google alebo Apple.</li><li>Zadaj kód. Platí 7 dní a dá sa použiť raz.</li></ol><div class="obchody"><a class="obchod ios" href="https://apps.apple.com/app/id6806119044"> App Store (iPhone, iPad)</a><a class="obchod" data-play href="https://play.google.com/store/apps/details?id=com.pointjar.app&amp;referrer=utm_source%3Dpozvanka%26utm_campaign%3Dpripojit">▶ Google Play (Android)</a></div></div></div>
+  <ol data-pozvanka><li>Nainštaluj appku PointJar (odkazy nižšie).</li><li>Prihlás sa cez Google alebo Apple.</li><li>Zadaj kód. Platí 7 dní a dá sa použiť raz.</li></ol>
+  <ol data-zariadenie hidden><li>Nainštaluj appku PointJar (odkazy nižšie).</li><li>Otvor ju a ťukni na „Moje dieťa“. Konto ani e-mail netreba.</li><li>Zadaj kód (ak sa nevyplní sám). Platí 15 minút, potom popros rodiča o nový.</li></ol><div class="obchody"><a class="obchod ios" href="https://apps.apple.com/app/id6806119044"> App Store (iPhone, iPad)</a><a class="obchod" data-play href="https://play.google.com/store/apps/details?id=com.pointjar.app&amp;referrer=utm_source%3Dpozvanka%26utm_campaign%3Dpripojit">▶ Google Play (Android)</a></div></div></div>
 <div data-lang="cs"><style>
 .obchody{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
 .obchod{display:inline-block;padding:12px 20px;border:3px solid #14213D;border-radius:14px;background:#fff;color:#14213D;font-weight:800;text-decoration:none;box-shadow:4px 4px 0 #14213D}
 .obchod.ios{background:#14213D;color:#fff}
 .kod-box{font-family:'Baloo 2',sans-serif;font-size:40px;letter-spacing:4px;text-align:center;background:#FFC400;border:3px solid #14213D;border-radius:18px;padding:18px;margin:12px 0;box-shadow:5px 5px 0 #14213D}
 .otvorit{display:block;text-align:center;padding:14px;border:3px solid #14213D;border-radius:14px;background:#C93C0A;color:#fff;font-weight:800;text-decoration:none;box-shadow:4px 4px 0 #14213D;margin-top:8px}
+.otvorit[hidden],.kopirovat[hidden],[data-zariadenie][hidden],[data-pozvanka][hidden]{display:none}
 .kopirovat{display:block;width:100%;margin-top:10px;padding:10px;border:2px solid #14213D;border-radius:12px;background:#fff;font:inherit;font-weight:800;cursor:pointer}
-</style><div class="card"><h2>Pozvánka do rodiny</h2>
+</style><div class="card"><h2 data-pozvanka>Pozvánka do rodiny</h2><h2 data-zariadenie hidden>Připojení zařízení dítěte</h2>
   <p class="kod-stitok"><strong>Tvůj kód</strong></p>
   <div class="kod-box" data-kod></div>
   <button class="kopirovat" type="button" data-kopirovat data-hotovo="Zkopírováno ✓">Kopírovat kód</button>
   <p class="bez-kodu" hidden>V odkazu chybí kód. Popros rodiče, ať ti ho pošle znovu.</p>
   <a class="otvorit" data-otvorit href="#">Mám appku, otevřít s kódem</a>
-  <ol><li>Nainstaluj appku PointJar (odkazy níže).</li><li>Přihlas se přes Google nebo Apple.</li><li>Zadej kód. Platí 7 dní a dá se použít jednou.</li></ol><div class="obchody"><a class="obchod ios" href="https://apps.apple.com/app/id6806119044"> App Store (iPhone, iPad)</a><a class="obchod" data-play href="https://play.google.com/store/apps/details?id=com.pointjar.app&amp;referrer=utm_source%3Dpozvanka%26utm_campaign%3Dpripojit">▶ Google Play (Android)</a></div></div></div>
+  <ol data-pozvanka><li>Nainstaluj appku PointJar (odkazy níže).</li><li>Přihlas se přes Google nebo Apple.</li><li>Zadej kód. Platí 7 dní a dá se použít jednou.</li></ol>
+  <ol data-zariadenie hidden><li>Nainstaluj appku PointJar (odkazy níže).</li><li>Otevři ji a ťukni na „Moje dítě“. Účet ani e-mail není potřeba.</li><li>Zadej kód (pokud se nevyplní sám). Platí 15 minut, pak popros rodiče o nový.</li></ol><div class="obchody"><a class="obchod ios" href="https://apps.apple.com/app/id6806119044"> App Store (iPhone, iPad)</a><a class="obchod" data-play href="https://play.google.com/store/apps/details?id=com.pointjar.app&amp;referrer=utm_source%3Dpozvanka%26utm_campaign%3Dpripojit">▶ Google Play (Android)</a></div></div></div>
 <div data-lang="de"><style>
 .obchody{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
 .obchod{display:inline-block;padding:12px 20px;border:3px solid #14213D;border-radius:14px;background:#fff;color:#14213D;font-weight:800;text-decoration:none;box-shadow:4px 4px 0 #14213D}
 .obchod.ios{background:#14213D;color:#fff}
 .kod-box{font-family:'Baloo 2',sans-serif;font-size:40px;letter-spacing:4px;text-align:center;background:#FFC400;border:3px solid #14213D;border-radius:18px;padding:18px;margin:12px 0;box-shadow:5px 5px 0 #14213D}
 .otvorit{display:block;text-align:center;padding:14px;border:3px solid #14213D;border-radius:14px;background:#C93C0A;color:#fff;font-weight:800;text-decoration:none;box-shadow:4px 4px 0 #14213D;margin-top:8px}
+.otvorit[hidden],.kopirovat[hidden],[data-zariadenie][hidden],[data-pozvanka][hidden]{display:none}
 .kopirovat{display:block;width:100%;margin-top:10px;padding:10px;border:2px solid #14213D;border-radius:12px;background:#fff;font:inherit;font-weight:800;cursor:pointer}
-</style><div class="card"><h2>Einladung in die Familie</h2>
+</style><div class="card"><h2 data-pozvanka>Einladung in die Familie</h2><h2 data-zariadenie hidden>Gerät des Kindes verbinden</h2>
   <p class="kod-stitok"><strong>Dein Code</strong></p>
   <div class="kod-box" data-kod></div>
   <button class="kopirovat" type="button" data-kopirovat data-hotovo="Kopiert ✓">Code kopieren</button>
   <p class="bez-kodu" hidden>Im Link fehlt der Code. Bitte den Elternteil, ihn erneut zu senden.</p>
   <a class="otvorit" data-otvorit href="#">App vorhanden, mit Code öffnen</a>
-  <ol><li>Installiere die PointJar-App (Links unten).</li><li>Melde dich mit Google oder Apple an.</li><li>Gib den Code ein. 7 Tage gültig, einmal verwendbar.</li></ol><div class="obchody"><a class="obchod ios" href="https://apps.apple.com/app/id6806119044"> App Store (iPhone, iPad)</a><a class="obchod" data-play href="https://play.google.com/store/apps/details?id=com.pointjar.app&amp;referrer=utm_source%3Dpozvanka%26utm_campaign%3Dpripojit">▶ Google Play (Android)</a></div></div></div>
+  <ol data-pozvanka><li>Installiere die PointJar-App (Links unten).</li><li>Melde dich mit Google oder Apple an.</li><li>Gib den Code ein. 7 Tage gültig, einmal verwendbar.</li></ol>
+  <ol data-zariadenie hidden><li>Installiere die PointJar-App (Links unten).</li><li>Öffne sie und tippe auf „Mein Kind“. Kein Konto und keine E-Mail nötig.</li><li>Gib den Code ein (falls er nicht schon drinsteht). 15 Minuten gültig, danach bitte den Elternteil um einen neuen.</li></ol><div class="obchody"><a class="obchod ios" href="https://apps.apple.com/app/id6806119044"> App Store (iPhone, iPad)</a><a class="obchod" data-play href="https://play.google.com/store/apps/details?id=com.pointjar.app&amp;referrer=utm_source%3Dpozvanka%26utm_campaign%3Dpripojit">▶ Google Play (Android)</a></div></div></div>
 </main>
 <footer class="pata">
   <div class="pataVnutro" data-lang="en">
@@ -746,6 +755,7 @@ if(ciel){document.querySelectorAll('[data-obchod-podla-telefonu]').forEach(funct
 var pekny=kod.length===8?kod.slice(0,4)+'-'+kod.slice(4):kod;
 document.querySelectorAll('[data-kod]').forEach(function(e){e.textContent=pekny||'—'});
 if(!kod){document.querySelectorAll('.bez-kodu').forEach(function(e){e.hidden=false});document.querySelectorAll('[data-otvorit],[data-kopirovat]').forEach(function(e){e.hidden=true});return;}
+if(kod.length===6){document.querySelectorAll('[data-pozvanka]').forEach(function(e){e.hidden=true});document.querySelectorAll('[data-zariadenie]').forEach(function(e){e.hidden=false});}
 var deep='pointjar://pripojit?kod='+kod;
 // kód aj cez inštaláciu z Play: appka si ho po prvom spustení prečíta z referrera (lib/instalacia.ts)
 if(kod.length===6||kod.length===8){var play='https://play.google.com/store/apps/details?id=com.pointjar.app&referrer='+encodeURIComponent('utm_source=pozvanka&utm_campaign=pripojit&kod='+kod);document.querySelectorAll('[data-play]').forEach(function(a){a.href=play});}
