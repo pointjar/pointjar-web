@@ -422,12 +422,18 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
     <div class="card hero">
       <img class="odhl-dzban" src="assets/ikona-72.png" width="72" height="72" alt="">
       <h2>Done, you are unsubscribed</h2>
-      <p>We will not send you PointJar tips by e-mail any more.</p>
+      <p data-k="tipy">We will not send you PointJar tips by e-mail any more.</p>
+      <p data-k="suhrn" hidden>We will not send you the weekly summary by e-mail any more. Notifications in the app stay on.</p>
+      <p data-k="clenovia" hidden>We will not e-mail you about new family members any more. Notifications in the app stay on.</p>
     </div>
     <div class="card">
-      <h2>What changed</h2>
-      <ul><li>Tips after the first week, month and two months will no longer arrive.</li><li>Service notices (for example about account security) may still arrive.</li><li>The app, your family and the points stay exactly as they were.</li></ul>
+      <div data-k="tipy">
+        <h2>What changed</h2>
+        <ul><li>Tips after the first week, month and two months will no longer arrive.</li><li>Service notices (for example about account security) may still arrive.</li><li>The app, your family and the points stay exactly as they were.</li></ul>
+      </div>
       <a class="tlacidlo" href="./">Back to PointJar</a>
+      <button class="tlacidlo odhl-druhe" type="button" data-vsetky hidden>Unsubscribe from all e-mails</button>
+      <p class="odhl-hotovo" data-vsetky-hotovo hidden>Done, you are unsubscribed from all e-mails.</p>
       <div class="odhl-omyl" data-omyl hidden>
         <div data-spat-uvod>
           <p>Was that a mistake?</p>
@@ -471,12 +477,18 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
     <div class="card hero">
       <img class="odhl-dzban" src="assets/ikona-72.png" width="72" height="72" alt="">
       <h2>Hotovo, odhlásené</h2>
-      <p>E-maily s tipmi z PointJar ti už posielať nebudeme.</p>
+      <p data-k="tipy">E-maily s tipmi z PointJar ti už posielať nebudeme.</p>
+      <p data-k="suhrn" hidden>Týždenný súhrn e-mailom ti už posielať nebudeme. Pushky v appke ostávajú.</p>
+      <p data-k="clenovia" hidden>E-maily o nových členoch rodiny ti už posielať nebudeme. Pushky v appke ostávajú.</p>
     </div>
     <div class="card">
-      <h2>Čo sa zmenilo</h2>
-      <ul><li>Tipy po prvom týždni, mesiaci a dvoch mesiacoch už neprídu.</li><li>Servisné oznamy (napríklad o bezpečnosti konta) môžu prísť aj naďalej.</li><li>Appka, rodina a body ostávajú presne tak, ako boli.</li></ul>
+      <div data-k="tipy">
+        <h2>Čo sa zmenilo</h2>
+        <ul><li>Tipy po prvom týždni, mesiaci a dvoch mesiacoch už neprídu.</li><li>Servisné oznamy (napríklad o bezpečnosti konta) môžu prísť aj naďalej.</li><li>Appka, rodina a body ostávajú presne tak, ako boli.</li></ul>
+      </div>
       <a class="tlacidlo" href="./">Späť na PointJar</a>
+      <button class="tlacidlo odhl-druhe" type="button" data-vsetky hidden>Odhlásiť všetky e-maily</button>
+      <p class="odhl-hotovo" data-vsetky-hotovo hidden>Hotovo, odhlásili sme ťa zo všetkých e-mailov.</p>
       <div class="odhl-omyl" data-omyl hidden>
         <div data-spat-uvod>
           <p>Bol to omyl?</p>
@@ -520,12 +532,18 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
     <div class="card hero">
       <img class="odhl-dzban" src="assets/ikona-72.png" width="72" height="72" alt="">
       <h2>Hotovo, odhlášeno</h2>
-      <p>E-maily s tipy z PointJar ti už posílat nebudeme.</p>
+      <p data-k="tipy">E-maily s tipy z PointJar ti už posílat nebudeme.</p>
+      <p data-k="suhrn" hidden>Týdenní souhrn e-mailem ti už posílat nebudeme. Notifikace v appce zůstávají.</p>
+      <p data-k="clenovia" hidden>E-maily o nových členech rodiny ti už posílat nebudeme. Notifikace v appce zůstávají.</p>
     </div>
     <div class="card">
-      <h2>Co se změnilo</h2>
-      <ul><li>Tipy po prvním týdnu, měsíci a dvou měsících už nepřijdou.</li><li>Servisní oznámení (například o bezpečnosti účtu) mohou přijít i nadále.</li><li>Aplikace, rodina a body zůstávají přesně tak, jak byly.</li></ul>
+      <div data-k="tipy">
+        <h2>Co se změnilo</h2>
+        <ul><li>Tipy po prvním týdnu, měsíci a dvou měsících už nepřijdou.</li><li>Servisní oznámení (například o bezpečnosti účtu) mohou přijít i nadále.</li><li>Aplikace, rodina a body zůstávají přesně tak, jak byly.</li></ul>
+      </div>
       <a class="tlacidlo" href="./">Zpět na PointJar</a>
+      <button class="tlacidlo odhl-druhe" type="button" data-vsetky hidden>Odhlásit všechny e-maily</button>
+      <p class="odhl-hotovo" data-vsetky-hotovo hidden>Hotovo, odhlásili jsme tě ze všech e-mailů.</p>
       <div class="odhl-omyl" data-omyl hidden>
         <div data-spat-uvod>
           <p>Byl to omyl?</p>
@@ -569,12 +587,18 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
     <div class="card hero">
       <img class="odhl-dzban" src="assets/ikona-72.png" width="72" height="72" alt="">
       <h2>Erledigt, abgemeldet</h2>
-      <p>Wir schicken dir keine PointJar-Tipps per E-Mail mehr.</p>
+      <p data-k="tipy">Wir schicken dir keine PointJar-Tipps per E-Mail mehr.</p>
+      <p data-k="suhrn" hidden>Die Wochenzusammenfassung per E-Mail schicken wir dir nicht mehr. Mitteilungen in der App bleiben.</p>
+      <p data-k="clenovia" hidden>E-Mails über neue Familienmitglieder schicken wir dir nicht mehr. Mitteilungen in der App bleiben.</p>
     </div>
     <div class="card">
-      <h2>Was sich ändert</h2>
-      <ul><li>Tipps nach der ersten Woche, dem ersten Monat und zwei Monaten kommen nicht mehr.</li><li>Servicehinweise (z. B. zur Kontosicherheit) können weiterhin kommen.</li><li>App, Familie und Punkte bleiben genau so, wie sie waren.</li></ul>
+      <div data-k="tipy">
+        <h2>Was sich ändert</h2>
+        <ul><li>Tipps nach der ersten Woche, dem ersten Monat und zwei Monaten kommen nicht mehr.</li><li>Servicehinweise (z. B. zur Kontosicherheit) können weiterhin kommen.</li><li>App, Familie und Punkte bleiben genau so, wie sie waren.</li></ul>
+      </div>
       <a class="tlacidlo" href="./">Zurück zu PointJar</a>
+      <button class="tlacidlo odhl-druhe" type="button" data-vsetky hidden>Von allen E-Mails abmelden</button>
+      <p class="odhl-hotovo" data-vsetky-hotovo hidden>Erledigt, du bist von allen E-Mails abgemeldet.</p>
       <div class="odhl-omyl" data-omyl hidden>
         <div data-spat-uvod>
           <p>War das ein Versehen?</p>
@@ -856,7 +880,10 @@ if(ciel){document.querySelectorAll('[data-obchod-podla-telefonu]').forEach(funct
 var stav=new URLSearchParams(location.search).get('stav');
 if(['ok','zle','chyba'].indexOf(stav)<0)stav='zle';
 document.querySelectorAll('[data-stav]').forEach(function(e){e.hidden=e.dataset.stav!==stav});
-var m=/^#t=([0-9a-f-]{36}\.[0-9a-f]{32})$/i.exec(location.hash);
+var k=new URLSearchParams(location.search).get('k');
+if(['tipy','suhrn','clenovia'].indexOf(k)<0)k='tipy';
+document.querySelectorAll('[data-k]').forEach(function(e){e.hidden=e.dataset.k!==k});
+var m=/^#t=([0-9a-f-]{36}(?:\.(?:suhrn|clenovia))?\.[0-9a-f]{32})$/i.exec(location.hash);
 if(!m||stav!=='ok')return;
 var token=m[1];
 // Token z adresy hneď preč: pri zdieľaní/záložke nech v nej neostane.
@@ -868,6 +895,12 @@ function ukaz(c){
 }
 document.querySelectorAll('[data-omyl]').forEach(function(e){e.hidden=false});
 var bezi=false;
+document.querySelectorAll('[data-vsetky]').forEach(function(b){b.hidden=false;b.addEventListener('click',function(){
+  if(bezi)return;bezi=true;b.disabled=true;
+  fetch('https://bfrfsqorgjvesjwftuzi.supabase.co/functions/v1/zivotny-cyklus-email?vsetky=1',{method:'POST',body:token})
+    .then(function(r){if(!r.ok)throw r;b.hidden=true;document.querySelectorAll('[data-vsetky-hotovo]').forEach(function(e){e.hidden=false});document.querySelectorAll('[data-omyl]').forEach(function(e){e.hidden=true});bezi=false})
+    .catch(function(){bezi=false;b.disabled=false;ukaz('zle')});
+})});
 document.querySelectorAll('[data-spat]').forEach(function(b){b.addEventListener('click',function(){
   if(bezi)return;bezi=true;ukaz('pracujem');
   // Telo ako text/plain = jednoduchá požiadavka bez CORS preflightu.
