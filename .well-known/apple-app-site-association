@@ -13,6 +13,10 @@
           {
             "/": "/pripojit",
             "comment": "pozvánka kódom"
+          },
+          {
+            "/": "/otvor",
+            "comment": "tlačidlá z e-mailov (K-E1)"
           }
         ]
       }
