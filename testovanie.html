@@ -1,26 +1,33 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-jazyk="en" data-subor="testovanie.html">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
+<script>(function(){var p=['en','sk','cs','de'],q=new URLSearchParams(location.search),u=q.get('lang'),k=null;if(p.indexOf(u)>-1){k=u;try{localStorage.setItem('pointjar.web.jazyk',u)}catch(e){}}if(!k){try{k=localStorage.getItem('pointjar.web.jazyk')}catch(e){}}if(p.indexOf(k)<0)k=(navigator.language||'en').slice(0,2);if(k&&k!=='en'&&p.indexOf(k)>-1){q.delete('lang');var s=q.toString();location.replace((k==='en'?'/':'/'+k+'/')+'testovanie.html'+(s?'?'+s:'')+location.hash)}})()</script>
 <title>PointJar — Test the app</title>
 <meta name="description" content="Get new PointJar versions a few days early: join the open test on Google Play, or ask for a TestFlight invitation on iPhone and iPad.">
 <link rel="canonical" href="https://pointjar.app/testovanie.html">
+<link rel="alternate" hreflang="en" href="https://pointjar.app/testovanie.html">
+<link rel="alternate" hreflang="sk" href="https://pointjar.app/sk/testovanie.html">
+<link rel="alternate" hreflang="cs" href="https://pointjar.app/cs/testovanie.html">
+<link rel="alternate" hreflang="de" href="https://pointjar.app/de/testovanie.html">
+<link rel="alternate" hreflang="x-default" href="https://pointjar.app/testovanie.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PointJar">
 <meta property="og:title" content="PointJar — Test the app">
 <meta property="og:description" content="Get new PointJar versions a few days early: join the open test on Google Play, or ask for a TestFlight invitation on iPhone and iPad.">
 <meta property="og:url" content="https://pointjar.app/testovanie.html">
+<meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://pointjar.app/assets/nahlad.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/ikona.png">
-<link rel="preload" href="assets/fonts/baloo-2-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/nunito-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
-<style>@font-face{font-family:'Baloo 2';font-style:normal;font-weight:600 800;font-display:swap;src:url(assets/fonts/baloo-2-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'Baloo 2';font-style:normal;font-weight:600 800;font-display:swap;src:url(assets/fonts/baloo-2-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-@font-face{font-family:'Nunito';font-style:normal;font-weight:600 800;font-display:swap;src:url(assets/fonts/nunito-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'Nunito';font-style:normal;font-weight:600 800;font-display:swap;src:url(assets/fonts/nunito-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+<link rel="icon" href="/assets/ikona.png">
+<link rel="preload" href="/assets/fonts/baloo-2-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/nunito-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Baloo 2';font-style:normal;font-weight:600 800;font-display:swap;src:url(/assets/fonts/baloo-2-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Baloo 2';font-style:normal;font-weight:600 800;font-display:swap;src:url(/assets/fonts/baloo-2-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:600 800;font-display:swap;src:url(/assets/fonts/nunito-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:600 800;font-display:swap;src:url(/assets/fonts/nunito-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 *{box-sizing:border-box}
 /* Vzhľad „Džbán sa plní" (návrh A, 1. 10. 2026): kobaltová + slnečná žltá, Baloo 2
    na nadpisy a čísla, Nunito na text, svetlý aj tmavý režim podľa systému.
@@ -382,7 +389,7 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
 </head>
 <body>
 <header class="lista"><div class="listaVnutro">
-  <a class="znacka" href="./"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
+  <a class="znacka" href="/"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
 <clipPath id="lista"><rect x="12.5" y="18.5" width="27" height="38" rx="6.5"></rect></clipPath>
 <rect x="12.5" y="34" width="27" height="26" fill="#FF5A1F" clip-path="url(#lista)"></rect>
 <rect x="11" y="17" width="30" height="41" rx="8" stroke="currentColor" stroke-width="3.5"></rect>
@@ -390,55 +397,31 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
 <rect x="12" y="7" width="28" height="4.4" rx="2.2" fill="currentColor"></rect>
 <rect x="16.5" y="13.2" width="19" height="3" rx="1.5" fill="currentColor"></rect>
 </svg><span>PointJar</span></a>
-  <nav data-lang="en" aria-label="Main menu">
-      <a href="./">Home</a>
-      <a href="./pribeh.html">Our story</a>
-      <a href="./podpora.html">Guide</a>
-      <a href="./testovanie.html" aria-current="page">Test the app</a>
-      <a href="./podpor.html">Support the project</a>
-      <a href="./kontakt.html">Contact</a>
-    </nav>
-  <nav data-lang="sk" aria-label="Hlavné menu">
-      <a href="./">Domov</a>
-      <a href="./pribeh.html">Príbeh</a>
-      <a href="./podpora.html">Návod</a>
-      <a href="./testovanie.html" aria-current="page">Testovanie</a>
-      <a href="./podpor.html">Podporiť projekt</a>
-      <a href="./kontakt.html">Kontakt</a>
-    </nav>
-  <nav data-lang="cs" aria-label="Hlavní menu">
-      <a href="./">Domů</a>
-      <a href="./pribeh.html">Příběh</a>
-      <a href="./podpora.html">Návod</a>
-      <a href="./testovanie.html" aria-current="page">Testování</a>
-      <a href="./podpor.html">Podpořit projekt</a>
-      <a href="./kontakt.html">Kontakt</a>
-    </nav>
-  <nav data-lang="de" aria-label="Hauptmenü">
-      <a href="./">Start</a>
-      <a href="./pribeh.html">Geschichte</a>
-      <a href="./podpora.html">Anleitung</a>
-      <a href="./testovanie.html" aria-current="page">App testen</a>
-      <a href="./podpor.html">Projekt unterstützen</a>
-      <a href="./kontakt.html">Kontakt</a>
+  <nav data-lang="en" class="aktivny" aria-label="Main menu">
+      <a href="/">Home</a>
+      <a href="/pribeh.html">Our story</a>
+      <a href="/podpora.html">Guide</a>
+      <a href="/testovanie.html" aria-current="page">Test the app</a>
+      <a href="/podpor.html">Support the project</a>
+      <a href="/kontakt.html">Contact</a>
     </nav>
   <div class="jazyk-menu">
     <button class="jazyk-spust" type="button" aria-haspopup="listbox" aria-expanded="false">
       <span class="srOnly">Language</span><span class="vlajka">🌐</span><span class="kod" data-kod></span><span class="sipka">▼</span>
     </button>
     <div class="jazyk-zoznam" role="listbox" hidden>
-      <div class="jazyk-nadpis"><span data-lang="en">LANGUAGE</span><span data-lang="sk">JAZYK</span><span data-lang="cs">JAZYK</span><span data-lang="de">SPRACHE</span></div>
-      <button type="button" role="option" data-k="auto" aria-selected="false"><span class="ikona">🌐</span><span><span data-lang="en">Browser language</span><span data-lang="sk">Podľa prehliadača</span><span data-lang="cs">Podle prohlížeče</span><span data-lang="de">Wie der Browser</span></span><span class="fajka">✓</span></button>
+      <div class="jazyk-nadpis"><span data-lang="en" class="aktivny">LANGUAGE</span></div>
+      <button type="button" role="option" data-k="auto" aria-selected="false"><span class="ikona">🌐</span><span><span data-lang="en" class="aktivny">Browser language</span></span><span class="fajka">✓</span></button>
       <button type="button" role="option" data-k="en" aria-selected="false"><span class="ikona kod-badge">EN</span><span>English</span><span class="fajka">✓</span></button>
       <button type="button" role="option" data-k="sk" aria-selected="false"><span class="ikona kod-badge">SK</span><span>Slovenčina</span><span class="fajka">✓</span></button>
       <button type="button" role="option" data-k="cs" aria-selected="false"><span class="ikona kod-badge">CS</span><span>Čeština</span><span class="fajka">✓</span></button>
       <button type="button" role="option" data-k="de" aria-selected="false"><span class="ikona kod-badge">DE</span><span>Deutsch</span><span class="fajka">✓</span></button>
     </div>
   </div>
-  <a class="btn listaCta" href="./app.html" data-obchod-podla-telefonu><span data-lang="en">Download</span><span data-lang="sk">Stiahnuť</span><span data-lang="cs">Stáhnout</span><span data-lang="de">Laden</span></a>
+  <a class="btn listaCta" href="/app.html" data-obchod-podla-telefonu><span data-lang="en" class="aktivny">Download</span></a>
 </div></header>
 <main class="wrap">
-  <div data-lang="en">
+  <div data-lang="en" class="aktivny">
   <div class="card hero">
     <h2>Test new versions before everyone else</h2>
     <p>New versions of PointJar are tried out by a small group of families. You get them a few days earlier, and if something is off we fix it before the release.</p>
@@ -474,118 +457,10 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
     </form>
     <p class="small">Testing is voluntary and you can stop any time. We use your e-mail only for the test invitation.</p>
   </div></div>
-<div data-lang="sk">
-  <div class="card hero">
-    <h2>Testuj nové verzie pred ostatnými</h2>
-    <p>Nové verzie PointJaru skúša malá skupina rodín. Dostaneš ich o pár dní skôr, a keď niečo nesedí, opravíme to ešte pred vydaním.</p>
-  </div>
-  <div class="card notice">
-    <h2><span class="odznakPlatformy">Android</span>Android — otvorený test, bez čakania</h2>
-    <p>Bežná verzia je v Google Play. Ak chceš nové verzie o pár dní skôr, pridaj sa do otvoreného testu — nemusíš nám nič písať a kedykoľvek z neho vystúpiš na tej istej stránke.</p>
-    <p><a class="tlacidlo" href="https://play.google.com/apps/testing/com.pointjar.app">Pridať sa do testu v Google Play</a></p>
-    <ol class="kroky"><li>Otvor odkaz vyššie na Android telefóne a klepni na „Stať sa testerom“.</li><li>PointJar v Obchode Play aktualizuj (alebo nainštaluj) — odteraz dostávaš testovacie verzie.</li><li>Keď niečo nesedí, napíš nám cez bublinu v appke alebo formulárom nižšie.</li></ol>
-  </div>
-  <div class="card">
-    <h2><span class="odznakPlatformy">iOS</span>iPhone a iPad</h2>
-    <p>Na iOS ide testovanie cez TestFlight. Napíš nám a pošleme ti pozvánku. Bežná verzia je medzitým normálne v App Store.</p>
-  </div>
-  <div class="card">
-    <h2>Chcem testovať</h2>
-    <p>Napíš, aké zariadenie máš (Android alebo iPhone) a e-mail konta, ktorým sa prihlasuješ do obchodu. Nič iné nepotrebujeme.</p>
-    <form id="test-form-sk" class="kontakt-form"
-          data-predpona="PRIHLÁŠKA DO TESTOVANIA (web)"
-          data-povinne="Vyplň prosím e-mail a správu." data-odosielam="Odosielam…"
-          data-overujem="Overujem, že nie si robot…"
-          data-odoslat="Chcem testovať" data-hotovo="Ďakujeme! Správa je na ceste. Odpovieme ti e-mailom zvyčajne do jedného pracovného dňa."
-          data-chyba="Správu sa nepodarilo odoslať. Skús to znova alebo napíš priamo na">
-      <label for="tmeno-sk">Tvoje meno (nepovinné)</label>
-      <input id="tmeno-sk" name="meno" type="text" autocomplete="name" maxlength="200">
-      <label for="temail-sk">Tvoj e-mail</label>
-      <input id="temail-sk" name="email" type="email" autocomplete="email" required maxlength="200">
-      <label for="tsprava-sk">Správa</label>
-      <textarea id="tsprava-sk" name="sprava" required maxlength="4000" placeholder="Napr.: Android, Samsung A54. Rád pomôžem s testovaním."></textarea>
-      <div class="hp" aria-hidden="true"><label>Nevypĺňať<input name="hp" tabindex="-1" autocomplete="off"></label></div>
-      <button class="odoslat" type="submit">Chcem testovať</button>
-      <div class="hlaska" id="thlaska-sk"></div>
-    </form>
-    <p class="small">Testovanie je dobrovoľné a kedykoľvek sa dá ukončiť. E-mail použijeme len na pozvánku do testu.</p>
-  </div></div>
-<div data-lang="cs">
-  <div class="card hero">
-    <h2>Testuj nové verze před ostatními</h2>
-    <p>Nové verze PointJaru zkouší malá skupina rodin. Dostaneš je o pár dní dřív, a když něco nesedí, opravíme to ještě před vydáním.</p>
-  </div>
-  <div class="card notice">
-    <h2><span class="odznakPlatformy">Android</span>Android — otevřený test, bez čekání</h2>
-    <p>Běžná verze je v Google Play. Jestli chceš nové verze o pár dní dřív, přidej se do otevřeného testu — nemusíš nám nic psát a kdykoli z něj vystoupíš na téže stránce.</p>
-    <p><a class="tlacidlo" href="https://play.google.com/apps/testing/com.pointjar.app">Přidat se do testu v Google Play</a></p>
-    <ol class="kroky"><li>Otevři odkaz výše na Android telefonu a klepni na „Stát se testerem“.</li><li>PointJar v Obchodu Play aktualizuj (nebo nainstaluj) — od teď dostáváš testovací verze.</li><li>Když něco nesedí, napiš nám přes bublinu v aplikaci nebo formulářem níže.</li></ol>
-  </div>
-  <div class="card">
-    <h2><span class="odznakPlatformy">iOS</span>iPhone a iPad</h2>
-    <p>Na iOS jde testování přes TestFlight. Napiš nám a pošleme ti pozvánku. Běžná verze je mezitím normálně v App Storu.</p>
-  </div>
-  <div class="card">
-    <h2>Chci testovat</h2>
-    <p>Napiš, jaké zařízení máš (Android nebo iPhone) a e-mail účtu, kterým se přihlašuješ do obchodu. Nic jiného nepotřebujeme.</p>
-    <form id="test-form-cs" class="kontakt-form"
-          data-predpona="PRIHLÁŠKA DO TESTOVANIA (web)"
-          data-povinne="Vyplň prosím e-mail a zprávu." data-odosielam="Odesílám…"
-          data-overujem="Ověřuji, že nejsi robot…"
-          data-odoslat="Chci testovat" data-hotovo="Děkujeme! Zpráva je na cestě. Odpovíme ti e-mailem obvykle do jednoho pracovního dne."
-          data-chyba="Zprávu se nepodařilo odeslat. Zkus to znovu nebo napiš přímo na">
-      <label for="tmeno-cs">Tvoje jméno (nepovinné)</label>
-      <input id="tmeno-cs" name="meno" type="text" autocomplete="name" maxlength="200">
-      <label for="temail-cs">Tvůj e-mail</label>
-      <input id="temail-cs" name="email" type="email" autocomplete="email" required maxlength="200">
-      <label for="tsprava-cs">Zpráva</label>
-      <textarea id="tsprava-cs" name="sprava" required maxlength="4000" placeholder="Např.: Android, Samsung A54. Rád pomůžu s testováním."></textarea>
-      <div class="hp" aria-hidden="true"><label>Nevypĺňať<input name="hp" tabindex="-1" autocomplete="off"></label></div>
-      <button class="odoslat" type="submit">Chci testovat</button>
-      <div class="hlaska" id="thlaska-cs"></div>
-    </form>
-    <p class="small">Testování je dobrovolné a kdykoli se dá ukončit. E-mail použijeme jen na pozvánku do testu.</p>
-  </div></div>
-<div data-lang="de">
-  <div class="card hero">
-    <h2>Teste neue Versionen vor allen anderen</h2>
-    <p>Neue Versionen von PointJar probiert eine kleine Gruppe von Familien aus. Du bekommst sie ein paar Tage früher, und wenn etwas nicht passt, korrigieren wir es vor dem Release.</p>
-  </div>
-  <div class="card notice">
-    <h2><span class="odznakPlatformy">Android</span>Android — offener Test, ohne Warten</h2>
-    <p>Die normale Version ist bei Google Play. Wenn du neue Versionen ein paar Tage früher willst, mach beim offenen Test mit — du musst uns nichts schreiben und kannst ihn jederzeit auf derselben Seite wieder verlassen.</p>
-    <p><a class="tlacidlo" href="https://play.google.com/apps/testing/com.pointjar.app">Beim Test auf Google Play mitmachen</a></p>
-    <ol class="kroky"><li>Öffne den Link oben auf dem Android-Handy und tippe auf „Tester werden“.</li><li>Aktualisiere (oder installiere) PointJar aus Play — ab jetzt bekommst du die Testversionen.</li><li>Wenn etwas nicht passt, sag uns Bescheid über die Sprechblase in der App oder das Formular unten.</li></ol>
-  </div>
-  <div class="card">
-    <h2><span class="odznakPlatformy">iOS</span>iPhone und iPad</h2>
-    <p>Auf iOS läuft das Testen über TestFlight. Schreib uns, wir senden dir eine Einladung. Die normale Version bleibt währenddessen im App Store.</p>
-  </div>
-  <div class="card">
-    <h2>Ich möchte testen</h2>
-    <p>Sag uns, welches Gerät du hast (Android oder iPhone) und die E-Mail des Kontos, mit dem du dich im Store anmeldest. Mehr brauchen wir nicht.</p>
-    <form id="test-form-de" class="kontakt-form"
-          data-predpona="PRIHLÁŠKA DO TESTOVANIA (web)"
-          data-povinne="Bitte E-Mail und Nachricht ausfüllen." data-odosielam="Wird gesendet…"
-          data-overujem="Wir prüfen, dass du kein Roboter bist…"
-          data-odoslat="Ich möchte testen" data-hotovo="Danke! Deine Nachricht ist unterwegs. Wir antworten dir meist innerhalb eines Werktags per E-Mail."
-          data-chyba="Die Nachricht konnte nicht gesendet werden. Bitte erneut versuchen oder direkt schreiben an">
-      <label for="tmeno-de">Dein Name (optional)</label>
-      <input id="tmeno-de" name="meno" type="text" autocomplete="name" maxlength="200">
-      <label for="temail-de">Deine E-Mail</label>
-      <input id="temail-de" name="email" type="email" autocomplete="email" required maxlength="200">
-      <label for="tsprava-de">Nachricht</label>
-      <textarea id="tsprava-de" name="sprava" required maxlength="4000" placeholder="Z. B.: Android, Samsung A54. Ich helfe gern beim Testen."></textarea>
-      <div class="hp" aria-hidden="true"><label>Nevypĺňať<input name="hp" tabindex="-1" autocomplete="off"></label></div>
-      <button class="odoslat" type="submit">Ich möchte testen</button>
-      <div class="hlaska" id="thlaska-de"></div>
-    </form>
-    <p class="small">Das Testen ist freiwillig und jederzeit beendbar. Deine E-Mail nutzen wir nur für die Test-Einladung.</p>
-  </div></div>
 </main>
 <footer class="pata">
-  <div class="pataVnutro" data-lang="en">
-      <div class="pataZnacka"><a class="znacka" href="./"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
+  <div class="pataVnutro aktivny" data-lang="en">
+      <div class="pataZnacka"><a class="znacka" href="/"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
 <clipPath id="pata-en"><rect x="12.5" y="18.5" width="27" height="38" rx="6.5"></rect></clipPath>
 <rect x="12.5" y="34" width="27" height="26" fill="#FF5A1F" clip-path="url(#pata-en)"></rect>
 <rect x="11" y="17" width="30" height="41" rx="8" stroke="currentColor" stroke-width="3.5"></rect>
@@ -594,95 +469,20 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
 <rect x="16.5" y="13.2" width="19" height="3" rx="1.5" fill="currentColor"></rect>
 </svg><span>PointJar</span></a><p>A family points game. Free, no ads, no tracking.</p></div>
       <div><h3>Pages</h3><ul>
-        <li><a href="./">Home</a></li>
-        <li><a href="./pribeh.html">Our story</a></li>
-        <li><a href="./podpora.html">Guide</a></li>
-        <li><a href="./novinky.html">What&#39;s new</a></li>
-        <li><a href="./testovanie.html">Test the app</a></li>
-        <li><a href="./podpor.html">Support the project</a></li>
-        <li><a href="./kontakt.html">Contact</a></li>
+        <li><a href="/">Home</a></li>
+        <li><a href="/pribeh.html">Our story</a></li>
+        <li><a href="/podpora.html">Guide</a></li>
+        <li><a href="/novinky.html">What&#39;s new</a></li>
+        <li><a href="/testovanie.html">Test the app</a></li>
+        <li><a href="/podpor.html">Support the project</a></li>
+        <li><a href="/kontakt.html">Contact</a></li>
       </ul></div>
       <div><h3>Legal</h3><ul>
-        <li><a href="./privacy.html">Privacy</a></li>
-        <li><a href="./terms.html">Terms</a></li>
-        <li><a href="./delete-account.html">Delete account</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/terms.html">Terms</a></li>
+        <li><a href="/delete-account.html">Delete account</a></li>
       </ul></div>
-      <p class="pataDrobne">© 2026 Matej Darovec · <a href="mailto:support@pointjar.app">support@pointjar.app</a></p>
-    </div>
-  <div class="pataVnutro" data-lang="sk">
-      <div class="pataZnacka"><a class="znacka" href="./"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
-<clipPath id="pata-sk"><rect x="12.5" y="18.5" width="27" height="38" rx="6.5"></rect></clipPath>
-<rect x="12.5" y="34" width="27" height="26" fill="#FF5A1F" clip-path="url(#pata-sk)"></rect>
-<rect x="11" y="17" width="30" height="41" rx="8" stroke="currentColor" stroke-width="3.5"></rect>
-<rect x="14.5" y="1.5" width="23" height="6" rx="3" fill="currentColor"></rect>
-<rect x="12" y="7" width="28" height="4.4" rx="2.2" fill="currentColor"></rect>
-<rect x="16.5" y="13.2" width="19" height="3" rx="1.5" fill="currentColor"></rect>
-</svg><span>PointJar</span></a><p>Rodinná hra o bodoch. Zadarmo, bez reklám a bez sledovania.</p></div>
-      <div><h3>Stránky</h3><ul>
-        <li><a href="./">Domov</a></li>
-        <li><a href="./pribeh.html">Príbeh</a></li>
-        <li><a href="./podpora.html">Návod</a></li>
-        <li><a href="./novinky.html">Čo pribudlo</a></li>
-        <li><a href="./testovanie.html">Testovanie</a></li>
-        <li><a href="./podpor.html">Podporiť projekt</a></li>
-        <li><a href="./kontakt.html">Kontakt</a></li>
-      </ul></div>
-      <div><h3>Právne</h3><ul>
-        <li><a href="./privacy.html">Zásady</a></li>
-        <li><a href="./terms.html">Podmienky</a></li>
-        <li><a href="./delete-account.html">Vymazať konto</a></li>
-      </ul></div>
-      <p class="pataDrobne">© 2026 Matej Darovec · <a href="mailto:support@pointjar.app">support@pointjar.app</a></p>
-    </div>
-  <div class="pataVnutro" data-lang="cs">
-      <div class="pataZnacka"><a class="znacka" href="./"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
-<clipPath id="pata-cs"><rect x="12.5" y="18.5" width="27" height="38" rx="6.5"></rect></clipPath>
-<rect x="12.5" y="34" width="27" height="26" fill="#FF5A1F" clip-path="url(#pata-cs)"></rect>
-<rect x="11" y="17" width="30" height="41" rx="8" stroke="currentColor" stroke-width="3.5"></rect>
-<rect x="14.5" y="1.5" width="23" height="6" rx="3" fill="currentColor"></rect>
-<rect x="12" y="7" width="28" height="4.4" rx="2.2" fill="currentColor"></rect>
-<rect x="16.5" y="13.2" width="19" height="3" rx="1.5" fill="currentColor"></rect>
-</svg><span>PointJar</span></a><p>Rodinná hra o bodech. Zdarma, bez reklam a bez sledování.</p></div>
-      <div><h3>Stránky</h3><ul>
-        <li><a href="./">Domů</a></li>
-        <li><a href="./pribeh.html">Příběh</a></li>
-        <li><a href="./podpora.html">Návod</a></li>
-        <li><a href="./novinky.html">Co přibylo</a></li>
-        <li><a href="./testovanie.html">Testování</a></li>
-        <li><a href="./podpor.html">Podpořit projekt</a></li>
-        <li><a href="./kontakt.html">Kontakt</a></li>
-      </ul></div>
-      <div><h3>Právní</h3><ul>
-        <li><a href="./privacy.html">Zásady</a></li>
-        <li><a href="./terms.html">Podmínky</a></li>
-        <li><a href="./delete-account.html">Smazat účet</a></li>
-      </ul></div>
-      <p class="pataDrobne">© 2026 Matej Darovec · <a href="mailto:support@pointjar.app">support@pointjar.app</a></p>
-    </div>
-  <div class="pataVnutro" data-lang="de">
-      <div class="pataZnacka"><a class="znacka" href="./"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
-<clipPath id="pata-de"><rect x="12.5" y="18.5" width="27" height="38" rx="6.5"></rect></clipPath>
-<rect x="12.5" y="34" width="27" height="26" fill="#FF5A1F" clip-path="url(#pata-de)"></rect>
-<rect x="11" y="17" width="30" height="41" rx="8" stroke="currentColor" stroke-width="3.5"></rect>
-<rect x="14.5" y="1.5" width="23" height="6" rx="3" fill="currentColor"></rect>
-<rect x="12" y="7" width="28" height="4.4" rx="2.2" fill="currentColor"></rect>
-<rect x="16.5" y="13.2" width="19" height="3" rx="1.5" fill="currentColor"></rect>
-</svg><span>PointJar</span></a><p>Ein Familien-Punktespiel. Kostenlos, ohne Werbung, ohne Tracking.</p></div>
-      <div><h3>Seiten</h3><ul>
-        <li><a href="./">Start</a></li>
-        <li><a href="./pribeh.html">Geschichte</a></li>
-        <li><a href="./podpora.html">Anleitung</a></li>
-        <li><a href="./novinky.html">Was neu ist</a></li>
-        <li><a href="./testovanie.html">App testen</a></li>
-        <li><a href="./podpor.html">Projekt unterstützen</a></li>
-        <li><a href="./kontakt.html">Kontakt</a></li>
-      </ul></div>
-      <div><h3>Rechtliches</h3><ul>
-        <li><a href="./privacy.html">Datenschutz</a></li>
-        <li><a href="./terms.html">Bedingungen</a></li>
-        <li><a href="./delete-account.html">Konto löschen</a></li>
-      </ul></div>
-      <p class="pataDrobne">© 2026 Matej Darovec · <a href="mailto:support@pointjar.app">support@pointjar.app</a></p>
+      <p class="pataDrobne">© 2026 Matej Darovec · <a href="mailto:support@pointjar.app">support@pointjar.app</a><br><span class="pataJazyky"><a href="/testovanie.html" hreflang="en" lang="en" data-volba-jazyka="en" aria-current="true">English</a> · <a href="/sk/testovanie.html" hreflang="sk" lang="sk" data-volba-jazyka="sk">Slovenčina</a> · <a href="/cs/testovanie.html" hreflang="cs" lang="cs" data-volba-jazyka="cs">Čeština</a> · <a href="/de/testovanie.html" hreflang="de" lang="de" data-volba-jazyka="de">Deutsch</a></span></p>
     </div>
 </footer>
 
@@ -812,7 +612,14 @@ if(ciel){document.querySelectorAll('[data-obchod-podla-telefonu]').forEach(funct
     var v=menu&&menu.querySelector('[data-kod]'); if(v) v.textContent=KODY[k]||'';
     polozky.forEach(function(b){b.setAttribute('aria-selected', String(b.dataset.k===volba));});
   }
+  // Stránka s vlastnou adresou pre každý jazyk: voľba jazyka je prechod na inú adresu.
+  var pevny=document.documentElement.getAttribute('data-jazyk'), subor=document.documentElement.getAttribute('data-subor')||'';
+  function prejdi(k){ if(k!==pevny) location.href=(k==='en'?'/':'/'+k+'/')+subor+location.hash; }
   function zvol(volba){
+    if(pevny){
+      try{if(volba==='auto')localStorage.removeItem(KLUC);else localStorage.setItem(KLUC,volba);}catch(e){}
+      ukazJazyk(pevny,volba); prejdi(volba==='auto'?prehliadac():volba); return;
+    }
     if(volba==='auto'){try{localStorage.removeItem(KLUC);}catch(e){} ukazJazyk(prehliadac(),'auto');}
     else{try{localStorage.setItem(KLUC,volba);}catch(e){} ukazJazyk(volba,volba);}
   }
@@ -825,7 +632,12 @@ if(ciel){document.querySelectorAll('[data-obchod-podla-telefonu]').forEach(funct
   }
   var url=new URLSearchParams(location.search).get('lang');
   var ulozeny=null; try{ulozeny=localStorage.getItem(KLUC);}catch(e){}
-  if(url&&podporovane.indexOf(url)>-1) zvol(url);
+  // Odkazy na jazyky v pätke: bez uloženia by anglická adresa vrátila človeka do jeho jazyka.
+  [].forEach.call(document.querySelectorAll('[data-volba-jazyka]'),function(a){a.addEventListener('click',function(){
+    try{localStorage.setItem(KLUC,a.getAttribute('data-volba-jazyka'));}catch(e){}
+  });});
+  if(pevny) ukazJazyk(pevny, ulozeny!==pevny&&prehliadac()===pevny?'auto':pevny);
+  else if(url&&podporovane.indexOf(url)>-1) zvol(url);
   else if(ulozeny&&podporovane.indexOf(ulozeny)>-1) ukazJazyk(ulozeny,ulozeny);
   else ukazJazyk(prehliadac(),'auto');
 })();

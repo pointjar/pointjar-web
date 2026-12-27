@@ -1,26 +1,33 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-jazyk="en" data-subor="podpora.html">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
+<script>(function(){var p=['en','sk','cs','de'],q=new URLSearchParams(location.search),u=q.get('lang'),k=null;if(p.indexOf(u)>-1){k=u;try{localStorage.setItem('pointjar.web.jazyk',u)}catch(e){}}if(!k){try{k=localStorage.getItem('pointjar.web.jazyk')}catch(e){}}if(p.indexOf(k)<0)k=(navigator.language||'en').slice(0,2);if(k&&k!=='en'&&p.indexOf(k)>-1){q.delete('lang');var s=q.toString();location.replace((k==='en'?'/':'/'+k+'/')+'podpora.html'+(s?'?'+s:'')+location.hash)}})()</script>
 <title>PointJar — Guide</title>
 <meta name="description" content="How PointJar works, answers to common questions, and how to delete your account.">
 <link rel="canonical" href="https://pointjar.app/podpora.html">
+<link rel="alternate" hreflang="en" href="https://pointjar.app/podpora.html">
+<link rel="alternate" hreflang="sk" href="https://pointjar.app/sk/podpora.html">
+<link rel="alternate" hreflang="cs" href="https://pointjar.app/cs/podpora.html">
+<link rel="alternate" hreflang="de" href="https://pointjar.app/de/podpora.html">
+<link rel="alternate" hreflang="x-default" href="https://pointjar.app/podpora.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PointJar">
 <meta property="og:title" content="PointJar — Guide">
 <meta property="og:description" content="How PointJar works, answers to common questions, and how to delete your account.">
 <meta property="og:url" content="https://pointjar.app/podpora.html">
+<meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://pointjar.app/assets/nahlad.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/ikona.png">
-<link rel="preload" href="assets/fonts/baloo-2-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/nunito-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
-<style>@font-face{font-family:'Baloo 2';font-style:normal;font-weight:600 800;font-display:swap;src:url(assets/fonts/baloo-2-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'Baloo 2';font-style:normal;font-weight:600 800;font-display:swap;src:url(assets/fonts/baloo-2-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-@font-face{font-family:'Nunito';font-style:normal;font-weight:600 800;font-display:swap;src:url(assets/fonts/nunito-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'Nunito';font-style:normal;font-weight:600 800;font-display:swap;src:url(assets/fonts/nunito-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+<link rel="icon" href="/assets/ikona.png">
+<link rel="preload" href="/assets/fonts/baloo-2-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/nunito-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Baloo 2';font-style:normal;font-weight:600 800;font-display:swap;src:url(/assets/fonts/baloo-2-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Baloo 2';font-style:normal;font-weight:600 800;font-display:swap;src:url(/assets/fonts/baloo-2-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:600 800;font-display:swap;src:url(/assets/fonts/nunito-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:600 800;font-display:swap;src:url(/assets/fonts/nunito-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 *{box-sizing:border-box}
 /* Vzhľad „Džbán sa plní" (návrh A, 1. 10. 2026): kobaltová + slnečná žltá, Baloo 2
    na nadpisy a čísla, Nunito na text, svetlý aj tmavý režim podľa systému.
@@ -383,7 +390,7 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
 <body class="siroka">
 <noscript><style>.blok[hidden],.situacia[hidden]{display:block!important}.ovladanie,.kostra{display:none}</style></noscript>
 <header class="lista"><div class="listaVnutro">
-  <a class="znacka" href="./"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
+  <a class="znacka" href="/"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
 <clipPath id="lista"><rect x="12.5" y="18.5" width="27" height="38" rx="6.5"></rect></clipPath>
 <rect x="12.5" y="34" width="27" height="26" fill="#FF5A1F" clip-path="url(#lista)"></rect>
 <rect x="11" y="17" width="30" height="41" rx="8" stroke="currentColor" stroke-width="3.5"></rect>
@@ -391,55 +398,31 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
 <rect x="12" y="7" width="28" height="4.4" rx="2.2" fill="currentColor"></rect>
 <rect x="16.5" y="13.2" width="19" height="3" rx="1.5" fill="currentColor"></rect>
 </svg><span>PointJar</span></a>
-  <nav data-lang="en" aria-label="Main menu">
-      <a href="./">Home</a>
-      <a href="./pribeh.html">Our story</a>
-      <a href="./podpora.html" aria-current="page">Guide</a>
-      <a href="./testovanie.html">Test the app</a>
-      <a href="./podpor.html">Support the project</a>
-      <a href="./kontakt.html">Contact</a>
-    </nav>
-  <nav data-lang="sk" aria-label="Hlavné menu">
-      <a href="./">Domov</a>
-      <a href="./pribeh.html">Príbeh</a>
-      <a href="./podpora.html" aria-current="page">Návod</a>
-      <a href="./testovanie.html">Testovanie</a>
-      <a href="./podpor.html">Podporiť projekt</a>
-      <a href="./kontakt.html">Kontakt</a>
-    </nav>
-  <nav data-lang="cs" aria-label="Hlavní menu">
-      <a href="./">Domů</a>
-      <a href="./pribeh.html">Příběh</a>
-      <a href="./podpora.html" aria-current="page">Návod</a>
-      <a href="./testovanie.html">Testování</a>
-      <a href="./podpor.html">Podpořit projekt</a>
-      <a href="./kontakt.html">Kontakt</a>
-    </nav>
-  <nav data-lang="de" aria-label="Hauptmenü">
-      <a href="./">Start</a>
-      <a href="./pribeh.html">Geschichte</a>
-      <a href="./podpora.html" aria-current="page">Anleitung</a>
-      <a href="./testovanie.html">App testen</a>
-      <a href="./podpor.html">Projekt unterstützen</a>
-      <a href="./kontakt.html">Kontakt</a>
+  <nav data-lang="en" class="aktivny" aria-label="Main menu">
+      <a href="/">Home</a>
+      <a href="/pribeh.html">Our story</a>
+      <a href="/podpora.html" aria-current="page">Guide</a>
+      <a href="/testovanie.html">Test the app</a>
+      <a href="/podpor.html">Support the project</a>
+      <a href="/kontakt.html">Contact</a>
     </nav>
   <div class="jazyk-menu">
     <button class="jazyk-spust" type="button" aria-haspopup="listbox" aria-expanded="false">
       <span class="srOnly">Language</span><span class="vlajka">🌐</span><span class="kod" data-kod></span><span class="sipka">▼</span>
     </button>
     <div class="jazyk-zoznam" role="listbox" hidden>
-      <div class="jazyk-nadpis"><span data-lang="en">LANGUAGE</span><span data-lang="sk">JAZYK</span><span data-lang="cs">JAZYK</span><span data-lang="de">SPRACHE</span></div>
-      <button type="button" role="option" data-k="auto" aria-selected="false"><span class="ikona">🌐</span><span><span data-lang="en">Browser language</span><span data-lang="sk">Podľa prehliadača</span><span data-lang="cs">Podle prohlížeče</span><span data-lang="de">Wie der Browser</span></span><span class="fajka">✓</span></button>
+      <div class="jazyk-nadpis"><span data-lang="en" class="aktivny">LANGUAGE</span></div>
+      <button type="button" role="option" data-k="auto" aria-selected="false"><span class="ikona">🌐</span><span><span data-lang="en" class="aktivny">Browser language</span></span><span class="fajka">✓</span></button>
       <button type="button" role="option" data-k="en" aria-selected="false"><span class="ikona kod-badge">EN</span><span>English</span><span class="fajka">✓</span></button>
       <button type="button" role="option" data-k="sk" aria-selected="false"><span class="ikona kod-badge">SK</span><span>Slovenčina</span><span class="fajka">✓</span></button>
       <button type="button" role="option" data-k="cs" aria-selected="false"><span class="ikona kod-badge">CS</span><span>Čeština</span><span class="fajka">✓</span></button>
       <button type="button" role="option" data-k="de" aria-selected="false"><span class="ikona kod-badge">DE</span><span>Deutsch</span><span class="fajka">✓</span></button>
     </div>
   </div>
-  <a class="btn listaCta" href="./app.html" data-obchod-podla-telefonu><span data-lang="en">Download</span><span data-lang="sk">Stiahnuť</span><span data-lang="cs">Stáhnout</span><span data-lang="de">Laden</span></a>
+  <a class="btn listaCta" href="/app.html" data-obchod-podla-telefonu><span data-lang="en" class="aktivny">Download</span></a>
 </div></header>
 <main class="wrap">
-  <div data-lang="en">
+  <div data-lang="en" class="aktivny">
   <div class="card hero">
     <h2>How PointJar works</h2>
     <p>A family points app: kids earn points for chores and good behaviour and trade them for rewards a parent approves.</p>
@@ -491,7 +474,7 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
       </article>
       <article class="situacia" id="dieta" hidden>
       <div class="situaciaHlava"><span class="stitok">How to use PointJar</span><h2>🧒 What the child sees</h2><p class="navodUvod">The child has four tabs: Home, Tasks, Shop and History.</p></div>
-      <div class="navodZabery"><img src="assets/navod/en-domov.webp" width="270" height="587" loading="lazy" alt="Child’s Home: the jar with points and the task stories"><img src="assets/navod/en-harok.webp" width="270" height="587" loading="lazy" alt="Sheet after tapping a task: Send to parent or record a message first"></div>
+      <div class="navodZabery"><img src="/assets/navod/en-domov.webp" width="270" height="587" loading="lazy" alt="Child’s Home: the jar with points and the task stories"><img src="/assets/navod/en-harok.webp" width="270" height="587" loading="lazy" alt="Sheet after tapping a task: Send to parent or record a message first"></div>
       <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Home</h3><p>Home works like stories: every task that can be done today is one full screen with a big ring, the name and the points. Swipe sideways to move between tasks; the jar with points, level and goal stays at the top.</p></div></div>
       <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Reporting a task</h3><p>On Home the child holds a finger on the ring of a finished task until it fills up (“Hold”) — the task is reported right away. In Tasks, tapping the checkbox opens a sheet with the name and points appears: “Send to parent” reports the task, “Record a message first 🎤” adds a voice message (up to 20 seconds).</p></div></div>
       <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Waiting ⏳</h3><p>A reported task waits for a parent and its points “wait above the jar”. They drop in once the parent confirms. Until then, tapping the task takes the report back.</p></div></div>
@@ -499,7 +482,7 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
       <div class="navodTip"><b>💡 Tip</b><p>If a task cannot be tapped again, it is either still waiting for a parent or has reached its daily limit (for example teeth at most twice a day).</p></div></article>
       <article class="situacia" id="obchod" hidden>
       <div class="situaciaHlava"><span class="stitok">How to use PointJar</span><h2>🎁 Rewards, goals and level</h2><p class="navodUvod">With points the child picks rewards you have agreed on at home.</p></div>
-      <div class="navodZabery"><img src="assets/navod/en-obchod.webp" width="270" height="587" loading="lazy" alt="The shop with rewards and a goal"></div>
+      <div class="navodZabery"><img src="/assets/navod/en-obchod.webp" width="270" height="587" loading="lazy" alt="The shop with rewards and a goal"></div>
       <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Trading</h3><p>For a reward they can afford, the child taps “Trade for … pts”. The points are set aside until a parent confirms the request, and until then the request can be taken back.</p></div></div>
       <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Saving up for a goal</h3><p>For a pricier reward the child taps “Save up for this” and it becomes the goal. The jar on Home then shows how much is still missing. There is one goal at a time.</p></div></div>
       <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Level</h3><p>Grows from all points ever earned and never goes down, not after a deduction and not after trading for a reward. The balance gets spent, not the achievements.</p></div></div>
@@ -507,7 +490,7 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
       </article>
       <article class="situacia" id="schvalit" hidden>
       <div class="situaciaHlava"><span class="stitok">How to use PointJar</span><h2>✅ Approving</h2><p class="navodUvod">Everything the children reported waits in the Approve tab as a stack of cards.</p></div>
-      <div class="navodZabery"><img src="assets/navod/en-schvalit.webp" width="270" height="587" loading="lazy" alt="Approve: a card with a reported task"></div>
+      <div class="navodZabery"><img src="/assets/navod/en-schvalit.webp" width="270" height="587" loading="lazy" alt="Approve: a card with a reported task"></div>
       <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">The card</h3><p>The card shows who reported what, for how many points and what the balance will be after approval. If the child recorded a message, you can play it right on the card.</p></div></div>
       <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Confirm or Decline</h3><p>One tap on “✓ Confirm” or “Decline” decides. Swiping a card only moves between cards, it never decides.</p></div></div>
       <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Undoing</h3><p>Within 24 hours a decision can be undone with “↺ Undo decision”, even after closing the app. If the child has already spent the approved points, the app warns that the balance will go below zero.</p></div></div>
@@ -517,7 +500,7 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
       </article>
       <article class="situacia" id="body" hidden>
       <div class="situaciaHlava"><span class="stitok">How to use PointJar</span><h2>⚡ Giving points</h2><p class="navodUvod">You can also give points yourself when you see something good, without the child reporting anything.</p></div>
-      <div class="navodZabery"><img src="assets/navod/en-body.webp" width="270" height="587" loading="lazy" alt="Quick points: choosing the child and the reason, the Give button"></div>
+      <div class="navodZabery"><img src="/assets/navod/en-body.webp" width="270" height="587" loading="lazy" alt="Quick points: choosing the child and the reason, the Give button"></div>
       <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Quick points</h3><p>In the Points tab choose the child (with several children) and what for. Use “± Other amount” for your own amount and reason. A button like “Give Mia +N pts” appears at the bottom and, once you confirm, the points are added immediately.</p></div></div>
       <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Deductions</h3><p>Minus items, or “− Deduct” with your own amount. A deduction asks for confirmation, has a daily cap and the balance never drops below zero.</p></div></div>
       <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">If you make a mistake</h3><p>In History below the entries, each of your entries has an “Undo” button for 24 hours. It creates a counter-entry, nothing is deleted.</p></div></div>
@@ -525,7 +508,7 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
       </article>
       <article class="situacia" id="katalog" hidden>
       <div class="situaciaHlava"><span class="stitok">How to use PointJar</span><h2>📋 Tasks, rewards and deductions</h2><p class="navodUvod">The catalog is shared by the whole family; points, goal and history belong to each child.</p></div>
-      <div class="navodZabery"><img src="assets/navod/en-katalog.webp" width="270" height="587" loading="lazy" alt="Catalog of tasks, rewards and deductions"></div>
+      <div class="navodZabery"><img src="/assets/navod/en-katalog.webp" width="270" height="587" loading="lazy" alt="Catalog of tasks, rewards and deductions"></div>
       <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">New task or deduction</h3><p>Catalog → Tasks or Deductions → “New behavior”: name, points (a minus means a deduction), an icon from the grid, a category and how many times a day it can be given.</p></div></div>
       <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">New reward</h3><p>Catalog → Rewards → “New reward”: name, price in points, an icon and optionally a photo from your phone.</p></div></div>
       <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Editing and turning off</h3><p>Tap “Edit” on an item. “Turn off (hide from the list)” hides it from the children and from quick points; the history stays.</p></div></div>
@@ -533,14 +516,14 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
       </article>
       <article class="situacia" id="pohlad" hidden>
       <div class="situaciaHlava"><span class="stitok">How to use PointJar</span><h2>👀 Switching views</h2><p class="navodUvod">The pill at the top right switches between the child’s view, Parent and Family.</p></div>
-      <div class="navodZabery"><img src="assets/navod/en-pohlad.webp" width="270" height="587" loading="lazy" alt="The View sheet: children, Parent and Family"></div>
+      <div class="navodZabery"><img src="/assets/navod/en-pohlad.webp" width="270" height="587" loading="lazy" alt="The View sheet: children, Parent and Family"></div>
       <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">On a parent’s phone</h3><p>The View sheet lists each child (with the number of tasks waiting), Parent for approving and points, and Family with members and settings.</p></div></div>
       <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">On a tablet with several children</h3><p>The sheet shows only the children. A child with a PIN has to enter it.</p></div></div>
       <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Parent lock</h3><p>In My account you can turn on Face ID or fingerprint for every entry into the parent area: at start, from a notification and when switching from the child’s view. After 5 minutes in the background it locks again.</p></div></div>
       <div class="navodTip"><b>💡 Tip</b><p>The parent lock is worth it when a child plays on your phone: in the child’s view they can only report tasks, not approve them.</p></div></article>
       <article class="situacia" id="clenovia" hidden>
       <div class="situaciaHlava"><span class="stitok">How to use PointJar</span><h2>🏠 Family and members</h2><p class="navodUvod">The Family tab holds the children, the adults and the kids’ devices.</p></div>
-      <div class="navodZabery"><img src="assets/navod/en-rodina.webp" width="270" height="587" loading="lazy" alt="The Family tab with children and the Settings and Support PointJar rows"></div>
+      <div class="navodZabery"><img src="/assets/navod/en-rodina.webp" width="270" height="587" loading="lazy" alt="The Family tab with children and the Settings and Support PointJar rows"></div>
       <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">The other parent or grandma</h3><p>“Add a family member” → “Another adult” (same rights as you) or “Someone who just watches”. They get access with a code (8 characters, valid 7 days, single use) or an e-mail invitation valid for 14 days.</p></div></div>
       <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Status next to the name</h3><p>Active, Invite pending, Expired, No access or Paused. Tap a member to rename them, change their role, issue a new code or cancel the invitation.</p></div></div>
       <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Pause and remove</h3><p>A paused member loses access at once but stays on the list, and one tap restores access. “Remove from family” deletes them from the list; their points and history stay with the family.</p></div></div>
@@ -607,522 +590,12 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
   <div class="card podporaKarta">
     <h2>💛 Support the project</h2>
     <p>Free for you, not for us: servers, storage, the app stores and the domain all cost money. If PointJar helps at home, you can chip in any amount.</p>
-    <a class="prelik prelikPodpora" href="./podpor.html">Support the project ›</a>
-  </div></div>
-<div data-lang="sk">
-  <div class="card hero">
-    <h2>Ako funguje PointJar</h2>
-    <p>Rodinná appka o bodoch: dieťa zbiera body za úlohy a dobré správanie a mení ich za odmeny, ktoré schvaľuje rodič.</p>
-  </div>
-  <div class="sitObal sbokom">
-    <aside class="bok" aria-label="Návod">
-      <span class="kurzor" aria-hidden="true"></span>
-      <a href="#start"><span class="bodka"></span>Začíname</a>
-      <a href="#role"><span class="bodka"></span>Kto je v rodine</a>
-      <a href="#pristup"><span class="bodka"></span>Prístup pre dieťa</a>
-      <a href="#dieta"><span class="bodka"></span>Ako to vidí dieťa</a>
-      <a href="#obchod"><span class="bodka"></span>Odmeny, ciele a level</a>
-      <a href="#schvalit"><span class="bodka"></span>Schvaľovanie</a>
-      <a href="#body"><span class="bodka"></span>Zapisovanie bodov</a>
-      <a href="#katalog"><span class="bodka"></span>Úlohy, odmeny a mínusy</a>
-      <a href="#pohlad"><span class="bodka"></span>Prepínanie pohľadov</a>
-      <a href="#clenovia"><span class="bodka"></span>Rodina a členovia</a>
-      <a href="#upozornenia"><span class="bodka"></span>Upozornenia</a>
-      <a href="#nastavenia"><span class="bodka"></span>Konto, pravidlá a odchod</a>
-      <a href="#problemy"><span class="bodka"></span>Niečo nesedí</a>
-      <a href="#faq"><span class="bodka"></span>Časté otázky</a>
-      <a href="#delete-account"><span class="bodka"></span>Vymazať konto</a>
-    </aside>
-    <div>
-      <article class="situacia" id="start">
-      <div class="situaciaHlava"><span class="stitok">Ako sa používa PointJar</span><h2>🚀 Začíname</h2><p class="navodUvod">Rodič založí rodinu, ostatní sa pridajú kódom. Celé to trvá pár minút.</p></div>
-      
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Prihlásenie</h3><p>Prihlasuje sa Google účtom, na iPhone a iPade aj Apple účtom. Na Androide prihlásenie cez Apple nie je, takže kto sa raz prihlásil cez Apple, na Androide sa do svojho konta nedostane.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Založenie rodiny</h3><p>Ťukni na „Zakladám novú rodinu“, napíš svoje meno a meno dieťaťa (pri zakladaní až šesť detí). Názov rodiny je nepovinný. Rodina hneď dostane štartovací katalóg úloh a odmien, ktorý si upravíš podľa seba.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Mám kód od rodiny</h3><p>Druhý rodič, babka alebo dieťa s vlastným kontom ťukne na „Mám kód od rodiny“ a zadá 8-znakový kód (napríklad ABCD-1234). Uvidí, ku ktorej rodine a v akej roli sa pripája, a vstúpi až po potvrdení.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Ďalší členovia</h3><p>Na konci zakladania appka ponúkne dať deťom prístup a pridať ďalších dospelých. Nič nie je povinné, všetko sa dá dorobiť neskôr v záložke Rodina.</p></div></div>
-      <div class="navodTip"><b>💡 Tip</b><p>Skôr než založíš rodinu, pozri si „Pozrieť si demo bez prihlásenia 👀“. Ukáže pohľad dieťaťa aj rodiča s vymyslenými deťmi a nič sa v ňom neukladá.</p></div></article>
-      <article class="situacia" id="role" hidden>
-      <div class="situaciaHlava"><span class="stitok">Ako sa používa PointJar</span><h2>👨‍👩‍👧 Kto je v rodine</h2><p class="navodUvod">Každý člen má jednu rolu: rodič, dieťa alebo divák.</p></div>
-      
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Rodič</h3><p>Schvaľuje úlohy a odmeny, zapisuje body, upravuje katalóg, pridáva členov a nastavuje pravidlá. Každý ďalší rodič má rovnaké práva.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Dieťa</h3><p>Zbiera body, ťuká hotové úlohy a šetrí na odmeny. Vlastné zariadenie nepotrebuje: kým nemá prístup, body mu zapisuje rodič.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Divák</h3><p>Babka, dedko či opatrovateľka. Všetko vidí, nič nemení a na obrazovke má vetu „Pozeráš ako divák“.</p></div></div>
-      </article>
-      <article class="situacia" id="pristup" hidden>
-      <div class="situaciaHlava"><span class="stitok">Ako sa používa PointJar</span><h2>📱 Prístup pre dieťa</h2><p class="navodUvod">Dieťa môže ťukať úlohy na vlastnom zariadení, na spoločnom tablete alebo s tebou na tvojom telefóne.</p></div>
-      
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Kde začať</h3><p>V záložke Rodina ťukni na „Pridať člena rodiny“ → Dieťa, alebo pri dieťati bez prístupu na „Dať prístup“. Sprievodca sa spýta, kde bude dieťa ťukať úlohy.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Vlastný telefón alebo tablet</h3><p>Bez e-mailu a bez konta. Appka ukáže 6-znakový kód, ktorý platí 15 minút. Na zariadení dieťaťa ťukni na prihlasovacej obrazovke na „Pripojiť zariadenie dieťaťa 📱“ a kód zadaj. Keď sa zariadenie pripojí, v sprievodcovi naskočí „✓ … je pripojené“.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Dieťa s vlastným kontom</h3><p>Ak má dieťa vlastné Google alebo Apple konto, ťukni v sprievodcovi na odkaz „… má vlastné Google alebo Apple konto“. Dostaneš 8-znakový kód na 7 dní a dieťa ho zadá v „Mám kód od rodiny“.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Na mojom telefóne, so mnou</h3><p>Dieťa ťuká úlohy na tvojom telefóne v pohľade dieťaťa (pilulka vpravo hore). Nahlásená úloha čaká ⏳ presne ako na tablete a potvrdíš ju v záložke Schváliť.</p></div></div>
-      <div class="krokSit"><span class="znakSit">5</span><div><h3 class="navodPodnadpis">Viac detí na jednom tablete</h3><p>Pri párovaní vyberieš, ktoré deti tablet zvládne, a prepína sa medzi nimi klepnutím na meno vpravo hore. Aby si súrodenci nechodili navzájom do profilu, nastav každému PIN (4 až 8 číslic) v Rodine po ťuknutí na dieťa.</p></div></div>
-      <div class="krokSit"><span class="znakSit">6</span><div><h3 class="navodPodnadpis">Zariadenia</h3><p>V Rodine v bloku „Zariadenia detí“ vidíš, kedy sa ktoré zariadenie naposledy použilo, a jedným ťuknutím ho odpojíš.</p></div></div>
-      </article>
-      <article class="situacia" id="dieta" hidden>
-      <div class="situaciaHlava"><span class="stitok">Ako sa používa PointJar</span><h2>🧒 Ako to vidí dieťa</h2><p class="navodUvod">Dieťa má štyri záložky: Domov, Úlohy, Obchod a História.</p></div>
-      <div class="navodZabery"><img src="assets/navod/sk-domov.webp" width="270" height="587" loading="lazy" alt="Domov dieťaťa: džbán s bodmi a príbehy s úlohami"><img src="assets/navod/sk-harok.webp" width="270" height="587" loading="lazy" alt="Hárok po ťuknutí na úlohu: Poslať rodičovi alebo najprv nahrať odkaz"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Domov</h3><p>Domov je ako príbehy: každá úloha, ktorá sa dnes dá splniť, je jedna celá obrazovka s veľkým kruhom, názvom a bodmi. Medzi úlohami sa listuje potiahnutím do strany, džbán s bodmi, levelom a cieľom je stále hore.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Nahlásenie úlohy</h3><p>Na Domove dieťa podrží prst na kruhu hotovej úlohy, kým sa kruh nenaplní („Podrž“) — úloha sa nahlási rovno. V Úlohách ťuknutie na štvorček otvorí hárok s názvom a bodmi: „Poslať rodičovi“ úlohu nahlási, „Najprv nahrať odkaz 🎤“ k nej pridá hlasový odkaz (najviac 20 sekúnd).</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Čaká ⏳</h3><p>Nahlásená úloha čaká na rodiča a jej body „čakajú nad džbánom“. Do džbánu spadnú, keď to rodič potvrdí. Kým nerozhodol, dá sa nahlásenie ťuknutím na úlohu vziať späť.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Úlohy a História</h3><p>V Úlohách sú všetky úlohy podľa kategórií so štvorčekom, ktorý otvorí ten istý hárok. História ukazuje po dňoch schválené aj neuznané úlohy, odmeny, zrážky a hlasové odpovede rodiča.</p></div></div>
-      <div class="navodTip"><b>💡 Tip</b><p>Keď sa úloha nedá ťuknúť druhýkrát, buď ešte čaká na rodiča, alebo má vyčerpaný denný limit (napríklad zuby najviac dvakrát za deň).</p></div></article>
-      <article class="situacia" id="obchod" hidden>
-      <div class="situaciaHlava"><span class="stitok">Ako sa používa PointJar</span><h2>🎁 Odmeny, ciele a level</h2><p class="navodUvod">Za body si dieťa vyberá odmeny, ktoré ste si doma dohodli.</p></div>
-      <div class="navodZabery"><img src="assets/navod/sk-obchod.webp" width="270" height="587" loading="lazy" alt="Obchod s odmenami a cieľom"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Výmena</h3><p>Na odmenu, na ktorú má, ťukne „Vymeniť za … b“. Body sa odložia bokom, kým rodič žiadosť potvrdí, a žiadosť sa dá dovtedy vziať späť.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Šetrenie na cieľ</h3><p>Pri drahšej odmene ťukne „Chcem si naň šetriť“ a odmena sa stane cieľom. Džbán na Domove potom ukazuje, koľko ešte chýba. Cieľ môže mať naraz jeden.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Level</h3><p>Rastie zo všetkých získaných bodov a nikdy neklesá, ani po zrážke, ani po výmene za odmenu. Míňa sa zostatok, nie úspechy.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Prázdny obchod</h3><p>Keď v obchode nič nie je, dieťa môže rodičom ťuknutím na „Poslať prosbu 💬“ pripomenúť, aby odmeny pridali.</p></div></div>
-      </article>
-      <article class="situacia" id="schvalit" hidden>
-      <div class="situaciaHlava"><span class="stitok">Ako sa používa PointJar</span><h2>✅ Schvaľovanie</h2><p class="navodUvod">Rodič má päť záložiek: Schváliť, Body, História, Katalóg a Rodina. Všetko, čo deti nahlásili, čaká v záložke Schváliť ako balíček kariet.</p></div>
-      <div class="navodZabery"><img src="assets/navod/sk-schvalit.webp" width="270" height="587" loading="lazy" alt="Schváliť: karta s nahlásenou úlohou"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Karta</h3><p>Na karte je, kto a čo nahlásil, za koľko bodov a koľko bude mať po schválení. Ak dieťa nahralo odkaz, prehráš si ho priamo na karte.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Potvrdiť alebo Neschváliť</h3><p>Rozhoduje sa jedným ťuknutím na „✓ Potvrdiť“ alebo „Neschváliť“. Potiahnutím karty sa len listuje, nič sa ním nerozhodne.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Odvolanie</h3><p>Do 24 hodín sa rozhodnutie dá vrátiť cez „↺ Odvolať rozhodnutie“, aj po zavretí appky. Ak dieťa schválené body medzitým minulo, appka upozorní, že zostatok pôjde do mínusu.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Viac úloh naraz</h3><p>Keď čakajú aspoň tri úlohy, pod balíčkom je „Potvrdiť všetky úlohy“. Žiadosti o odmenu sa potvrdzujú jednotlivo.</p></div></div>
-      <div class="krokSit"><span class="znakSit">5</span><div><h3 class="navodPodnadpis">Hlasová odpoveď</h3><p>Ťukni na „Odpovedať hlasom“, nahraj odpoveď a pošli ju. Dieťaťu príde hneď, aj pred rozhodnutím, takže to môže byť aj otázka.</p></div></div>
-      <div class="krokSit"><span class="znakSit">6</span><div><h3 class="navodPodnadpis">Priamo z notifikácie</h3><p>Pri nahlásenej úlohe sú v notifikácii tlačidlá Schváliť, Zamietnuť a Neskôr. Na iPhone sa pred rozhodnutím vyžiada Face ID alebo kód telefónu, na Androide sa otvorí appka.</p></div></div>
-      </article>
-      <article class="situacia" id="body" hidden>
-      <div class="situaciaHlava"><span class="stitok">Ako sa používa PointJar</span><h2>⚡ Zapisovanie bodov</h2><p class="navodUvod">Body môžeš zapísať aj sám, keď niečo dobré vidíš, bez toho, aby dieťa niečo nahlasovalo.</p></div>
-      <div class="navodZabery"><img src="assets/navod/sk-body.webp" width="270" height="587" loading="lazy" alt="Rýchle body: výber dieťaťa a dôvodu, tlačidlo Zapísať"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Rýchle body</h3><p>V záložke Body vyber dieťa (pri viacerých deťoch) a za čo. Vlastnú sumu a dôvod napíšeš cez „± Iný počet bodov“. Dole sa ukáže tlačidlo „Mia: zapísať +N b“ a po potvrdení sú body hneď pripísané.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Zrážky</h3><p>Mínusové položky alebo „− Odobrať“ pri vlastnej sume. Zrážka sa pred zápisom pýta na potvrdenie, má denný strop a zostatok nikdy neklesne pod nulu.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Keď sa pomýliš</h3><p>V Histórii pod zápismi má každý tvoj zápis 24 hodín tlačidlo „Vrátiť“. Vznikne protizápis, nič sa nemaže.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Hlasové odkazy</h3><p>V Histórii pri úlohe si prehráš odkaz dieťaťa aj svoju odpoveď a „Vymazať odkaz“ ich zmaže hneď. Inak sa mažú samy, spravidla 3 dni po vypočutí, najneskôr po 30 dňoch.</p></div></div>
-      </article>
-      <article class="situacia" id="katalog" hidden>
-      <div class="situaciaHlava"><span class="stitok">Ako sa používa PointJar</span><h2>📋 Úlohy, odmeny a mínusy</h2><p class="navodUvod">Katalóg je spoločný pre celú rodinu, body, cieľ a história sú pre každé dieťa zvlášť.</p></div>
-      <div class="navodZabery"><img src="assets/navod/sk-katalog.webp" width="270" height="587" loading="lazy" alt="Katalóg úloh, odmien a mínusov"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Nová úloha alebo mínus</h3><p>Katalóg → Úlohy alebo Mínusy → „Nové správanie“: názov, body (mínus znamená zrážku), ikona z mriežky, kategória a koľkokrát za deň sa dá zapísať.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Nová odmena</h3><p>Katalóg → Odmeny → „Nová odmena“: názov, cena v bodoch, ikona a voliteľne fotka z telefónu.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Úprava a vypnutie</h3><p>Pri položke ťukni na „Upraviť“. „Vypnúť (skryť z ponuky)“ ju schová deťom aj z rýchlych bodov, história ostane.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Kto katalóg mení</h3><p>Rodič. Divák ho len vidí.</p></div></div>
-      </article>
-      <article class="situacia" id="pohlad" hidden>
-      <div class="situaciaHlava"><span class="stitok">Ako sa používa PointJar</span><h2>👀 Prepínanie pohľadov</h2><p class="navodUvod">Pilulka vpravo hore prepína medzi pohľadom dieťaťa, Rodičom a Rodinou.</p></div>
-      <div class="navodZabery"><img src="assets/navod/sk-pohlad.webp" width="270" height="587" loading="lazy" alt="Hárok Pohľad: deti, Rodič a Rodina"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Na telefóne rodiča</h3><p>V hárku Pohľad je každé dieťa (aj s počtom úloh, ktoré čakajú), Rodič na schvaľovanie a body a Rodina s členmi a nastaveniami.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Na tablete s viac deťmi</h3><p>Hárok ukáže len deti. Dieťa, ktoré má PIN, ho musí zadať.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Zámok rodiča</h3><p>V Moje konto si zapneš Face ID alebo odtlačok prsta pri každom vstupe do rodičovskej časti: pri štarte, z notifikácie aj pri prepnutí z pohľadu dieťaťa. Po 5 minútach v pozadí sa zamkne znova.</p></div></div>
-      <div class="navodTip"><b>💡 Tip</b><p>Zámok rodiča sa oplatí, keď sa dieťa hrá na tvojom telefóne: v pohľade dieťaťa môže úlohy len nahlásiť, schváliť si ich samo nevie.</p></div></article>
-      <article class="situacia" id="clenovia" hidden>
-      <div class="situaciaHlava"><span class="stitok">Ako sa používa PointJar</span><h2>🏠 Rodina a členovia</h2><p class="navodUvod">V záložke Rodina sú deti, dospelí a zariadenia detí.</p></div>
-      <div class="navodZabery"><img src="assets/navod/sk-rodina.webp" width="270" height="587" loading="lazy" alt="Záložka Rodina s deťmi a riadkami Nastavenia a Podporiť PointJar"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Druhý rodič alebo babka</h3><p>„Pridať člena rodiny“ → „Ďalší dospelý“ (rovnaké práva ako ty) alebo „Niekto, kto len sleduje“. Prístup dostane kódom (8 znakov, platí 7 dní, dá sa použiť raz) alebo pozvánkou e-mailom, ktorá platí 14 dní.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Stav pri mene</h3><p>Aktívny, Pozvánka čaká, Vypršala, Bez prístupu alebo Pozastavený. Ťuknutím na člena ho premenuješ, zmeníš mu rolu, vydáš nový kód alebo pozvánku zrušíš.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Pozastaviť a odstrániť</h3><p>Pozastavený člen stratí prístup hneď, ale ostane v zozname a prístup mu vrátiš jedným ťuknutím. „Odstrániť z rodiny“ ho zo zoznamu zmaže, jeho body a história ostanú rodine.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Dieťa</h3><p>Po ťuknutí na dieťa mu zmeníš meno, avatara a PIN pre spoločný tablet.</p></div></div>
-      </article>
-      <article class="situacia" id="upozornenia" hidden>
-      <div class="situaciaHlava"><span class="stitok">Ako sa používa PointJar</span><h2>🔔 Upozornenia</h2><p class="navodUvod">Notifikácie si každý dospelý nastaví sám v Moje konto, deťom ich nastavuje rodič.</p></div>
-      
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Kategórie</h3><p>Úlohy, Odmeny, Cieľ a level, Členovia rodiny a Novinky od PointJar (tie len ak si ich zapneš). Nastavenie platí pre notifikácie aj e-maily.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Povolenie</h3><p>Appka sa na povolenie spýta, keď dáva zmysel: na konci zakladania rodiny, ak dieťa dostalo prístup, alebo po prvom schválení. Ak sú notifikácie vypnuté, v Schváliť a v Moje konto uvidíš pás s tlačidlom „Zapnúť“.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Pripomienky a tiché hodiny</h3><p>Keď úloha čaká niekoľko hodín, appka rodičom pripomenie. V tichých hodinách (Pravidlá rodiny) pripomienky nechodia a ostatné notifikácie prídu potichu, bez zvuku.</p></div></div>
-      </article>
-      <article class="situacia" id="nastavenia" hidden>
-      <div class="situaciaHlava"><span class="stitok">Ako sa používa PointJar</span><h2>⚙️ Konto, pravidlá a odchod</h2><p class="navodUvod">Moje konto otvoríš v záložke Rodina riadkom „Nastavenia“.</p></div>
-      
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Pravidlá rodiny</h3><p>Max. zrážka za deň (predvolene 100 b), body na jeden level (predvolene 500 b) a tiché hodiny. V časti Zmeny vidíš, kto čo a kedy upravil.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Jazyk a vzhľad</h3><p>Jazyk appky, svetlý alebo tmavý režim (alebo podľa systému), farba a vzhľad spodnej lišty.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Opustiť rodinu</h3><p>Dospelý odíde sám v Moje konto, keď odpíše názov rodiny. Ak si posledný rodič a v rodine je ďalší dospelý, appka sa spýta, kto ju bude spravovať po tebe. Dieťa rodinu neopúšťa, odstráni ho rodič.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Zrušiť rodinu</h3><p>V Pravidlách rodiny úplne dole, po odpísaní názvu. Zmažú sa body, úlohy, odmeny aj história, kontá ostatných členov ostanú.</p></div></div>
-      <div class="krokSit"><span class="znakSit">5</span><div><h3 class="navodPodnadpis">Zmazať konto</h3><p>Moje konto → „Zmazať konto“. Profil aj prihlasovacie konto sa odstránia hneď.</p></div></div>
-      <div class="krokSit"><span class="znakSit">6</span><div><h3 class="navodPodnadpis">Podporiť PointJar</h3><p>V Rodine riadok 💛 „Podporiť PointJar“: dobrovoľný príspevok cez App Store alebo Google Play, hodnotenie appky alebo odporúčanie ďalšej rodine. Appka zostáva celá zadarmo.</p></div></div>
-      </article>
-      <article class="situacia" id="problemy" hidden>
-      <div class="situaciaHlava"><span class="stitok">Ako sa používa PointJar</span><h2>🆘 Niečo nesedí</h2><p class="navodUvod">Najčastejšie zádrhele a čo s nimi.</p></div>
-      
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Vidím len obrazovku s kódom</h3><p>Tvoje konto ešte nie je v žiadnej rodine. Popros rodiča o kód, alebo ťukni na „Nemáš kód? Požiadaj rodinu 📤“ a pošli mu správu. Prípadne si ako rodič založ vlastnú rodinu.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Kód neplatí</h3><p>Buď už bol použitý, vypršal, alebo rodič medzitým vydal nový. 6-znakový kód patrí do „Pripojiť zariadenie dieťaťa 📱“ bez prihlásenia, 8-znakový do „Mám kód od rodiny“ po prihlásení.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Pozvaný nevidí rodinu</h3><p>Musí sa prihlásiť presne tou adresou, na ktorú prišla pozvánka. V Rodine pri jeho mene vidíš stav pozvánky. Najistejší je kód.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Nechodia notifikácie</h3><p>Skontroluj povolenie v nastaveniach telefónu a kategórie v Moje konto.</p></div></div>
-      <div class="krokSit"><span class="znakSit">5</span><div><h3 class="navodPodnadpis">Android: notifikácie meškajú</h3><p>Niektoré telefóny (najmä Samsung a Xiaomi) pri šetrení batérie uspia appky na pozadí a notifikácie potom prídu až po otvorení PointJar. V nastaveniach telefónu otvor Aplikácie → PointJar → Batéria a zvoľ „Bez obmedzení“. Na Xiaomi zapni aj Automatické spustenie.</p></div></div>
-      <div class="krokSit"><span class="znakSit">6</span><div><h3 class="navodPodnadpis">Kto čo zmenil</h3><p>Pravidlá rodiny → Zmeny: kto, čo, z akej hodnoty na akú a kedy.</p></div></div>
-      <div class="krokSit"><span class="znakSit">7</span><div><h3 class="navodPodnadpis">Nič nepomohlo</h3><p>Napíš nám v Moje konto cez „💬 Napíš nám“. Odpovedáme zvyčajne do jedného pracovného dňa.</p></div></div>
-      </article>
-      <article class="situacia" id="faq" hidden>
-      <div class="situaciaHlava"><span class="stitok">Ako sa používa PointJar</span><h2>Časté otázky</h2></div>
-      <details><summary>Máme viac detí, dá sa to?</summary><p>Áno. Pri zakladaní rodiny ich zadáš až šesť a ďalšie pridáš kedykoľvek v Rodine. Každé dieťa má vlastné body, cieľ aj históriu, úlohy a odmeny sú spoločné.</p></details>
-      <details><summary>Klesne level po zrážke alebo výmene za odmenu?</summary><p>Nie. Level rastie zo všetkých získaných bodov a nikdy neklesá. Zrážky a odmeny znižujú len zostatok v džbáne.</p></details>
-      <details><summary>Koľko bodov môžem dieťaťu zobrať za deň?</summary><p>Spolu najviac denný strop z Pravidiel rodiny a nikdy pod nulu. Väčšia zrážka sa sama zníži.</p></details>
-      <details><summary>Ako si dieťa zmení avatara?</summary><p>Ťukne na svojho avatara pri pozdrave na Domove a vyberie si postavičku. Rodič ho zmení v Rodine po ťuknutí na dieťa.</p></details>
-      <details><summary>Kto počuje hlasové odkazy?</summary><p>Len členovia vašej rodiny. Ukladajú sa v Európskej únii a mažú sa samy, spravidla 3 dni po vypočutí, najneskôr po 30 dňoch. Rodič ich môže vymazať aj skôr.</p></details>
-      <details><summary>Stojí appka niečo?</summary><p>Nie. PointJar je zadarmo, bez reklám a bez predplatného. Ak chceš, môžeš v Rodine cez „Podporiť PointJar“ dobrovoľne prispieť na prevádzku.</p></details>
-      <details><summary>Prečo appka vznikla a odkiaľ sú úlohy a odmeny?</summary><p>V Moje konto je text „Prečo vznikol PointJar“ so štúdiami, z ktorých vychádza katalóg. Je tam aj číslo verzie appky, ktoré sa hodí, keď nám niečo hlásiš.</p></details></article>
-      <article class="situacia" id="delete-account" hidden>
-      <div class="situaciaHlava"><span class="stitok">Vymazať konto</span><h2>Zmazanie konta a údajov</h2></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><p>Otvor PointJar a prihlás sa.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><p>V záložke <strong>Rodina</strong> klepni na <strong>Nastavenia</strong> (Moje konto).</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><p>Klepni na <strong>Zmazať konto</strong> a potvrď.</p></div></div>
-      <p class="blokText" style="margin-top:16px">Tvoj profil aj prihlasovacie konto sa odstránia okamžite a nenávratne. Ak si posledný rodič v rodine, zmaže sa celá rodina vrátane všetkých bodov, úloh, odmien a histórie. Ak sa do appky nedostaneš, napíš nám a údaje zmažeme za teba.</p></article>
-      
-  <div class="kostra" hidden aria-hidden="true"><div></div><div></div><div></div></div>
-  <div class="ovladanie" data-stav="Zobrazené {n} z {m}" data-pridane="Pridané: {x}. Zobrazené {n} z {m}."
-       data-pauza-zap="▶ Pokračovať v načítavaní" data-pauza-vyp="⏸ Pozastaviť automatické načítavanie" data-pauza-hlaska="Automatické načítavanie je pozastavené.">
-    <button type="button" class="viac">Načítať ďalšie</button>
-    <button type="button" class="pauza" aria-pressed="false">⏸ Pozastaviť automatické načítavanie</button>
-    <span class="stavRiadok pocet"></span>
-  </div>
-  <p class="stavRiadok hlaska" role="status" aria-live="polite"></p>
-  <div class="koniec" hidden>
-    <h2>To je celé</h2>
-    <p class="blokText" style="margin:8px auto 0">Ostatné stránky nájdeš v odkazoch dole.</p>
-  </div>
-    </div>
-  </div>
-  <div class="card podporaKarta">
-    <h2>💛 Podporiť projekt</h2>
-    <p>Zadarmo pre teba, nie pre nás: servery, úložisko, obchody s aplikáciami aj doména sa platia. Ak ti PointJar pomáha doma, môžeš nám prispieť ľubovoľnou sumou.</p>
-    <a class="prelik prelikPodpora" href="./podpor.html">Podporiť projekt ›</a>
-  </div></div>
-<div data-lang="cs">
-  <div class="card hero">
-    <h2>Jak funguje PointJar</h2>
-    <p>Rodinná appka o bodech: dítě sbírá body za úkoly a dobré chování a mění je za odměny, které schvaluje rodič.</p>
-  </div>
-  <div class="sitObal sbokom">
-    <aside class="bok" aria-label="Návod">
-      <span class="kurzor" aria-hidden="true"></span>
-      <a href="#start"><span class="bodka"></span>Začínáme</a>
-      <a href="#role"><span class="bodka"></span>Kdo je v rodině</a>
-      <a href="#pristup"><span class="bodka"></span>Přístup pro dítě</a>
-      <a href="#dieta"><span class="bodka"></span>Jak to vidí dítě</a>
-      <a href="#obchod"><span class="bodka"></span>Odměny, cíle a level</a>
-      <a href="#schvalit"><span class="bodka"></span>Schvalování</a>
-      <a href="#body"><span class="bodka"></span>Zapisování bodů</a>
-      <a href="#katalog"><span class="bodka"></span>Úkoly, odměny a mínusy</a>
-      <a href="#pohlad"><span class="bodka"></span>Přepínání pohledů</a>
-      <a href="#clenovia"><span class="bodka"></span>Rodina a členové</a>
-      <a href="#upozornenia"><span class="bodka"></span>Upozornění</a>
-      <a href="#nastavenia"><span class="bodka"></span>Účet, pravidla a odchod</a>
-      <a href="#problemy"><span class="bodka"></span>Něco nesedí</a>
-      <a href="#faq"><span class="bodka"></span>Časté otázky</a>
-      <a href="#delete-account"><span class="bodka"></span>Smazat účet</a>
-    </aside>
-    <div>
-      <article class="situacia" id="start">
-      <div class="situaciaHlava"><span class="stitok">Jak se používá PointJar</span><h2>🚀 Začínáme</h2><p class="navodUvod">Rodič založí rodinu, ostatní se přidají kódem. Celé to trvá pár minut.</p></div>
-      
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Přihlášení</h3><p>Přihlašuje se účtem Google, na iPhonu a iPadu i účtem Apple. Na Androidu přihlášení přes Apple není, takže kdo se jednou přihlásil přes Apple, na Androidu se do svého účtu nedostane.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Založení rodiny</h3><p>Ťukni na „Zakládám novou rodinu“, napiš své jméno a jméno dítěte (při zakládání až šest dětí). Název rodiny je nepovinný. Rodina hned dostane startovní katalog úkolů a odměn, který si upravíš podle sebe.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Mám kód od rodiny</h3><p>Druhý rodič, babička nebo dítě s vlastním účtem ťukne na „Mám kód od rodiny“ a zadá 8znakový kód (například ABCD-1234). Uvidí, ke které rodině a v jaké roli se připojuje, a vstoupí až po potvrzení.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Další členové</h3><p>Na konci zakládání appka nabídne dát dětem přístup a přidat další dospělé. Nic není povinné, všechno jde dodělat později v záložce Rodina.</p></div></div>
-      <div class="navodTip"><b>💡 Tip</b><p>Než založíš rodinu, podívej se na „Prohlédnout si demo bez přihlášení 👀“. Ukáže pohled dítěte i rodiče s vymyšlenými dětmi a nic se v něm neukládá.</p></div></article>
-      <article class="situacia" id="role" hidden>
-      <div class="situaciaHlava"><span class="stitok">Jak se používá PointJar</span><h2>👨‍👩‍👧 Kdo je v rodině</h2><p class="navodUvod">Každý člen má jednu roli: rodič, dítě nebo divák.</p></div>
-      
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Rodič</h3><p>Schvaluje úkoly a odměny, zapisuje body, upravuje katalog, přidává členy a nastavuje pravidla. Každý další rodič má stejná práva.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Dítě</h3><p>Sbírá body, ťuká hotové úkoly a šetří na odměny. Vlastní zařízení nepotřebuje: dokud nemá přístup, body mu zapisuje rodič.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Divák</h3><p>Babička, děda nebo chůva. Všechno vidí, nic nemění a na obrazovce má větu „Díváš se jako divák“.</p></div></div>
-      </article>
-      <article class="situacia" id="pristup" hidden>
-      <div class="situaciaHlava"><span class="stitok">Jak se používá PointJar</span><h2>📱 Přístup pro dítě</h2><p class="navodUvod">Dítě může ťukat úkoly na vlastním zařízení, na společném tabletu nebo s tebou na tvém telefonu.</p></div>
-      
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Kde začít</h3><p>V záložce Rodina ťukni na „Přidat člena rodiny“ → Dítě, nebo u dítěte bez přístupu na „Dát přístup“. Průvodce se zeptá, kde bude dítě ťukat úkoly.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Vlastní telefon nebo tablet</h3><p>Bez e-mailu a bez účtu. Appka ukáže 6znakový kód, který platí 15 minut. Na zařízení dítěte ťukni na přihlašovací obrazovce na „Připojit zařízení dítěte 📱“ a kód zadej. Když se zařízení připojí, v průvodci naskočí „✓ … je připojené“.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Dítě s vlastním účtem</h3><p>Pokud má dítě vlastní účet Google nebo Apple, ťukni v průvodci na odkaz „… má vlastní účet Google nebo Apple“. Dostaneš 8znakový kód na 7 dní a dítě ho zadá v „Mám kód od rodiny“.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Na mém telefonu, se mnou</h3><p>Dítě ťuká úkoly na tvém telefonu v pohledu dítěte (pilulka vpravo nahoře). Nahlášený úkol čeká ⏳ stejně jako na tabletu a potvrdíš ho v záložce Schválit.</p></div></div>
-      <div class="krokSit"><span class="znakSit">5</span><div><h3 class="navodPodnadpis">Více dětí na jednom tabletu</h3><p>Při párování vybereš, které děti tablet zvládne, a přepíná se mezi nimi klepnutím na jméno vpravo nahoře. Aby si sourozenci nechodili navzájem do profilu, nastav každému PIN (4 až 8 číslic) v Rodině po ťuknutí na dítě.</p></div></div>
-      <div class="krokSit"><span class="znakSit">6</span><div><h3 class="navodPodnadpis">Zařízení</h3><p>V Rodině v bloku „Zařízení dětí“ vidíš, kdy se které zařízení naposledy použilo, a jedním ťuknutím ho odpojíš.</p></div></div>
-      </article>
-      <article class="situacia" id="dieta" hidden>
-      <div class="situaciaHlava"><span class="stitok">Jak se používá PointJar</span><h2>🧒 Jak to vidí dítě</h2><p class="navodUvod">Dítě má čtyři záložky: Domů, Úkoly, Obchod a Historie.</p></div>
-      <div class="navodZabery"><img src="assets/navod/cs-domov.webp" width="270" height="587" loading="lazy" alt="Domů dítěte: džbán s body a příběhy s úkoly"><img src="assets/navod/cs-harok.webp" width="270" height="587" loading="lazy" alt="List po ťuknutí na úkol: Poslat rodiči nebo nejdřív nahrát vzkaz"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Domů</h3><p>Domů je jako příběhy: každý úkol, který se dnes dá splnit, je jedna celá obrazovka s velkým kruhem, názvem a body. Mezi úkoly se listuje tažením do strany, džbán s body, levelem a cílem je pořád nahoře.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Nahlášení úkolu</h3><p>Na Domů dítě podrží prst na kruhu hotového úkolu, dokud se kruh nenaplní („Podrž“) — úkol se nahlásí rovnou. V Úkolech ťuknutí na čtvereček otevře list s názvem a body: „Poslat rodiči“ úkol nahlásí, „Nejdřív nahrát vzkaz 🎤“ k němu přidá hlasový vzkaz (nejvýš 20 sekund).</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Čeká ⏳</h3><p>Nahlášený úkol čeká na rodiče a jeho body „čekají nad džbánem“. Do džbánu spadnou, až to rodič potvrdí. Dokud nerozhodl, jde nahlášení ťuknutím na úkol vzít zpět.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Úkoly a Historie</h3><p>V Úkolech jsou všechny úkoly podle kategorií se čtverečkem, který otevře stejný list. Historie ukazuje po dnech schválené i neuznané úkoly, odměny, srážky a hlasové odpovědi rodiče.</p></div></div>
-      <div class="navodTip"><b>💡 Tip</b><p>Když úkol nejde ťuknout podruhé, buď ještě čeká na rodiče, nebo má vyčerpaný denní limit (například zuby nejvýš dvakrát za den).</p></div></article>
-      <article class="situacia" id="obchod" hidden>
-      <div class="situaciaHlava"><span class="stitok">Jak se používá PointJar</span><h2>🎁 Odměny, cíle a level</h2><p class="navodUvod">Za body si dítě vybírá odměny, na kterých jste se doma domluvili.</p></div>
-      <div class="navodZabery"><img src="assets/navod/cs-obchod.webp" width="270" height="587" loading="lazy" alt="Obchod s odměnami a cílem"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Výměna</h3><p>Na odměnu, na kterou má, ťukne „Vyměnit za … b“. Body se odloží stranou, dokud rodič žádost nepotvrdí, a žádost jde do té doby vzít zpět.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Šetření na cíl</h3><p>U dražší odměny ťukne „Chci si na to šetřit“ a odměna se stane cílem. Džbán na Domů pak ukazuje, kolik ještě chybí. Cíl může mít najednou jeden.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Level</h3><p>Roste ze všech získaných bodů a nikdy neklesá, ani po srážce, ani po výměně za odměnu. Utrácí se zůstatek, ne úspěchy.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Prázdný obchod</h3><p>Když v obchodě nic není, dítě může rodičům ťuknutím na „Poslat prosbu 💬“ připomenout, aby odměny přidali.</p></div></div>
-      </article>
-      <article class="situacia" id="schvalit" hidden>
-      <div class="situaciaHlava"><span class="stitok">Jak se používá PointJar</span><h2>✅ Schvalování</h2><p class="navodUvod">Rodič má pět záložek: Schválit, Body, Historie, Katalog a Rodina. Všechno, co děti nahlásily, čeká v záložce Schválit jako balíček karet.</p></div>
-      <div class="navodZabery"><img src="assets/navod/cs-schvalit.webp" width="270" height="587" loading="lazy" alt="Schválit: karta s nahlášeným úkolem"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Karta</h3><p>Na kartě je, kdo a co nahlásil, za kolik bodů a kolik bude mít po schválení. Pokud dítě nahrálo vzkaz, přehraješ si ho přímo na kartě.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Potvrdit nebo Neschválit</h3><p>Rozhoduje se jedním ťuknutím na „✓ Potvrdit“ nebo „Neschválit“. Potažením karty se jen listuje, nic se jím nerozhodne.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Odvolání</h3><p>Do 24 hodin jde rozhodnutí vrátit přes „↺ Odvolat rozhodnutí“, i po zavření appky. Pokud dítě schválené body mezitím utratilo, appka upozorní, že zůstatek půjde do mínusu.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Více úkolů najednou</h3><p>Když čekají aspoň tři úkoly, pod balíčkem je „Potvrdit všechny úkoly“. Žádosti o odměnu se potvrzují jednotlivě.</p></div></div>
-      <div class="krokSit"><span class="znakSit">5</span><div><h3 class="navodPodnadpis">Hlasová odpověď</h3><p>Ťukni na „Odpovědět hlasem“, nahraj odpověď a pošli ji. Dítěti přijde hned, i před rozhodnutím, takže to může být i otázka.</p></div></div>
-      <div class="krokSit"><span class="znakSit">6</span><div><h3 class="navodPodnadpis">Přímo z notifikace</h3><p>U nahlášeného úkolu jsou v notifikaci tlačítka Schválit, Zamítnout a Později. Na iPhonu se před rozhodnutím vyžádá Face ID nebo kód telefonu, na Androidu se otevře appka.</p></div></div>
-      </article>
-      <article class="situacia" id="body" hidden>
-      <div class="situaciaHlava"><span class="stitok">Jak se používá PointJar</span><h2>⚡ Zapisování bodů</h2><p class="navodUvod">Body můžeš zapsat i sám, když vidíš něco dobrého, aniž by dítě cokoli hlásilo.</p></div>
-      <div class="navodZabery"><img src="assets/navod/cs-body.webp" width="270" height="587" loading="lazy" alt="Rychlé body: výběr dítěte a důvodu, tlačítko Zapsat"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Rychlé body</h3><p>V záložce Body vyber dítě (u více dětí) a za co. Vlastní částku a důvod napíšeš přes „± Jiný počet bodů“. Dole se ukáže tlačítko „Mia: zapsat +N b“ a po potvrzení jsou body hned připsané.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Srážky</h3><p>Mínusové položky nebo „− Odebrat“ u vlastní částky. Srážka se před zápisem ptá na potvrzení, má denní strop a zůstatek nikdy neklesne pod nulu.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Když se spleteš</h3><p>V Historii pod zápisy má každý tvůj zápis 24 hodin tlačítko „Vrátit“. Vznikne protizápis, nic se nemaže.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Hlasové vzkazy</h3><p>V Historii u úkolu si přehraješ vzkaz dítěte i svou odpověď a „Smazat vzkaz“ je smaže hned. Jinak se mažou samy, zpravidla 3 dny po poslechnutí, nejpozději po 30 dnech.</p></div></div>
-      </article>
-      <article class="situacia" id="katalog" hidden>
-      <div class="situaciaHlava"><span class="stitok">Jak se používá PointJar</span><h2>📋 Úkoly, odměny a mínusy</h2><p class="navodUvod">Katalog je společný pro celou rodinu, body, cíl a historie jsou pro každé dítě zvlášť.</p></div>
-      <div class="navodZabery"><img src="assets/navod/cs-katalog.webp" width="270" height="587" loading="lazy" alt="Katalog úkolů, odměn a mínusů"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Nový úkol nebo mínus</h3><p>Katalog → Úkoly nebo Mínusy → „Nové chování“: název, body (mínus znamená srážku), ikona z mřížky, kategorie a kolikrát za den jde zapsat.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Nová odměna</h3><p>Katalog → Odměny → „Nová odměna“: název, cena v bodech, ikona a volitelně fotka z telefonu.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Úprava a vypnutí</h3><p>U položky ťukni na „Upravit“. „Vypnout (skrýt z nabídky)“ ji schová dětem i z rychlých bodů, historie zůstane.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Kdo katalog mění</h3><p>Rodič. Divák ho jen vidí.</p></div></div>
-      </article>
-      <article class="situacia" id="pohlad" hidden>
-      <div class="situaciaHlava"><span class="stitok">Jak se používá PointJar</span><h2>👀 Přepínání pohledů</h2><p class="navodUvod">Pilulka vpravo nahoře přepíná mezi pohledem dítěte, Rodičem a Rodinou.</p></div>
-      <div class="navodZabery"><img src="assets/navod/cs-pohlad.webp" width="270" height="587" loading="lazy" alt="List Pohled: děti, Rodič a Rodina"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Na telefonu rodiče</h3><p>V listu Pohled je každé dítě (i s počtem úkolů, které čekají), Rodič na schvalování a body a Rodina se členy a nastavením.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Na tabletu s více dětmi</h3><p>List ukáže jen děti. Dítě, které má PIN, ho musí zadat.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Zámek rodiče</h3><p>V Můj účet si zapneš Face ID nebo otisk prstu při každém vstupu do rodičovské části: při startu, z notifikace i při přepnutí z pohledu dítěte. Po 5 minutách na pozadí se zamkne znovu.</p></div></div>
-      <div class="navodTip"><b>💡 Tip</b><p>Zámek rodiče se vyplatí, když si dítě hraje na tvém telefonu: v pohledu dítěte může úkoly jen nahlásit, schválit si je samo neumí.</p></div></article>
-      <article class="situacia" id="clenovia" hidden>
-      <div class="situaciaHlava"><span class="stitok">Jak se používá PointJar</span><h2>🏠 Rodina a členové</h2><p class="navodUvod">V záložce Rodina jsou děti, dospělí a zařízení dětí.</p></div>
-      <div class="navodZabery"><img src="assets/navod/cs-rodina.webp" width="270" height="587" loading="lazy" alt="Záložka Rodina s dětmi a řádky Nastavení a Podpořit PointJar"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Druhý rodič nebo babička</h3><p>„Přidat člena rodiny“ → „Další dospělý“ (stejná práva jako ty) nebo „Někdo, kdo jen sleduje“. Přístup dostane kódem (8 znaků, platí 7 dní, jde použít jednou) nebo pozvánkou e-mailem, která platí 14 dní.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Stav u jména</h3><p>Aktivní, Pozvánka čeká, Vypršela, Bez přístupu nebo Pozastavený. Ťuknutím na člena ho přejmenuješ, změníš mu roli, vydáš nový kód nebo pozvánku zrušíš.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Pozastavit a odstranit</h3><p>Pozastavený člen ztratí přístup hned, ale zůstane v seznamu a přístup mu vrátíš jedním ťuknutím. „Odstranit z rodiny“ ho ze seznamu smaže, jeho body a historie zůstanou rodině.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Dítě</h3><p>Po ťuknutí na dítě mu změníš jméno, avatara a PIN pro společný tablet.</p></div></div>
-      </article>
-      <article class="situacia" id="upozornenia" hidden>
-      <div class="situaciaHlava"><span class="stitok">Jak se používá PointJar</span><h2>🔔 Upozornění</h2><p class="navodUvod">Notifikace si každý dospělý nastaví sám v Můj účet, dětem je nastavuje rodič.</p></div>
-      
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Kategorie</h3><p>Úkoly, Odměny, Cíl a level, Členové rodiny a Novinky od PointJar (ty jen pokud si je zapneš). Nastavení platí pro notifikace i e-maily.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Povolení</h3><p>Appka se na povolení zeptá, když to dává smysl: na konci zakládání rodiny, pokud dítě dostalo přístup, nebo po prvním schválení. Pokud jsou notifikace vypnuté, ve Schválit a v Můj účet uvidíš pruh s tlačítkem „Zapnout“.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Připomínky a tiché hodiny</h3><p>Když úkol čeká několik hodin, appka rodičům připomene. V tichých hodinách (Pravidla rodiny) připomínky nechodí a ostatní notifikace přijdou potichu, bez zvuku.</p></div></div>
-      </article>
-      <article class="situacia" id="nastavenia" hidden>
-      <div class="situaciaHlava"><span class="stitok">Jak se používá PointJar</span><h2>⚙️ Účet, pravidla a odchod</h2><p class="navodUvod">Můj účet otevřeš v záložce Rodina řádkem „Nastavení“.</p></div>
-      
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Pravidla rodiny</h3><p>Max. srážka za den (výchozí 100 b), body na jeden level (výchozí 500 b) a tiché hodiny. V části Změny vidíš, kdo co a kdy upravil.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Jazyk a vzhled</h3><p>Jazyk appky, světlý nebo tmavý režim (nebo podle systému), barva a vzhled spodní lišty.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Opustit rodinu</h3><p>Dospělý odejde sám v Můj účet, když opíše název rodiny. Pokud jsi poslední rodič a v rodině je další dospělý, appka se zeptá, kdo ji bude spravovat po tobě. Dítě rodinu neopouští, odstraní ho rodič.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Zrušit rodinu</h3><p>V Pravidlech rodiny úplně dole, po opsání názvu. Smažou se body, úkoly, odměny i historie, účty ostatních členů zůstanou.</p></div></div>
-      <div class="krokSit"><span class="znakSit">5</span><div><h3 class="navodPodnadpis">Smazat účet</h3><p>Můj účet → „Smazat účet“. Profil i přihlašovací účet se odstraní hned.</p></div></div>
-      <div class="krokSit"><span class="znakSit">6</span><div><h3 class="navodPodnadpis">Podpořit PointJar</h3><p>V Rodině řádek 💛 „Podpořit PointJar“: dobrovolný příspěvek přes App Store nebo Google Play, hodnocení appky nebo doporučení další rodině. Appka zůstává celá zdarma.</p></div></div>
-      </article>
-      <article class="situacia" id="problemy" hidden>
-      <div class="situaciaHlava"><span class="stitok">Jak se používá PointJar</span><h2>🆘 Něco nesedí</h2><p class="navodUvod">Nejčastější zádrhele a co s nimi.</p></div>
-      
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Vidím jen obrazovku s kódem</h3><p>Tvůj účet ještě není v žádné rodině. Popros rodiče o kód, nebo ťukni na „Nemáš kód? Požádej rodinu 📤“ a pošli mu zprávu. Případně si jako rodič založ vlastní rodinu.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Kód neplatí</h3><p>Buď už byl použit, vypršel, nebo rodič mezitím vydal nový. 6znakový kód patří do „Připojit zařízení dítěte 📱“ bez přihlášení, 8znakový do „Mám kód od rodiny“ po přihlášení.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Pozvaný nevidí rodinu</h3><p>Musí se přihlásit přesně tou adresou, na kterou přišla pozvánka. V Rodině u jeho jména vidíš stav pozvánky. Nejjistější je kód.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Nechodí notifikace</h3><p>Zkontroluj povolení v nastavení telefonu a kategorie v Můj účet.</p></div></div>
-      <div class="krokSit"><span class="znakSit">5</span><div><h3 class="navodPodnadpis">Android: notifikace se zpožďují</h3><p>Některé telefony (hlavně Samsung a Xiaomi) při šetření baterie uspí appky na pozadí a notifikace pak přijdou až po otevření PointJar. V nastavení telefonu otevři Aplikace → PointJar → Baterie a zvol „Bez omezení“. Na Xiaomi zapni i Automatické spouštění.</p></div></div>
-      <div class="krokSit"><span class="znakSit">6</span><div><h3 class="navodPodnadpis">Kdo co změnil</h3><p>Pravidla rodiny → Změny: kdo, co, z jaké hodnoty na jakou a kdy.</p></div></div>
-      <div class="krokSit"><span class="znakSit">7</span><div><h3 class="navodPodnadpis">Nic nepomohlo</h3><p>Napiš nám v Můj účet přes „💬 Napiš nám“. Odpovídáme obvykle do jednoho pracovního dne.</p></div></div>
-      </article>
-      <article class="situacia" id="faq" hidden>
-      <div class="situaciaHlava"><span class="stitok">Jak se používá PointJar</span><h2>Časté otázky</h2></div>
-      <details><summary>Máme více dětí, jde to?</summary><p>Ano. Při zakládání rodiny jich zadáš až šest a další přidáš kdykoli v Rodině. Každé dítě má vlastní body, cíl i historii, úkoly a odměny jsou společné.</p></details>
-      <details><summary>Klesne level po srážce nebo výměně za odměnu?</summary><p>Ne. Level roste ze všech získaných bodů a nikdy neklesá. Srážky a odměny snižují jen zůstatek ve džbánu.</p></details>
-      <details><summary>Kolik bodů můžu dítěti vzít za den?</summary><p>Celkem nejvýš denní strop z Pravidel rodiny a nikdy pod nulu. Větší srážka se sama sníží.</p></details>
-      <details><summary>Jak si dítě změní avatara?</summary><p>Ťukne na svého avatara u pozdravu na Domů a vybere si postavičku. Rodič ho změní v Rodině po ťuknutí na dítě.</p></details>
-      <details><summary>Kdo slyší hlasové vzkazy?</summary><p>Jen členové vaší rodiny. Ukládají se v Evropské unii a mažou se samy, zpravidla 3 dny po poslechnutí, nejpozději po 30 dnech. Rodič je může smazat i dříve.</p></details>
-      <details><summary>Stojí appka něco?</summary><p>Ne. PointJar je zdarma, bez reklam a bez předplatného. Pokud chceš, můžeš v Rodině přes „Podpořit PointJar“ dobrovolně přispět na provoz.</p></details>
-      <details><summary>Proč appka vznikla a odkud jsou úkoly a odměny?</summary><p>V Můj účet je text „Proč vznikl PointJar“ se studiemi, ze kterých vychází katalog. Je tam i číslo verze appky, které se hodí, když nám něco hlásíš.</p></details></article>
-      <article class="situacia" id="delete-account" hidden>
-      <div class="situaciaHlava"><span class="stitok">Smazat účet</span><h2>Smazání účtu a údajů</h2></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><p>Otevři PointJar a přihlas se.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><p>V záložce <strong>Rodina</strong> klepni na <strong>Nastavení</strong> (Můj účet).</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><p>Klepni na <strong>Smazat účet</strong> a potvrď.</p></div></div>
-      <p class="blokText" style="margin-top:16px">Tvůj profil i přihlašovací účet se odstraní okamžitě a nenávratně. Pokud jsi poslední rodič v rodině, smaže se celá rodina včetně všech bodů, úkolů, odměn a historie. Pokud se do appky nedostaneš, napiš nám a údaje smažeme za tebe.</p></article>
-      
-  <div class="kostra" hidden aria-hidden="true"><div></div><div></div><div></div></div>
-  <div class="ovladanie" data-stav="Zobrazeno {n} z {m}" data-pridane="Přidáno: {x}. Zobrazeno {n} z {m}."
-       data-pauza-zap="▶ Pokračovat v načítání" data-pauza-vyp="⏸ Pozastavit automatické načítání" data-pauza-hlaska="Automatické načítání je pozastaveno.">
-    <button type="button" class="viac">Načíst další</button>
-    <button type="button" class="pauza" aria-pressed="false">⏸ Pozastavit automatické načítání</button>
-    <span class="stavRiadok pocet"></span>
-  </div>
-  <p class="stavRiadok hlaska" role="status" aria-live="polite"></p>
-  <div class="koniec" hidden>
-    <h2>To je vše</h2>
-    <p class="blokText" style="margin:8px auto 0">Ostatní stránky najdeš v odkazech dole.</p>
-  </div>
-    </div>
-  </div>
-  <div class="card podporaKarta">
-    <h2>💛 Podpořit projekt</h2>
-    <p>Zdarma pro tebe, ne pro nás: servery, úložiště, obchody s aplikacemi i doména se platí. Pokud ti PointJar doma pomáhá, můžeš nám přispět libovolnou částkou.</p>
-    <a class="prelik prelikPodpora" href="./podpor.html">Podpořit projekt ›</a>
-  </div></div>
-<div data-lang="de">
-  <div class="card hero">
-    <h2>So funktioniert PointJar</h2>
-    <p>Eine Familien-Punkte-App: Kinder sammeln Punkte für Aufgaben und gutes Verhalten und tauschen sie gegen Belohnungen, die ein Elternteil bestätigt.</p>
-  </div>
-  <div class="sitObal sbokom">
-    <aside class="bok" aria-label="Anleitung">
-      <span class="kurzor" aria-hidden="true"></span>
-      <a href="#start"><span class="bodka"></span>Erste Schritte</a>
-      <a href="#role"><span class="bodka"></span>Wer zur Familie gehört</a>
-      <a href="#pristup"><span class="bodka"></span>Zugang für das Kind</a>
-      <a href="#dieta"><span class="bodka"></span>Was das Kind sieht</a>
-      <a href="#obchod"><span class="bodka"></span>Belohnungen, Ziele und Level</a>
-      <a href="#schvalit"><span class="bodka"></span>Freigeben</a>
-      <a href="#body"><span class="bodka"></span>Punkte eintragen</a>
-      <a href="#katalog"><span class="bodka"></span>Aufgaben, Belohnungen und Abzüge</a>
-      <a href="#pohlad"><span class="bodka"></span>Ansicht wechseln</a>
-      <a href="#clenovia"><span class="bodka"></span>Familie und Mitglieder</a>
-      <a href="#upozornenia"><span class="bodka"></span>Benachrichtigungen</a>
-      <a href="#nastavenia"><span class="bodka"></span>Konto, Regeln und Verlassen</a>
-      <a href="#problemy"><span class="bodka"></span>Etwas stimmt nicht</a>
-      <a href="#faq"><span class="bodka"></span>Häufige Fragen</a>
-      <a href="#delete-account"><span class="bodka"></span>Konto löschen</a>
-    </aside>
-    <div>
-      <article class="situacia" id="start">
-      <div class="situaciaHlava"><span class="stitok">So funktioniert PointJar</span><h2>🚀 Erste Schritte</h2><p class="navodUvod">Ein Elternteil gründet die Familie, alle anderen kommen mit einem Code dazu. Das dauert ein paar Minuten.</p></div>
-      
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Anmelden</h3><p>Angemeldet wird mit einem Google-Konto, auf iPhone und iPad auch mit einem Apple-Konto. Auf Android gibt es keine Apple-Anmeldung, wer sich einmal mit Apple angemeldet hat, kommt auf Android nicht in sein Konto.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Familie gründen</h3><p>Tippe auf „Ich gründe eine neue Familie“ und gib deinen Namen und den Namen des Kindes ein (beim Gründen bis zu sechs Kinder). Der Familienname ist freiwillig. Die Familie bekommt sofort einen Startkatalog mit Aufgaben und Belohnungen, den du anpasst.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Ich habe einen Familien-Code</h3><p>Der zweite Elternteil, die Oma oder ein Kind mit eigenem Konto tippt auf „Ich habe einen Familien-Code“ und gibt den 8-stelligen Code ein (zum Beispiel ABCD-1234). Es sieht, welcher Familie und in welcher Rolle es beitritt, und tritt erst nach dem Bestätigen bei.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Weitere Mitglieder</h3><p>Am Ende der Gründung bietet die App an, den Kindern Zugang zu geben und weitere Erwachsene hinzuzufügen. Nichts ist Pflicht, alles geht später im Tab Familie.</p></div></div>
-      <div class="navodTip"><b>💡 Tipp</b><p>Bevor du eine Familie gründest, schau dir „Demo ohne Anmeldung ansehen 👀“ an. Es zeigt die Ansicht des Kindes und der Eltern mit erfundenen Kindern, und nichts wird gespeichert.</p></div></article>
-      <article class="situacia" id="role" hidden>
-      <div class="situaciaHlava"><span class="stitok">So funktioniert PointJar</span><h2>👨‍👩‍👧 Wer zur Familie gehört</h2><p class="navodUvod">Jedes Mitglied hat eine Rolle: Elternteil, Kind oder Zuschauer.</p></div>
-      
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Elternteil</h3><p>Bestätigt Aufgaben und Belohnungen, trägt Punkte ein, bearbeitet den Katalog, fügt Mitglieder hinzu und legt die Regeln fest. Jeder weitere Elternteil hat dieselben Rechte.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Kind</h3><p>Sammelt Punkte, tippt erledigte Aufgaben an und spart auf Belohnungen. Ein eigenes Gerät braucht es nicht: Solange es keinen Zugang hat, tragen die Eltern die Punkte ein.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Zuschauer</h3><p>Oma, Opa oder Babysitter. Sehen alles, ändern nichts und auf dem Bildschirm steht „Du schaust als Zuschauer zu“.</p></div></div>
-      </article>
-      <article class="situacia" id="pristup" hidden>
-      <div class="situaciaHlava"><span class="stitok">So funktioniert PointJar</span><h2>📱 Zugang für das Kind</h2><p class="navodUvod">Ein Kind kann Aufgaben auf dem eigenen Gerät, auf einem gemeinsamen Tablet oder mit dir auf deinem Handy antippen.</p></div>
-      
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Wo anfangen</h3><p>Im Tab Familie auf „Familienmitglied hinzufügen“ → Kind tippen, oder bei einem Kind ohne Zugang auf „Zugang geben“. Der Assistent fragt, wo das Kind Aufgaben antippen wird.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Eigenes Handy oder Tablet</h3><p>Ohne E-Mail und ohne Konto. Die App zeigt einen 6-stelligen Code, der 15 Minuten gilt. Auf dem Gerät des Kindes auf dem Anmeldebildschirm „Gerät eines Kindes verbinden 📱“ antippen und den Code eingeben. Sobald das Gerät verbunden ist, zeigt der Assistent „✓ … ist verbunden“.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Kind mit eigenem Konto</h3><p>Hat das Kind ein eigenes Google- oder Apple-Konto, tippe im Assistenten auf „… hat ein eigenes Google- oder Apple-Konto“. Du bekommst einen 8-stelligen Code für 7 Tage, und das Kind gibt ihn unter „Ich habe einen Familien-Code“ ein.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Auf meinem Handy, mit mir</h3><p>Das Kind tippt Aufgaben auf deinem Handy in der Ansicht des Kindes an (die Pille oben rechts). Eine gemeldete Aufgabe wartet ⏳ genau wie auf dem Tablet und du bestätigst sie im Tab Freigeben.</p></div></div>
-      <div class="krokSit"><span class="znakSit">5</span><div><h3 class="navodPodnadpis">Mehrere Kinder auf einem Tablet</h3><p>Beim Koppeln wählst du, für welche Kinder das Tablet ist, und gewechselt wird mit einem Tipp auf den Namen oben rechts. Damit Geschwister nicht ins Profil des anderen gehen, gib jedem eine PIN (4 bis 8 Ziffern) unter Familie nach einem Tipp auf das Kind.</p></div></div>
-      <div class="krokSit"><span class="znakSit">6</span><div><h3 class="navodPodnadpis">Geräte</h3><p>Unter Familie im Block „Geräte der Kinder“ siehst du, wann welches Gerät zuletzt benutzt wurde, und trennst es mit einem Tipp.</p></div></div>
-      </article>
-      <article class="situacia" id="dieta" hidden>
-      <div class="situaciaHlava"><span class="stitok">So funktioniert PointJar</span><h2>🧒 Was das Kind sieht</h2><p class="navodUvod">Das Kind hat vier Tabs: Start, Aufgaben, Laden und Verlauf.</p></div>
-      <div class="navodZabery"><img src="assets/navod/de-domov.webp" width="270" height="587" loading="lazy" alt="Start des Kindes: das Glas mit Punkten und die Aufgaben-Storys"><img src="assets/navod/de-harok.webp" width="270" height="587" loading="lazy" alt="Blatt nach dem Antippen einer Aufgabe: An Eltern senden oder zuerst eine Nachricht aufnehmen"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Start</h3><p>Start funktioniert wie Storys: Jede Aufgabe, die heute geht, ist ein ganzer Bildschirm mit großem Ring, Name und Punkten. Zwischen den Aufgaben wischt man seitwärts; das Glas mit Punkten, Level und Ziel bleibt oben.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Aufgabe melden</h3><p>Auf Start hält das Kind den Finger auf dem Ring einer erledigten Aufgabe, bis er sich füllt („Halten“) — die Aufgabe wird sofort gemeldet. Unter Aufgaben öffnet ein Tipp auf das Kästchen ein Blatt mit Name und Punkten erscheint: „An Eltern senden“ meldet die Aufgabe, „Zuerst Nachricht aufnehmen 🎤“ hängt eine Sprachnachricht an (höchstens 20 Sekunden).</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Wartet ⏳</h3><p>Eine gemeldete Aufgabe wartet auf die Eltern und ihre Punkte „warten über dem Glas“. Sie fallen hinein, sobald die Eltern bestätigen. Bis dahin lässt sich die Meldung mit einem Tipp auf die Aufgabe zurücknehmen.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Aufgaben und Verlauf</h3><p>Unter Aufgaben stehen alle Aufgaben nach Kategorien mit einem Kästchen, das dasselbe Blatt öffnet. Der Verlauf zeigt Tag für Tag bestätigte und abgelehnte Aufgaben, Belohnungen, Abzüge und die Sprachantworten der Eltern.</p></div></div>
-      <div class="navodTip"><b>💡 Tipp</b><p>Lässt sich eine Aufgabe nicht noch einmal antippen, wartet sie entweder noch auf die Eltern oder ihr Tageslimit ist erreicht (zum Beispiel Zähne höchstens zweimal am Tag).</p></div></article>
-      <article class="situacia" id="obchod" hidden>
-      <div class="situaciaHlava"><span class="stitok">So funktioniert PointJar</span><h2>🎁 Belohnungen, Ziele und Level</h2><p class="navodUvod">Für Punkte wählt das Kind Belohnungen, die ihr zu Hause vereinbart habt.</p></div>
-      <div class="navodZabery"><img src="assets/navod/de-obchod.webp" width="270" height="587" loading="lazy" alt="Der Laden mit Belohnungen und Ziel"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Eintauschen</h3><p>Bei einer Belohnung, die es sich leisten kann, tippt das Kind auf „Für … P. eintauschen“. Die Punkte werden zurückgelegt, bis die Eltern bestätigen, und bis dahin lässt sich die Anfrage zurücknehmen.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Auf ein Ziel sparen</h3><p>Bei einer teureren Belohnung tippt es auf „Dafür sparen“ und sie wird zum Ziel. Das Glas auf Start zeigt dann, wie viel noch fehlt. Es gibt immer ein Ziel auf einmal.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Level</h3><p>Wächst aus allen verdienten Punkten und sinkt nie, weder nach einem Abzug noch nach dem Eintauschen. Ausgegeben wird der Kontostand, nicht die Erfolge.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Leerer Laden</h3><p>Ist der Laden leer, kann das Kind mit „Bitte senden 💬“ die Eltern erinnern, Belohnungen hinzuzufügen.</p></div></div>
-      </article>
-      <article class="situacia" id="schvalit" hidden>
-      <div class="situaciaHlava"><span class="stitok">So funktioniert PointJar</span><h2>✅ Freigeben</h2><p class="navodUvod">Alles, was die Kinder gemeldet haben, wartet im Tab Freigeben als Kartenstapel.</p></div>
-      <div class="navodZabery"><img src="assets/navod/de-schvalit.webp" width="270" height="587" loading="lazy" alt="Freigeben: eine Karte mit einer gemeldeten Aufgabe"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Die Karte</h3><p>Auf der Karte steht, wer was gemeldet hat, für wie viele Punkte und wie viel es nach der Freigabe hat. Hat das Kind eine Nachricht aufgenommen, spielst du sie direkt auf der Karte ab.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Bestätigen oder Ablehnen</h3><p>Entschieden wird mit einem Tipp auf „✓ Bestätigen“ oder „Ablehnen“. Wischen blättert nur, es entscheidet nie.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Zurücknehmen</h3><p>Innerhalb von 24 Stunden lässt sich eine Entscheidung mit „↺ Entscheidung zurücknehmen“ rückgängig machen, auch nach dem Schließen der App. Hat das Kind die Punkte schon ausgegeben, warnt die App, dass der Kontostand ins Minus geht.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Mehrere Aufgaben auf einmal</h3><p>Warten mindestens drei Aufgaben, steht unter dem Stapel „Alle Aufgaben bestätigen“. Belohnungsanfragen werden einzeln bestätigt.</p></div></div>
-      <div class="krokSit"><span class="znakSit">5</span><div><h3 class="navodPodnadpis">Sprachantwort</h3><p>Tippe auf „Mit Sprache antworten“, nimm die Antwort auf und sende sie. Das Kind bekommt sie sofort, auch vor der Entscheidung, sie kann also auch eine Frage sein.</p></div></div>
-      <div class="krokSit"><span class="znakSit">6</span><div><h3 class="navodPodnadpis">Direkt aus der Benachrichtigung</h3><p>Bei einer gemeldeten Aufgabe hat die Benachrichtigung die Knöpfe Freigeben, Ablehnen und Später. Auf dem iPhone wird vorher Face ID oder der Gerätecode verlangt, auf Android öffnet sich die App.</p></div></div>
-      </article>
-      <article class="situacia" id="body" hidden>
-      <div class="situaciaHlava"><span class="stitok">So funktioniert PointJar</span><h2>⚡ Punkte eintragen</h2><p class="navodUvod">Punkte kannst du auch selbst eintragen, wenn du etwas Gutes siehst, ohne dass das Kind etwas meldet.</p></div>
-      <div class="navodZabery"><img src="assets/navod/de-body.webp" width="270" height="587" loading="lazy" alt="Schnelle Punkte: Kind und Grund wählen, Knopf Eintragen"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Schnelle Punkte</h3><p>Im Tab Punkte wählst du das Kind (bei mehreren Kindern) und wofür. Einen eigenen Betrag und Grund gibst du über „± Andere Punktzahl“ ein. Unten erscheint ein Knopf wie „Mia: +N P. eintragen“ und nach dem Bestätigen sind die Punkte sofort gutgeschrieben.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Abzüge</h3><p>Minus-Einträge oder „− Abziehen“ bei einem eigenen Betrag. Ein Abzug fragt vorher nach, hat ein Tageslimit und der Kontostand fällt nie unter null.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Wenn du dich vertust</h3><p>Im Verlauf unter den Einträgen hat jeder deiner Einträge 24 Stunden lang den Knopf „Rückgängig“. Es entsteht eine Gegenbuchung, nichts wird gelöscht.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Sprachnachrichten</h3><p>Im Verlauf bei einer Aufgabe spielst du die Nachricht des Kindes und deine Antwort ab, und „Nachricht löschen“ entfernt sie sofort. Sonst werden sie automatisch gelöscht, meist 3 Tage nach dem Anhören, spätestens nach 30 Tagen.</p></div></div>
-      </article>
-      <article class="situacia" id="katalog" hidden>
-      <div class="situaciaHlava"><span class="stitok">So funktioniert PointJar</span><h2>📋 Aufgaben, Belohnungen und Abzüge</h2><p class="navodUvod">Der Katalog gilt für die ganze Familie; Punkte, Ziel und Verlauf hat jedes Kind für sich.</p></div>
-      <div class="navodZabery"><img src="assets/navod/de-katalog.webp" width="270" height="587" loading="lazy" alt="Katalog der Aufgaben, Belohnungen und Abzüge"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Neue Aufgabe oder neuer Abzug</h3><p>Katalog → Aufgaben oder Abzüge → „Neues Verhalten“: Name, Punkte (Minus bedeutet Abzug), ein Symbol aus dem Raster, eine Kategorie und wie oft am Tag es eingetragen werden kann.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Neue Belohnung</h3><p>Katalog → Belohnungen → „Neue Belohnung“: Name, Preis in Punkten, Symbol und auf Wunsch ein Foto vom Handy.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Bearbeiten und ausschalten</h3><p>Bei einem Eintrag auf „Bearbeiten“ tippen. „Ausschalten (aus der Liste nehmen)“ blendet ihn für die Kinder und bei den schnellen Punkten aus, der Verlauf bleibt.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Wer den Katalog ändert</h3><p>Ein Elternteil. Zuschauer sehen ihn nur.</p></div></div>
-      </article>
-      <article class="situacia" id="pohlad" hidden>
-      <div class="situaciaHlava"><span class="stitok">So funktioniert PointJar</span><h2>👀 Ansicht wechseln</h2><p class="navodUvod">Die Pille oben rechts wechselt zwischen der Ansicht des Kindes, Eltern und Familie.</p></div>
-      <div class="navodZabery"><img src="assets/navod/de-pohlad.webp" width="270" height="587" loading="lazy" alt="Das Blatt Ansicht: Kinder, Eltern und Familie"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Auf dem Handy der Eltern</h3><p>Das Blatt Ansicht zeigt jedes Kind (mit der Zahl wartender Aufgaben), Eltern zum Freigeben und für Punkte und Familie mit Mitgliedern und Einstellungen.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Auf einem Tablet mit mehreren Kindern</h3><p>Das Blatt zeigt nur die Kinder. Ein Kind mit PIN muss sie eingeben.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Elternsperre</h3><p>Unter Mein Konto schaltest du Face ID oder Fingerabdruck für jeden Zugang zum Elternbereich ein: beim Start, aus einer Benachrichtigung und beim Wechsel aus der Ansicht des Kindes. Nach 5 Minuten im Hintergrund sperrt sie wieder.</p></div></div>
-      <div class="navodTip"><b>💡 Tipp</b><p>Die Elternsperre lohnt sich, wenn ein Kind auf deinem Handy spielt: In der Ansicht des Kindes kann es Aufgaben nur melden, nicht selbst freigeben.</p></div></article>
-      <article class="situacia" id="clenovia" hidden>
-      <div class="situaciaHlava"><span class="stitok">So funktioniert PointJar</span><h2>🏠 Familie und Mitglieder</h2><p class="navodUvod">Im Tab Familie stehen die Kinder, die Erwachsenen und die Geräte der Kinder.</p></div>
-      <div class="navodZabery"><img src="assets/navod/de-rodina.webp" width="270" height="587" loading="lazy" alt="Der Tab Familie mit Kindern und den Zeilen Einstellungen und PointJar unterstützen"></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Zweiter Elternteil oder Oma</h3><p>„Familienmitglied hinzufügen“ → „Weiterer Erwachsener“ (dieselben Rechte wie du) oder „Jemand, der nur zusieht“. Zugang gibt es per Code (8 Zeichen, 7 Tage gültig, einmal verwendbar) oder per E-Mail-Einladung, die 14 Tage gilt.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Status beim Namen</h3><p>Aktiv, Einladung offen, Abgelaufen, Kein Zugang oder Pausiert. Mit einem Tipp auf das Mitglied benennst du es um, änderst die Rolle, gibst einen neuen Code aus oder ziehst die Einladung zurück.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Pausieren und entfernen</h3><p>Ein pausiertes Mitglied verliert sofort den Zugang, bleibt aber in der Liste, und ein Tipp gibt den Zugang zurück. „Aus der Familie entfernen“ löscht es aus der Liste; seine Punkte und der Verlauf bleiben der Familie.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Kind</h3><p>Nach einem Tipp auf das Kind änderst du Namen, Avatar und die PIN für das gemeinsame Tablet.</p></div></div>
-      </article>
-      <article class="situacia" id="upozornenia" hidden>
-      <div class="situaciaHlava"><span class="stitok">So funktioniert PointJar</span><h2>🔔 Benachrichtigungen</h2><p class="navodUvod">Jeder Erwachsene stellt seine Benachrichtigungen unter Mein Konto ein; für die Kinder machen das die Eltern.</p></div>
-      
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Kategorien</h3><p>Aufgaben, Belohnungen, Ziel und Level, Familienmitglieder und Neues von PointJar (nur wenn du es einschaltest). Die Einstellung gilt für Benachrichtigungen und E-Mails.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Erlaubnis</h3><p>Die App fragt, wenn es Sinn ergibt: am Ende der Familiengründung, wenn ein Kind Zugang bekommen hat, oder nach der ersten Freigabe. Sind Benachrichtigungen aus, zeigen Freigeben und Mein Konto einen Streifen mit „Einschalten“.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Erinnerungen und Ruhezeiten</h3><p>Wartet eine Aufgabe einige Stunden, erinnert die App die Eltern. In den Ruhezeiten (Familienregeln) kommen keine Erinnerungen und andere Benachrichtigungen kommen lautlos.</p></div></div>
-      </article>
-      <article class="situacia" id="nastavenia" hidden>
-      <div class="situaciaHlava"><span class="stitok">So funktioniert PointJar</span><h2>⚙️ Konto, Regeln und Verlassen</h2><p class="navodUvod">Mein Konto öffnest du im Tab Familie über die Zeile „Einstellungen“.</p></div>
-      
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Familienregeln</h3><p>Max. Abzug pro Tag (standardmäßig 100 P.), Punkte pro Level (standardmäßig 500 P.) und Ruhezeiten. Unter Änderungen siehst du, wer was wann geändert hat.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Sprache und Aussehen</h3><p>Sprache der App, heller oder dunkler Modus (oder wie das System), Farbe und das Aussehen der unteren Leiste.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Familie verlassen</h3><p>Ein Erwachsener geht selbst unter Mein Konto, indem er den Familiennamen abtippt. Bist du der letzte Elternteil und gibt es einen weiteren Erwachsenen, fragt die App, wer die Familie nach dir verwaltet. Ein Kind verlässt die Familie nicht, es wird von den Eltern entfernt.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Familie auflösen</h3><p>Ganz unten in den Familienregeln, nach dem Abtippen des Namens. Punkte, Aufgaben, Belohnungen und Verlauf werden gelöscht, die Konten der anderen Mitglieder bleiben.</p></div></div>
-      <div class="krokSit"><span class="znakSit">5</span><div><h3 class="navodPodnadpis">Konto löschen</h3><p>Mein Konto → „Konto löschen“. Profil und Anmeldekonto werden sofort entfernt.</p></div></div>
-      <div class="krokSit"><span class="znakSit">6</span><div><h3 class="navodPodnadpis">PointJar unterstützen</h3><p>Unter Familie die Zeile 💛 „PointJar unterstützen“: ein freiwilliger Beitrag über den App Store oder Google Play, eine Bewertung oder eine Empfehlung an eine andere Familie. Die App bleibt vollständig kostenlos.</p></div></div>
-      </article>
-      <article class="situacia" id="problemy" hidden>
-      <div class="situaciaHlava"><span class="stitok">So funktioniert PointJar</span><h2>🆘 Etwas stimmt nicht</h2><p class="navodUvod">Die häufigsten Stolpersteine und was hilft.</p></div>
-      
-      <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">Ich sehe nur einen Code-Bildschirm</h3><p>Dein Konto ist noch in keiner Familie. Bitte einen Elternteil um einen Code oder tippe auf „Kein Code? Frag deine Familie 📤“ und schick eine Nachricht. Oder gründe als Elternteil eine eigene Familie.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Der Code gilt nicht</h3><p>Er wurde schon benutzt, ist abgelaufen, oder die Eltern haben inzwischen einen neuen ausgegeben. Ein 6-stelliger Code gehört zu „Gerät eines Kindes verbinden 📱“ ohne Anmeldung, ein 8-stelliger zu „Ich habe einen Familien-Code“ nach der Anmeldung.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Eingeladene Person sieht die Familie nicht</h3><p>Sie muss sich genau mit der Adresse anmelden, an die die Einladung ging. Unter Familie siehst du beim Namen den Status der Einladung. Am sichersten ist ein Code.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Benachrichtigungen kommen nicht</h3><p>Prüfe die Erlaubnis in den Einstellungen des Handys und die Kategorien unter Mein Konto.</p></div></div>
-      <div class="krokSit"><span class="znakSit">5</span><div><h3 class="navodPodnadpis">Android: Benachrichtigungen kommen verspätet</h3><p>Manche Handys (vor allem Samsung und Xiaomi) legen Apps im Hintergrund zum Akkusparen schlafen, dann kommen Benachrichtigungen erst beim Öffnen von PointJar. Öffne in den Einstellungen des Handys Apps → PointJar → Akku und wähle „Nicht eingeschränkt“. Bei Xiaomi schalte zusätzlich Autostart ein.</p></div></div>
-      <div class="krokSit"><span class="znakSit">6</span><div><h3 class="navodPodnadpis">Wer hat was geändert</h3><p>Familienregeln → Änderungen: wer, was, von welchem Wert auf welchen und wann.</p></div></div>
-      <div class="krokSit"><span class="znakSit">7</span><div><h3 class="navodPodnadpis">Nichts hat geholfen</h3><p>Schreib uns unter Mein Konto über „💬 Schreib uns“. Wir antworten meist innerhalb eines Arbeitstags.</p></div></div>
-      </article>
-      <article class="situacia" id="faq" hidden>
-      <div class="situaciaHlava"><span class="stitok">So funktioniert PointJar</span><h2>Häufige Fragen</h2></div>
-      <details><summary>Wir haben mehrere Kinder, geht das?</summary><p>Ja. Beim Gründen gibst du bis zu sechs ein, weitere fügst du jederzeit unter Familie hinzu. Jedes Kind hat eigene Punkte, ein eigenes Ziel und einen eigenen Verlauf; Aufgaben und Belohnungen sind gemeinsam.</p></details>
-      <details><summary>Sinkt das Level nach einem Abzug oder einer Belohnung?</summary><p>Nein. Das Level wächst aus allen verdienten Punkten und sinkt nie. Abzüge und Belohnungen verringern nur den Stand im Glas.</p></details>
-      <details><summary>Wie viele Punkte kann ich pro Tag abziehen?</summary><p>Insgesamt höchstens das Tageslimit aus den Familienregeln und nie unter null. Ein größerer Abzug wird automatisch verringert.</p></details>
-      <details><summary>Wie ändert das Kind seinen Avatar?</summary><p>Es tippt auf Start auf seinen Avatar neben der Begrüßung und wählt eine Figur. Die Eltern ändern ihn unter Familie nach einem Tipp auf das Kind.</p></details>
-      <details><summary>Wer hört die Sprachnachrichten?</summary><p>Nur Mitglieder eurer Familie. Sie werden in der Europäischen Union gespeichert und automatisch gelöscht, meist 3 Tage nach dem Anhören, spätestens nach 30 Tagen. Die Eltern können sie früher löschen.</p></details>
-      <details><summary>Kostet die App etwas?</summary><p>Nein. PointJar ist kostenlos, ohne Werbung und ohne Abo. Wenn du möchtest, kannst du unter Familie über „PointJar unterstützen“ freiwillig zu den Betriebskosten beitragen.</p></details>
-      <details><summary>Warum gibt es die App und woher kommen Aufgaben und Belohnungen?</summary><p>Unter Mein Konto steht der Text „Warum es PointJar gibt“ mit den Studien hinter dem Katalog. Dort steht auch die Versionsnummer der App, praktisch, wenn du uns etwas meldest.</p></details></article>
-      <article class="situacia" id="delete-account" hidden>
-      <div class="situaciaHlava"><span class="stitok">Konto löschen</span><h2>Konto und Daten löschen</h2></div>
-      <div class="krokSit"><span class="znakSit">1</span><div><p>Öffne PointJar und melde dich an.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><p>Tippe unten auf dem Bildschirm auf <strong>Mein Konto</strong>.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><p>Tippe auf <strong>Konto löschen</strong> und bestätige.</p></div></div>
-      <p class="blokText" style="margin-top:16px">Dein Profil und dein Anmeldekonto werden sofort und endgültig entfernt. Bist du der letzte Elternteil einer Familie, wird die gesamte Familie samt allen Punkten, Aufgaben, Belohnungen und der Historie gelöscht. Wenn du nicht in die App kommst, schreib uns — wir löschen deine Daten für dich.</p></article>
-      
-  <div class="kostra" hidden aria-hidden="true"><div></div><div></div><div></div></div>
-  <div class="ovladanie" data-stav="{n} von {m} angezeigt" data-pridane="Hinzugefügt: {x}. {n} von {m} angezeigt."
-       data-pauza-zap="▶ Weiter laden" data-pauza-vyp="⏸ Automatisches Laden pausieren" data-pauza-hlaska="Automatisches Laden ist pausiert.">
-    <button type="button" class="viac">Mehr laden</button>
-    <button type="button" class="pauza" aria-pressed="false">⏸ Automatisches Laden pausieren</button>
-    <span class="stavRiadok pocet"></span>
-  </div>
-  <p class="stavRiadok hlaska" role="status" aria-live="polite"></p>
-  <div class="koniec" hidden>
-    <h2>Das war alles</h2>
-    <p class="blokText" style="margin:8px auto 0">Die übrigen Seiten findest du in den Links unten.</p>
-  </div>
-    </div>
-  </div>
-  <div class="card podporaKarta">
-    <h2>💛 Projekt unterstützen</h2>
-    <p>Kostenlos für dich, nicht für uns: Server, Speicher, App-Stores und Domain kosten Geld. Wenn PointJar euch zu Hause hilft, kannst du einen beliebigen Betrag beisteuern.</p>
-    <a class="prelik prelikPodpora" href="./podpor.html">Projekt unterstützen ›</a>
+    <a class="prelik prelikPodpora" href="/podpor.html">Support the project ›</a>
   </div></div>
 </main>
 <footer class="pata">
-  <div class="pataVnutro" data-lang="en">
-      <div class="pataZnacka"><a class="znacka" href="./"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
+  <div class="pataVnutro aktivny" data-lang="en">
+      <div class="pataZnacka"><a class="znacka" href="/"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
 <clipPath id="pata-en"><rect x="12.5" y="18.5" width="27" height="38" rx="6.5"></rect></clipPath>
 <rect x="12.5" y="34" width="27" height="26" fill="#FF5A1F" clip-path="url(#pata-en)"></rect>
 <rect x="11" y="17" width="30" height="41" rx="8" stroke="currentColor" stroke-width="3.5"></rect>
@@ -1131,140 +604,32 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
 <rect x="16.5" y="13.2" width="19" height="3" rx="1.5" fill="currentColor"></rect>
 </svg><span>PointJar</span></a><p>A family points game. Free, no ads, no tracking.</p></div>
       <div><h3>Pages</h3><ul>
-        <li><a href="./">Home</a></li>
-        <li><a href="./pribeh.html">Our story</a></li>
-        <li><a href="./podpora.html">Guide</a></li>
-        <li><a href="./novinky.html">What&#39;s new</a></li>
-        <li><a href="./testovanie.html">Test the app</a></li>
-        <li><a href="./podpor.html">Support the project</a></li>
-        <li><a href="./kontakt.html">Contact</a></li>
+        <li><a href="/">Home</a></li>
+        <li><a href="/pribeh.html">Our story</a></li>
+        <li><a href="/podpora.html">Guide</a></li>
+        <li><a href="/novinky.html">What&#39;s new</a></li>
+        <li><a href="/testovanie.html">Test the app</a></li>
+        <li><a href="/podpor.html">Support the project</a></li>
+        <li><a href="/kontakt.html">Contact</a></li>
       </ul></div>
       <div><h3>Legal</h3><ul>
-        <li><a href="./privacy.html">Privacy</a></li>
-        <li><a href="./terms.html">Terms</a></li>
-        <li><a href="./delete-account.html">Delete account</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/terms.html">Terms</a></li>
+        <li><a href="/delete-account.html">Delete account</a></li>
       </ul></div>
-      <p class="pataDrobne">© 2026 Matej Darovec · <a href="mailto:support@pointjar.app">support@pointjar.app</a></p>
-    </div>
-  <div class="pataVnutro" data-lang="sk">
-      <div class="pataZnacka"><a class="znacka" href="./"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
-<clipPath id="pata-sk"><rect x="12.5" y="18.5" width="27" height="38" rx="6.5"></rect></clipPath>
-<rect x="12.5" y="34" width="27" height="26" fill="#FF5A1F" clip-path="url(#pata-sk)"></rect>
-<rect x="11" y="17" width="30" height="41" rx="8" stroke="currentColor" stroke-width="3.5"></rect>
-<rect x="14.5" y="1.5" width="23" height="6" rx="3" fill="currentColor"></rect>
-<rect x="12" y="7" width="28" height="4.4" rx="2.2" fill="currentColor"></rect>
-<rect x="16.5" y="13.2" width="19" height="3" rx="1.5" fill="currentColor"></rect>
-</svg><span>PointJar</span></a><p>Rodinná hra o bodoch. Zadarmo, bez reklám a bez sledovania.</p></div>
-      <div><h3>Stránky</h3><ul>
-        <li><a href="./">Domov</a></li>
-        <li><a href="./pribeh.html">Príbeh</a></li>
-        <li><a href="./podpora.html">Návod</a></li>
-        <li><a href="./novinky.html">Čo pribudlo</a></li>
-        <li><a href="./testovanie.html">Testovanie</a></li>
-        <li><a href="./podpor.html">Podporiť projekt</a></li>
-        <li><a href="./kontakt.html">Kontakt</a></li>
-      </ul></div>
-      <div><h3>Právne</h3><ul>
-        <li><a href="./privacy.html">Zásady</a></li>
-        <li><a href="./terms.html">Podmienky</a></li>
-        <li><a href="./delete-account.html">Vymazať konto</a></li>
-      </ul></div>
-      <p class="pataDrobne">© 2026 Matej Darovec · <a href="mailto:support@pointjar.app">support@pointjar.app</a></p>
-    </div>
-  <div class="pataVnutro" data-lang="cs">
-      <div class="pataZnacka"><a class="znacka" href="./"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
-<clipPath id="pata-cs"><rect x="12.5" y="18.5" width="27" height="38" rx="6.5"></rect></clipPath>
-<rect x="12.5" y="34" width="27" height="26" fill="#FF5A1F" clip-path="url(#pata-cs)"></rect>
-<rect x="11" y="17" width="30" height="41" rx="8" stroke="currentColor" stroke-width="3.5"></rect>
-<rect x="14.5" y="1.5" width="23" height="6" rx="3" fill="currentColor"></rect>
-<rect x="12" y="7" width="28" height="4.4" rx="2.2" fill="currentColor"></rect>
-<rect x="16.5" y="13.2" width="19" height="3" rx="1.5" fill="currentColor"></rect>
-</svg><span>PointJar</span></a><p>Rodinná hra o bodech. Zdarma, bez reklam a bez sledování.</p></div>
-      <div><h3>Stránky</h3><ul>
-        <li><a href="./">Domů</a></li>
-        <li><a href="./pribeh.html">Příběh</a></li>
-        <li><a href="./podpora.html">Návod</a></li>
-        <li><a href="./novinky.html">Co přibylo</a></li>
-        <li><a href="./testovanie.html">Testování</a></li>
-        <li><a href="./podpor.html">Podpořit projekt</a></li>
-        <li><a href="./kontakt.html">Kontakt</a></li>
-      </ul></div>
-      <div><h3>Právní</h3><ul>
-        <li><a href="./privacy.html">Zásady</a></li>
-        <li><a href="./terms.html">Podmínky</a></li>
-        <li><a href="./delete-account.html">Smazat účet</a></li>
-      </ul></div>
-      <p class="pataDrobne">© 2026 Matej Darovec · <a href="mailto:support@pointjar.app">support@pointjar.app</a></p>
-    </div>
-  <div class="pataVnutro" data-lang="de">
-      <div class="pataZnacka"><a class="znacka" href="./"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
-<clipPath id="pata-de"><rect x="12.5" y="18.5" width="27" height="38" rx="6.5"></rect></clipPath>
-<rect x="12.5" y="34" width="27" height="26" fill="#FF5A1F" clip-path="url(#pata-de)"></rect>
-<rect x="11" y="17" width="30" height="41" rx="8" stroke="currentColor" stroke-width="3.5"></rect>
-<rect x="14.5" y="1.5" width="23" height="6" rx="3" fill="currentColor"></rect>
-<rect x="12" y="7" width="28" height="4.4" rx="2.2" fill="currentColor"></rect>
-<rect x="16.5" y="13.2" width="19" height="3" rx="1.5" fill="currentColor"></rect>
-</svg><span>PointJar</span></a><p>Ein Familien-Punktespiel. Kostenlos, ohne Werbung, ohne Tracking.</p></div>
-      <div><h3>Seiten</h3><ul>
-        <li><a href="./">Start</a></li>
-        <li><a href="./pribeh.html">Geschichte</a></li>
-        <li><a href="./podpora.html">Anleitung</a></li>
-        <li><a href="./novinky.html">Was neu ist</a></li>
-        <li><a href="./testovanie.html">App testen</a></li>
-        <li><a href="./podpor.html">Projekt unterstützen</a></li>
-        <li><a href="./kontakt.html">Kontakt</a></li>
-      </ul></div>
-      <div><h3>Rechtliches</h3><ul>
-        <li><a href="./privacy.html">Datenschutz</a></li>
-        <li><a href="./terms.html">Bedingungen</a></li>
-        <li><a href="./delete-account.html">Konto löschen</a></li>
-      </ul></div>
-      <p class="pataDrobne">© 2026 Matej Darovec · <a href="mailto:support@pointjar.app">support@pointjar.app</a></p>
+      <p class="pataDrobne">© 2026 Matej Darovec · <a href="mailto:support@pointjar.app">support@pointjar.app</a><br><span class="pataJazyky"><a href="/podpora.html" hreflang="en" lang="en" data-volba-jazyka="en" aria-current="true">English</a> · <a href="/sk/podpora.html" hreflang="sk" lang="sk" data-volba-jazyka="sk">Slovenčina</a> · <a href="/cs/podpora.html" hreflang="cs" lang="cs" data-volba-jazyka="cs">Čeština</a> · <a href="/de/podpora.html" hreflang="de" lang="de" data-volba-jazyka="de">Deutsch</a></span></p>
     </div>
 </footer>
 <div class="listaDole" data-lang="en"><div class="vnutro">
     <span>© 2026 PointJar</span>
-    <a href="./podpora.html">Guide</a>
-    <a href="./privacy.html">Privacy</a>
-    <a href="./terms.html">Terms</a>
-    <a href="./kontakt.html">Contact</a>
+    <a href="/podpora.html">Guide</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/kontakt.html">Contact</a>
     <label class="sekcieMobil">Section
       <select class="skokSekcia"><option value="#start">Getting started</option><option value="#role">Who is in the family</option><option value="#pristup">Access for a child</option><option value="#dieta">What the child sees</option><option value="#obchod">Rewards, goals and level</option><option value="#schvalit">Approving</option><option value="#body">Giving points</option><option value="#katalog">Tasks, rewards and deductions</option><option value="#pohlad">Switching views</option><option value="#clenovia">Family and members</option><option value="#upozornenia">Notifications</option><option value="#nastavenia">Account, rules and leaving</option><option value="#problemy">Something is not right</option><option value="#faq">FAQ</option><option value="#delete-account">Delete account</option></select>
     </label>
     <button type="button" class="hore" tabindex="-1">↑ Back to top</button>
-  </div></div>
-<div class="listaDole" data-lang="sk"><div class="vnutro">
-    <span>© 2026 PointJar</span>
-    <a href="./podpora.html">Návod</a>
-    <a href="./privacy.html">Zásady</a>
-    <a href="./terms.html">Podmienky</a>
-    <a href="./kontakt.html">Kontakt</a>
-    <label class="sekcieMobil">Sekcia
-      <select class="skokSekcia"><option value="#start">Začíname</option><option value="#role">Kto je v rodine</option><option value="#pristup">Prístup pre dieťa</option><option value="#dieta">Ako to vidí dieťa</option><option value="#obchod">Odmeny, ciele a level</option><option value="#schvalit">Schvaľovanie</option><option value="#body">Zapisovanie bodov</option><option value="#katalog">Úlohy, odmeny a mínusy</option><option value="#pohlad">Prepínanie pohľadov</option><option value="#clenovia">Rodina a členovia</option><option value="#upozornenia">Upozornenia</option><option value="#nastavenia">Konto, pravidlá a odchod</option><option value="#problemy">Niečo nesedí</option><option value="#faq">Časté otázky</option><option value="#delete-account">Vymazať konto</option></select>
-    </label>
-    <button type="button" class="hore" tabindex="-1">↑ Na začiatok</button>
-  </div></div>
-<div class="listaDole" data-lang="cs"><div class="vnutro">
-    <span>© 2026 PointJar</span>
-    <a href="./podpora.html">Návod</a>
-    <a href="./privacy.html">Zásady</a>
-    <a href="./terms.html">Podmínky</a>
-    <a href="./kontakt.html">Kontakt</a>
-    <label class="sekcieMobil">Sekce
-      <select class="skokSekcia"><option value="#start">Začínáme</option><option value="#role">Kdo je v rodině</option><option value="#pristup">Přístup pro dítě</option><option value="#dieta">Jak to vidí dítě</option><option value="#obchod">Odměny, cíle a level</option><option value="#schvalit">Schvalování</option><option value="#body">Zapisování bodů</option><option value="#katalog">Úkoly, odměny a mínusy</option><option value="#pohlad">Přepínání pohledů</option><option value="#clenovia">Rodina a členové</option><option value="#upozornenia">Upozornění</option><option value="#nastavenia">Účet, pravidla a odchod</option><option value="#problemy">Něco nesedí</option><option value="#faq">Časté otázky</option><option value="#delete-account">Smazat účet</option></select>
-    </label>
-    <button type="button" class="hore" tabindex="-1">↑ Na začátek</button>
-  </div></div>
-<div class="listaDole" data-lang="de"><div class="vnutro">
-    <span>© 2026 PointJar</span>
-    <a href="./podpora.html">Anleitung</a>
-    <a href="./privacy.html">Datenschutz</a>
-    <a href="./terms.html">Bedingungen</a>
-    <a href="./kontakt.html">Kontakt</a>
-    <label class="sekcieMobil">Abschnitt
-      <select class="skokSekcia"><option value="#start">Erste Schritte</option><option value="#role">Wer zur Familie gehört</option><option value="#pristup">Zugang für das Kind</option><option value="#dieta">Was das Kind sieht</option><option value="#obchod">Belohnungen, Ziele und Level</option><option value="#schvalit">Freigeben</option><option value="#body">Punkte eintragen</option><option value="#katalog">Aufgaben, Belohnungen und Abzüge</option><option value="#pohlad">Ansicht wechseln</option><option value="#clenovia">Familie und Mitglieder</option><option value="#upozornenia">Benachrichtigungen</option><option value="#nastavenia">Konto, Regeln und Verlassen</option><option value="#problemy">Etwas stimmt nicht</option><option value="#faq">Häufige Fragen</option><option value="#delete-account">Konto löschen</option></select>
-    </label>
-    <button type="button" class="hore" tabindex="-1">↑ Nach oben</button>
   </div></div>
 <script>
 const FUNKCIA_URL='https://bfrfsqorgjvesjwftuzi.supabase.co/functions/v1/podpora';
@@ -1392,7 +757,14 @@ if(ciel){document.querySelectorAll('[data-obchod-podla-telefonu]').forEach(funct
     var v=menu&&menu.querySelector('[data-kod]'); if(v) v.textContent=KODY[k]||'';
     polozky.forEach(function(b){b.setAttribute('aria-selected', String(b.dataset.k===volba));});
   }
+  // Stránka s vlastnou adresou pre každý jazyk: voľba jazyka je prechod na inú adresu.
+  var pevny=document.documentElement.getAttribute('data-jazyk'), subor=document.documentElement.getAttribute('data-subor')||'';
+  function prejdi(k){ if(k!==pevny) location.href=(k==='en'?'/':'/'+k+'/')+subor+location.hash; }
   function zvol(volba){
+    if(pevny){
+      try{if(volba==='auto')localStorage.removeItem(KLUC);else localStorage.setItem(KLUC,volba);}catch(e){}
+      ukazJazyk(pevny,volba); prejdi(volba==='auto'?prehliadac():volba); return;
+    }
     if(volba==='auto'){try{localStorage.removeItem(KLUC);}catch(e){} ukazJazyk(prehliadac(),'auto');}
     else{try{localStorage.setItem(KLUC,volba);}catch(e){} ukazJazyk(volba,volba);}
   }
@@ -1405,7 +777,12 @@ if(ciel){document.querySelectorAll('[data-obchod-podla-telefonu]').forEach(funct
   }
   var url=new URLSearchParams(location.search).get('lang');
   var ulozeny=null; try{ulozeny=localStorage.getItem(KLUC);}catch(e){}
-  if(url&&podporovane.indexOf(url)>-1) zvol(url);
+  // Odkazy na jazyky v pätke: bez uloženia by anglická adresa vrátila človeka do jeho jazyka.
+  [].forEach.call(document.querySelectorAll('[data-volba-jazyka]'),function(a){a.addEventListener('click',function(){
+    try{localStorage.setItem(KLUC,a.getAttribute('data-volba-jazyka'));}catch(e){}
+  });});
+  if(pevny) ukazJazyk(pevny, ulozeny!==pevny&&prehliadac()===pevny?'auto':pevny);
+  else if(url&&podporovane.indexOf(url)>-1) zvol(url);
   else if(ulozeny&&podporovane.indexOf(ulozeny)>-1) ukazJazyk(ulozeny,ulozeny);
   else ukazJazyk(prehliadac(),'auto');
 })();

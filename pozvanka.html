@@ -14,13 +14,13 @@
 <meta property="og:url" content="https://pointjar.app/pozvanka.html">
 <meta property="og:image" content="https://pointjar.app/assets/nahlad.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/ikona.png">
-<link rel="preload" href="assets/fonts/baloo-2-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/nunito-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
-<style>@font-face{font-family:'Baloo 2';font-style:normal;font-weight:600 800;font-display:swap;src:url(assets/fonts/baloo-2-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'Baloo 2';font-style:normal;font-weight:600 800;font-display:swap;src:url(assets/fonts/baloo-2-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-@font-face{font-family:'Nunito';font-style:normal;font-weight:600 800;font-display:swap;src:url(assets/fonts/nunito-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'Nunito';font-style:normal;font-weight:600 800;font-display:swap;src:url(assets/fonts/nunito-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+<link rel="icon" href="/assets/ikona.png">
+<link rel="preload" href="/assets/fonts/baloo-2-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/nunito-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Baloo 2';font-style:normal;font-weight:600 800;font-display:swap;src:url(/assets/fonts/baloo-2-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Baloo 2';font-style:normal;font-weight:600 800;font-display:swap;src:url(/assets/fonts/baloo-2-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:600 800;font-display:swap;src:url(/assets/fonts/nunito-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:600 800;font-display:swap;src:url(/assets/fonts/nunito-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 *{box-sizing:border-box}
 /* Vzhľad „Džbán sa plní" (návrh A, 1. 10. 2026): kobaltová + slnečná žltá, Baloo 2
    na nadpisy a čísla, Nunito na text, svetlý aj tmavý režim podľa systému.
@@ -382,7 +382,7 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
 </head>
 <body>
 <header class="lista"><div class="listaVnutro">
-  <a class="znacka" href="./"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
+  <a class="znacka" href="/"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
 <clipPath id="lista"><rect x="12.5" y="18.5" width="27" height="38" rx="6.5"></rect></clipPath>
 <rect x="12.5" y="34" width="27" height="26" fill="#FF5A1F" clip-path="url(#lista)"></rect>
 <rect x="11" y="17" width="30" height="41" rx="8" stroke="currentColor" stroke-width="3.5"></rect>
@@ -427,13 +427,13 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
 </style><div class="card"><h2>Confirm invitation</h2>
   <div class="potvrd-stav">
     <div data-stav="uvod">
-      <img class="potvrd-dzban" src="assets/ikona-72.png" width="72" height="72" alt="">
+      <img class="potvrd-dzban" src="/assets/ikona-72.png" width="72" height="72" alt="">
       <p class="potvrd-krok">Confirm the invitation with one click. The link works only once, so nothing happens without you.</p>
       <button class="tlacidlo potvrd-tlacidlo" type="button" data-potvrd>Confirm invitation</button>
     </div>
     <p data-stav="pracujem" hidden>Checking the invitation…</p>
     <div data-stav="hotovo" hidden>
-      <img class="potvrd-dzban" src="assets/ikona-72.png" width="72" height="72" alt="">
+      <img class="potvrd-dzban" src="/assets/ikona-72.png" width="72" height="72" alt="">
       <p class="potvrd-rodina" data-rodina></p>
       <h3>Invitation confirmed</h3>
       <p class="potvrd-krok" data-s-emailom hidden>Now sign in to the app with Google or Apple using <strong data-email></strong>. PointJar will place you in the family automatically.</p>
@@ -451,7 +451,7 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
       </div>
     </div>
     <div data-stav="zle" hidden>
-      <img class="potvrd-dzban" src="assets/ikona-72.png" width="72" height="72" alt="">
+      <img class="potvrd-dzban" src="/assets/ikona-72.png" width="72" height="72" alt="">
       <h3 class="potvrd-chyba">Could not confirm the invitation</h3>
       <p data-zle-text>The link is invalid, already used, or expired. Ask the parent to send the invitation again.</p>
     </div>
@@ -476,13 +476,13 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
 </style><div class="card"><h2>Potvrdenie pozvania</h2>
   <div class="potvrd-stav">
     <div data-stav="uvod">
-      <img class="potvrd-dzban" src="assets/ikona-72.png" width="72" height="72" alt="">
+      <img class="potvrd-dzban" src="/assets/ikona-72.png" width="72" height="72" alt="">
       <p class="potvrd-krok">Pozvanie potvrdíš jedným kliknutím. Odkaz funguje len raz, preto sa nič nedeje bez teba.</p>
       <button class="tlacidlo potvrd-tlacidlo" type="button" data-potvrd>Potvrdiť pozvanie</button>
     </div>
     <p data-stav="pracujem" hidden>Overujem pozvanie…</p>
     <div data-stav="hotovo" hidden>
-      <img class="potvrd-dzban" src="assets/ikona-72.png" width="72" height="72" alt="">
+      <img class="potvrd-dzban" src="/assets/ikona-72.png" width="72" height="72" alt="">
       <p class="potvrd-rodina" data-rodina></p>
       <h3>Pozvanie je potvrdené</h3>
       <p class="potvrd-krok" data-s-emailom hidden>Teraz sa v appke prihlás cez Google alebo Apple adresou <strong data-email></strong>. PointJar ťa zaradí do rodiny sám.</p>
@@ -500,7 +500,7 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
       </div>
     </div>
     <div data-stav="zle" hidden>
-      <img class="potvrd-dzban" src="assets/ikona-72.png" width="72" height="72" alt="">
+      <img class="potvrd-dzban" src="/assets/ikona-72.png" width="72" height="72" alt="">
       <h3 class="potvrd-chyba">Pozvanie sa nepodarilo potvrdiť</h3>
       <p data-zle-text>Odkaz je neplatný, už bol použitý, alebo mu vypršala platnosť. Popros rodiča, nech ti pozvánku pošle znova.</p>
     </div>
@@ -525,13 +525,13 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
 </style><div class="card"><h2>Potvrzení pozvání</h2>
   <div class="potvrd-stav">
     <div data-stav="uvod">
-      <img class="potvrd-dzban" src="assets/ikona-72.png" width="72" height="72" alt="">
+      <img class="potvrd-dzban" src="/assets/ikona-72.png" width="72" height="72" alt="">
       <p class="potvrd-krok">Pozvání potvrdíš jedním kliknutím. Odkaz funguje jen jednou, proto se nic neděje bez tebe.</p>
       <button class="tlacidlo potvrd-tlacidlo" type="button" data-potvrd>Potvrdit pozvání</button>
     </div>
     <p data-stav="pracujem" hidden>Ověřuji pozvání…</p>
     <div data-stav="hotovo" hidden>
-      <img class="potvrd-dzban" src="assets/ikona-72.png" width="72" height="72" alt="">
+      <img class="potvrd-dzban" src="/assets/ikona-72.png" width="72" height="72" alt="">
       <p class="potvrd-rodina" data-rodina></p>
       <h3>Pozvání je potvrzeno</h3>
       <p class="potvrd-krok" data-s-emailom hidden>Teď se v appce přihlas přes Google nebo Apple adresou <strong data-email></strong>. PointJar tě do rodiny zařadí sám.</p>
@@ -549,7 +549,7 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
       </div>
     </div>
     <div data-stav="zle" hidden>
-      <img class="potvrd-dzban" src="assets/ikona-72.png" width="72" height="72" alt="">
+      <img class="potvrd-dzban" src="/assets/ikona-72.png" width="72" height="72" alt="">
       <h3 class="potvrd-chyba">Pozvání se nepodařilo potvrdit</h3>
       <p data-zle-text>Odkaz je neplatný, už byl použit, nebo mu vypršela platnost. Popros rodiče, ať ti pozvání pošle znovu.</p>
     </div>
@@ -574,13 +574,13 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
 </style><div class="card"><h2>Einladung bestätigen</h2>
   <div class="potvrd-stav">
     <div data-stav="uvod">
-      <img class="potvrd-dzban" src="assets/ikona-72.png" width="72" height="72" alt="">
+      <img class="potvrd-dzban" src="/assets/ikona-72.png" width="72" height="72" alt="">
       <p class="potvrd-krok">Bestätige die Einladung mit einem Klick. Der Link funktioniert nur einmal, ohne dich passiert also nichts.</p>
       <button class="tlacidlo potvrd-tlacidlo" type="button" data-potvrd>Einladung bestätigen</button>
     </div>
     <p data-stav="pracujem" hidden>Einladung wird geprüft…</p>
     <div data-stav="hotovo" hidden>
-      <img class="potvrd-dzban" src="assets/ikona-72.png" width="72" height="72" alt="">
+      <img class="potvrd-dzban" src="/assets/ikona-72.png" width="72" height="72" alt="">
       <p class="potvrd-rodina" data-rodina></p>
       <h3>Einladung bestätigt</h3>
       <p class="potvrd-krok" data-s-emailom hidden>Melde dich jetzt in der App mit Google oder Apple an, und zwar mit <strong data-email></strong>. PointJar nimmt dich automatisch in die Familie auf.</p>
@@ -598,7 +598,7 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
       </div>
     </div>
     <div data-stav="zle" hidden>
-      <img class="potvrd-dzban" src="assets/ikona-72.png" width="72" height="72" alt="">
+      <img class="potvrd-dzban" src="/assets/ikona-72.png" width="72" height="72" alt="">
       <h3 class="potvrd-chyba">Einladung konnte nicht bestätigt werden</h3>
       <p data-zle-text>Der Link ist ungültig, bereits verwendet oder abgelaufen. Bitte den Elternteil, die Einladung erneut zu senden.</p>
     </div>
@@ -606,7 +606,7 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
 </main>
 <footer class="pata">
   <div class="pataVnutro" data-lang="en">
-      <div class="pataZnacka"><a class="znacka" href="./"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
+      <div class="pataZnacka"><a class="znacka" href="/"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
 <clipPath id="pata-en"><rect x="12.5" y="18.5" width="27" height="38" rx="6.5"></rect></clipPath>
 <rect x="12.5" y="34" width="27" height="26" fill="#FF5A1F" clip-path="url(#pata-en)"></rect>
 <rect x="11" y="17" width="30" height="41" rx="8" stroke="currentColor" stroke-width="3.5"></rect>
@@ -615,23 +615,23 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
 <rect x="16.5" y="13.2" width="19" height="3" rx="1.5" fill="currentColor"></rect>
 </svg><span>PointJar</span></a><p>A family points game. Free, no ads, no tracking.</p></div>
       <div><h3>Pages</h3><ul>
-        <li><a href="./">Home</a></li>
-        <li><a href="./pribeh.html">Our story</a></li>
-        <li><a href="./podpora.html">Guide</a></li>
-        <li><a href="./novinky.html">What&#39;s new</a></li>
-        <li><a href="./testovanie.html">Test the app</a></li>
-        <li><a href="./podpor.html">Support the project</a></li>
-        <li><a href="./kontakt.html">Contact</a></li>
+        <li><a href="/">Home</a></li>
+        <li><a href="/pribeh.html">Our story</a></li>
+        <li><a href="/podpora.html">Guide</a></li>
+        <li><a href="/novinky.html">What&#39;s new</a></li>
+        <li><a href="/testovanie.html">Test the app</a></li>
+        <li><a href="/podpor.html">Support the project</a></li>
+        <li><a href="/kontakt.html">Contact</a></li>
       </ul></div>
       <div><h3>Legal</h3><ul>
-        <li><a href="./privacy.html">Privacy</a></li>
-        <li><a href="./terms.html">Terms</a></li>
-        <li><a href="./delete-account.html">Delete account</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/terms.html">Terms</a></li>
+        <li><a href="/delete-account.html">Delete account</a></li>
       </ul></div>
       <p class="pataDrobne">© 2026 Matej Darovec · <a href="mailto:support@pointjar.app">support@pointjar.app</a></p>
     </div>
   <div class="pataVnutro" data-lang="sk">
-      <div class="pataZnacka"><a class="znacka" href="./"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
+      <div class="pataZnacka"><a class="znacka" href="/sk/"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
 <clipPath id="pata-sk"><rect x="12.5" y="18.5" width="27" height="38" rx="6.5"></rect></clipPath>
 <rect x="12.5" y="34" width="27" height="26" fill="#FF5A1F" clip-path="url(#pata-sk)"></rect>
 <rect x="11" y="17" width="30" height="41" rx="8" stroke="currentColor" stroke-width="3.5"></rect>
@@ -640,23 +640,23 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
 <rect x="16.5" y="13.2" width="19" height="3" rx="1.5" fill="currentColor"></rect>
 </svg><span>PointJar</span></a><p>Rodinná hra o bodoch. Zadarmo, bez reklám a bez sledovania.</p></div>
       <div><h3>Stránky</h3><ul>
-        <li><a href="./">Domov</a></li>
-        <li><a href="./pribeh.html">Príbeh</a></li>
-        <li><a href="./podpora.html">Návod</a></li>
-        <li><a href="./novinky.html">Čo pribudlo</a></li>
-        <li><a href="./testovanie.html">Testovanie</a></li>
-        <li><a href="./podpor.html">Podporiť projekt</a></li>
-        <li><a href="./kontakt.html">Kontakt</a></li>
+        <li><a href="/sk/">Domov</a></li>
+        <li><a href="/sk/pribeh.html">Príbeh</a></li>
+        <li><a href="/sk/podpora.html">Návod</a></li>
+        <li><a href="/sk/novinky.html">Čo pribudlo</a></li>
+        <li><a href="/sk/testovanie.html">Testovanie</a></li>
+        <li><a href="/sk/podpor.html">Podporiť projekt</a></li>
+        <li><a href="/sk/kontakt.html">Kontakt</a></li>
       </ul></div>
       <div><h3>Právne</h3><ul>
-        <li><a href="./privacy.html">Zásady</a></li>
-        <li><a href="./terms.html">Podmienky</a></li>
-        <li><a href="./delete-account.html">Vymazať konto</a></li>
+        <li><a href="/sk/privacy.html">Zásady</a></li>
+        <li><a href="/sk/terms.html">Podmienky</a></li>
+        <li><a href="/sk/delete-account.html">Vymazať konto</a></li>
       </ul></div>
       <p class="pataDrobne">© 2026 Matej Darovec · <a href="mailto:support@pointjar.app">support@pointjar.app</a></p>
     </div>
   <div class="pataVnutro" data-lang="cs">
-      <div class="pataZnacka"><a class="znacka" href="./"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
+      <div class="pataZnacka"><a class="znacka" href="/cs/"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
 <clipPath id="pata-cs"><rect x="12.5" y="18.5" width="27" height="38" rx="6.5"></rect></clipPath>
 <rect x="12.5" y="34" width="27" height="26" fill="#FF5A1F" clip-path="url(#pata-cs)"></rect>
 <rect x="11" y="17" width="30" height="41" rx="8" stroke="currentColor" stroke-width="3.5"></rect>
@@ -665,23 +665,23 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
 <rect x="16.5" y="13.2" width="19" height="3" rx="1.5" fill="currentColor"></rect>
 </svg><span>PointJar</span></a><p>Rodinná hra o bodech. Zdarma, bez reklam a bez sledování.</p></div>
       <div><h3>Stránky</h3><ul>
-        <li><a href="./">Domů</a></li>
-        <li><a href="./pribeh.html">Příběh</a></li>
-        <li><a href="./podpora.html">Návod</a></li>
-        <li><a href="./novinky.html">Co přibylo</a></li>
-        <li><a href="./testovanie.html">Testování</a></li>
-        <li><a href="./podpor.html">Podpořit projekt</a></li>
-        <li><a href="./kontakt.html">Kontakt</a></li>
+        <li><a href="/cs/">Domů</a></li>
+        <li><a href="/cs/pribeh.html">Příběh</a></li>
+        <li><a href="/cs/podpora.html">Návod</a></li>
+        <li><a href="/cs/novinky.html">Co přibylo</a></li>
+        <li><a href="/cs/testovanie.html">Testování</a></li>
+        <li><a href="/cs/podpor.html">Podpořit projekt</a></li>
+        <li><a href="/cs/kontakt.html">Kontakt</a></li>
       </ul></div>
       <div><h3>Právní</h3><ul>
-        <li><a href="./privacy.html">Zásady</a></li>
-        <li><a href="./terms.html">Podmínky</a></li>
-        <li><a href="./delete-account.html">Smazat účet</a></li>
+        <li><a href="/cs/privacy.html">Zásady</a></li>
+        <li><a href="/cs/terms.html">Podmínky</a></li>
+        <li><a href="/cs/delete-account.html">Smazat účet</a></li>
       </ul></div>
       <p class="pataDrobne">© 2026 Matej Darovec · <a href="mailto:support@pointjar.app">support@pointjar.app</a></p>
     </div>
   <div class="pataVnutro" data-lang="de">
-      <div class="pataZnacka"><a class="znacka" href="./"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
+      <div class="pataZnacka"><a class="znacka" href="/de/"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
 <clipPath id="pata-de"><rect x="12.5" y="18.5" width="27" height="38" rx="6.5"></rect></clipPath>
 <rect x="12.5" y="34" width="27" height="26" fill="#FF5A1F" clip-path="url(#pata-de)"></rect>
 <rect x="11" y="17" width="30" height="41" rx="8" stroke="currentColor" stroke-width="3.5"></rect>
@@ -690,18 +690,18 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
 <rect x="16.5" y="13.2" width="19" height="3" rx="1.5" fill="currentColor"></rect>
 </svg><span>PointJar</span></a><p>Ein Familien-Punktespiel. Kostenlos, ohne Werbung, ohne Tracking.</p></div>
       <div><h3>Seiten</h3><ul>
-        <li><a href="./">Start</a></li>
-        <li><a href="./pribeh.html">Geschichte</a></li>
-        <li><a href="./podpora.html">Anleitung</a></li>
-        <li><a href="./novinky.html">Was neu ist</a></li>
-        <li><a href="./testovanie.html">App testen</a></li>
-        <li><a href="./podpor.html">Projekt unterstützen</a></li>
-        <li><a href="./kontakt.html">Kontakt</a></li>
+        <li><a href="/de/">Start</a></li>
+        <li><a href="/de/pribeh.html">Geschichte</a></li>
+        <li><a href="/de/podpora.html">Anleitung</a></li>
+        <li><a href="/de/novinky.html">Was neu ist</a></li>
+        <li><a href="/de/testovanie.html">App testen</a></li>
+        <li><a href="/de/podpor.html">Projekt unterstützen</a></li>
+        <li><a href="/de/kontakt.html">Kontakt</a></li>
       </ul></div>
       <div><h3>Rechtliches</h3><ul>
-        <li><a href="./privacy.html">Datenschutz</a></li>
-        <li><a href="./terms.html">Bedingungen</a></li>
-        <li><a href="./delete-account.html">Konto löschen</a></li>
+        <li><a href="/de/privacy.html">Datenschutz</a></li>
+        <li><a href="/de/terms.html">Bedingungen</a></li>
+        <li><a href="/de/delete-account.html">Konto löschen</a></li>
       </ul></div>
       <p class="pataDrobne">© 2026 Matej Darovec · <a href="mailto:support@pointjar.app">support@pointjar.app</a></p>
     </div>
@@ -833,7 +833,14 @@ if(ciel){document.querySelectorAll('[data-obchod-podla-telefonu]').forEach(funct
     var v=menu&&menu.querySelector('[data-kod]'); if(v) v.textContent=KODY[k]||'';
     polozky.forEach(function(b){b.setAttribute('aria-selected', String(b.dataset.k===volba));});
   }
+  // Stránka s vlastnou adresou pre každý jazyk: voľba jazyka je prechod na inú adresu.
+  var pevny=document.documentElement.getAttribute('data-jazyk'), subor=document.documentElement.getAttribute('data-subor')||'';
+  function prejdi(k){ if(k!==pevny) location.href=(k==='en'?'/':'/'+k+'/')+subor+location.hash; }
   function zvol(volba){
+    if(pevny){
+      try{if(volba==='auto')localStorage.removeItem(KLUC);else localStorage.setItem(KLUC,volba);}catch(e){}
+      ukazJazyk(pevny,volba); prejdi(volba==='auto'?prehliadac():volba); return;
+    }
     if(volba==='auto'){try{localStorage.removeItem(KLUC);}catch(e){} ukazJazyk(prehliadac(),'auto');}
     else{try{localStorage.setItem(KLUC,volba);}catch(e){} ukazJazyk(volba,volba);}
   }
@@ -846,7 +853,12 @@ if(ciel){document.querySelectorAll('[data-obchod-podla-telefonu]').forEach(funct
   }
   var url=new URLSearchParams(location.search).get('lang');
   var ulozeny=null; try{ulozeny=localStorage.getItem(KLUC);}catch(e){}
-  if(url&&podporovane.indexOf(url)>-1) zvol(url);
+  // Odkazy na jazyky v pätke: bez uloženia by anglická adresa vrátila človeka do jeho jazyka.
+  [].forEach.call(document.querySelectorAll('[data-volba-jazyka]'),function(a){a.addEventListener('click',function(){
+    try{localStorage.setItem(KLUC,a.getAttribute('data-volba-jazyka'));}catch(e){}
+  });});
+  if(pevny) ukazJazyk(pevny, ulozeny!==pevny&&prehliadac()===pevny?'auto':pevny);
+  else if(url&&podporovane.indexOf(url)>-1) zvol(url);
   else if(ulozeny&&podporovane.indexOf(ulozeny)>-1) ukazJazyk(ulozeny,ulozeny);
   else ukazJazyk(prehliadac(),'auto');
 })();

@@ -1,26 +1,33 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-jazyk="en" data-subor="novinky.html">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
+<script>(function(){var p=['en','sk','cs','de'],q=new URLSearchParams(location.search),u=q.get('lang'),k=null;if(p.indexOf(u)>-1){k=u;try{localStorage.setItem('pointjar.web.jazyk',u)}catch(e){}}if(!k){try{k=localStorage.getItem('pointjar.web.jazyk')}catch(e){}}if(p.indexOf(k)<0)k=(navigator.language||'en').slice(0,2);if(k&&k!=='en'&&p.indexOf(k)>-1){q.delete('lang');var s=q.toString();location.replace((k==='en'?'/':'/'+k+'/')+'novinky.html'+(s?'?'+s:'')+location.hash)}})()</script>
 <title>PointJar — What&#39;s new</title>
 <meta name="description" content="Every PointJar release and what it changed, newest first.">
 <link rel="canonical" href="https://pointjar.app/novinky.html">
+<link rel="alternate" hreflang="en" href="https://pointjar.app/novinky.html">
+<link rel="alternate" hreflang="sk" href="https://pointjar.app/sk/novinky.html">
+<link rel="alternate" hreflang="cs" href="https://pointjar.app/cs/novinky.html">
+<link rel="alternate" hreflang="de" href="https://pointjar.app/de/novinky.html">
+<link rel="alternate" hreflang="x-default" href="https://pointjar.app/novinky.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PointJar">
 <meta property="og:title" content="PointJar — What&#39;s new">
 <meta property="og:description" content="Every PointJar release and what it changed, newest first.">
 <meta property="og:url" content="https://pointjar.app/novinky.html">
+<meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://pointjar.app/assets/nahlad.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/ikona.png">
-<link rel="preload" href="assets/fonts/baloo-2-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/nunito-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
-<style>@font-face{font-family:'Baloo 2';font-style:normal;font-weight:600 800;font-display:swap;src:url(assets/fonts/baloo-2-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'Baloo 2';font-style:normal;font-weight:600 800;font-display:swap;src:url(assets/fonts/baloo-2-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-@font-face{font-family:'Nunito';font-style:normal;font-weight:600 800;font-display:swap;src:url(assets/fonts/nunito-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'Nunito';font-style:normal;font-weight:600 800;font-display:swap;src:url(assets/fonts/nunito-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+<link rel="icon" href="/assets/ikona.png">
+<link rel="preload" href="/assets/fonts/baloo-2-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/nunito-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Baloo 2';font-style:normal;font-weight:600 800;font-display:swap;src:url(/assets/fonts/baloo-2-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Baloo 2';font-style:normal;font-weight:600 800;font-display:swap;src:url(/assets/fonts/baloo-2-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:600 800;font-display:swap;src:url(/assets/fonts/nunito-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:600 800;font-display:swap;src:url(/assets/fonts/nunito-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 *{box-sizing:border-box}
 /* Vzhľad „Džbán sa plní" (návrh A, 1. 10. 2026): kobaltová + slnečná žltá, Baloo 2
    na nadpisy a čísla, Nunito na text, svetlý aj tmavý režim podľa systému.
@@ -382,7 +389,7 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
 </head>
 <body>
 <header class="lista"><div class="listaVnutro">
-  <a class="znacka" href="./"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
+  <a class="znacka" href="/"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
 <clipPath id="lista"><rect x="12.5" y="18.5" width="27" height="38" rx="6.5"></rect></clipPath>
 <rect x="12.5" y="34" width="27" height="26" fill="#FF5A1F" clip-path="url(#lista)"></rect>
 <rect x="11" y="17" width="30" height="41" rx="8" stroke="currentColor" stroke-width="3.5"></rect>
@@ -390,55 +397,31 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
 <rect x="12" y="7" width="28" height="4.4" rx="2.2" fill="currentColor"></rect>
 <rect x="16.5" y="13.2" width="19" height="3" rx="1.5" fill="currentColor"></rect>
 </svg><span>PointJar</span></a>
-  <nav data-lang="en" aria-label="Main menu">
-      <a href="./">Home</a>
-      <a href="./pribeh.html">Our story</a>
-      <a href="./podpora.html">Guide</a>
-      <a href="./testovanie.html">Test the app</a>
-      <a href="./podpor.html">Support the project</a>
-      <a href="./kontakt.html">Contact</a>
-    </nav>
-  <nav data-lang="sk" aria-label="Hlavné menu">
-      <a href="./">Domov</a>
-      <a href="./pribeh.html">Príbeh</a>
-      <a href="./podpora.html">Návod</a>
-      <a href="./testovanie.html">Testovanie</a>
-      <a href="./podpor.html">Podporiť projekt</a>
-      <a href="./kontakt.html">Kontakt</a>
-    </nav>
-  <nav data-lang="cs" aria-label="Hlavní menu">
-      <a href="./">Domů</a>
-      <a href="./pribeh.html">Příběh</a>
-      <a href="./podpora.html">Návod</a>
-      <a href="./testovanie.html">Testování</a>
-      <a href="./podpor.html">Podpořit projekt</a>
-      <a href="./kontakt.html">Kontakt</a>
-    </nav>
-  <nav data-lang="de" aria-label="Hauptmenü">
-      <a href="./">Start</a>
-      <a href="./pribeh.html">Geschichte</a>
-      <a href="./podpora.html">Anleitung</a>
-      <a href="./testovanie.html">App testen</a>
-      <a href="./podpor.html">Projekt unterstützen</a>
-      <a href="./kontakt.html">Kontakt</a>
+  <nav data-lang="en" class="aktivny" aria-label="Main menu">
+      <a href="/">Home</a>
+      <a href="/pribeh.html">Our story</a>
+      <a href="/podpora.html">Guide</a>
+      <a href="/testovanie.html">Test the app</a>
+      <a href="/podpor.html">Support the project</a>
+      <a href="/kontakt.html">Contact</a>
     </nav>
   <div class="jazyk-menu">
     <button class="jazyk-spust" type="button" aria-haspopup="listbox" aria-expanded="false">
       <span class="srOnly">Language</span><span class="vlajka">🌐</span><span class="kod" data-kod></span><span class="sipka">▼</span>
     </button>
     <div class="jazyk-zoznam" role="listbox" hidden>
-      <div class="jazyk-nadpis"><span data-lang="en">LANGUAGE</span><span data-lang="sk">JAZYK</span><span data-lang="cs">JAZYK</span><span data-lang="de">SPRACHE</span></div>
-      <button type="button" role="option" data-k="auto" aria-selected="false"><span class="ikona">🌐</span><span><span data-lang="en">Browser language</span><span data-lang="sk">Podľa prehliadača</span><span data-lang="cs">Podle prohlížeče</span><span data-lang="de">Wie der Browser</span></span><span class="fajka">✓</span></button>
+      <div class="jazyk-nadpis"><span data-lang="en" class="aktivny">LANGUAGE</span></div>
+      <button type="button" role="option" data-k="auto" aria-selected="false"><span class="ikona">🌐</span><span><span data-lang="en" class="aktivny">Browser language</span></span><span class="fajka">✓</span></button>
       <button type="button" role="option" data-k="en" aria-selected="false"><span class="ikona kod-badge">EN</span><span>English</span><span class="fajka">✓</span></button>
       <button type="button" role="option" data-k="sk" aria-selected="false"><span class="ikona kod-badge">SK</span><span>Slovenčina</span><span class="fajka">✓</span></button>
       <button type="button" role="option" data-k="cs" aria-selected="false"><span class="ikona kod-badge">CS</span><span>Čeština</span><span class="fajka">✓</span></button>
       <button type="button" role="option" data-k="de" aria-selected="false"><span class="ikona kod-badge">DE</span><span>Deutsch</span><span class="fajka">✓</span></button>
     </div>
   </div>
-  <a class="btn listaCta" href="./app.html" data-obchod-podla-telefonu><span data-lang="en">Download</span><span data-lang="sk">Stiahnuť</span><span data-lang="cs">Stáhnout</span><span data-lang="de">Laden</span></a>
+  <a class="btn listaCta" href="/app.html" data-obchod-podla-telefonu><span data-lang="en" class="aktivny">Download</span></a>
 </div></header>
 <main class="wrap">
-  <div data-lang="en">
+  <div data-lang="en" class="aktivny">
   <div class="card hero">
     <h2>What changed in each version</h2>
     <p>We keep improving the app.</p>
@@ -660,676 +643,10 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
     <summary><span class="verzia">Version 1.3.1</span></summary>
     <ul><li>Bug-fix release.</li><li>- Fixed an issue where returning to the child or parent screen could show the &quot;Something went wrong&quot; card instead of the content.</li><li>- More reliable error reporting: if something does go wrong, the report reaches us even after the app restarts.</li><li>Thanks to everyone who reported the issue.</li></ul>
   </details></div>
-<div data-lang="sk">
-  <div class="card hero">
-    <h2>Čo pribudlo v jednotlivých verziách</h2>
-    <p>Appku vylepšujeme priebežne.</p>
-  </div>
-  <div class="card novinky">
-    <span class="verzia">Verzia 1.7.10</span> <span class="stav">V App Store a Google Play</span>
-    <ul><li>Dieťa má hneď na čo šetriť. Po založení rodiny a prvých bodoch mu vyberieš prvú odmenu z ponuky alebo pridáš vlastnú. Cieľ dieťaťa teraz nastavíš, zmeníš aj zrušíš priamo v karte Odmeny na záložke Body. Opravy chýb a vyššia stabilita.</li></ul>
-  </div>
-  <h2 class="starsieNadpis">Staršie verzie</h2>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.7.9</span></summary>
-    <ul><li>Po založení rodiny dáš dieťaťu prvé body jedným ťuknutím, hneď na poslednej obrazovke úvodu. Džbán tak nie je prázdny a hneď vidíš, ako zapisovanie bodov funguje. Appka pokojnejšie zvláda krátke výpadky pripojenia. Opravy chýb a vyššia stabilita.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.7.8</span></summary>
-    <ul><li>Sviatočné nápady na úlohy a odmeny v katalógu, zimné uvítanie a oslavy. Výraznejšie a čitateľnejšie tlačidlá a prepínače. Keď nastavíš pripomienku na neskorý večer, appka upozorní, že príde so zvukom aj počas tichých hodín. Návod radí, čo robiť, keď na Androide meškajú upozornenia pri šetrení batérie. Tlačidlá v e-mailoch otvoria priamo appku. Opravy chýb a vyššia stabilita.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.7.7</span></summary>
-    <ul><li>Menej upozornení: viac úloh nahlásených alebo schválených krátko po sebe príde v jednej notifikácii a večerná pripomienka chodí len vtedy, keď má zmysel. V Moje konto pribudla karta E-maily, kde zvlášť zapneš alebo vypneš tipy, nedeľný súhrn a správu o novom členovi. Dieťa si upozornenia zapne priamo v Histórii. Pri chybe načítania nám hneď napíšeš. Odkazy z webu otvoria priamo appku. Opravy chýb a vyššia stabilita.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.7.6</span></summary>
-    <ul><li>Úlohy otvoríš ťuknutím na celý riadok a dieťa hneď vidí, koľko bodov už dnes získalo. Popisy a texty sú lepšie čitateľné vďaka vyššiemu kontrastu. Bez pripojenia appka jasne povie, že si offline. Na iPhone s iOS 26 dostali sklenený vzhľad aj prepínač rolí, oznamy a História, kde názov dňa ostáva pri posúvaní hore. Opravy chýb a vyššia stabilita.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.7.5</span></summary>
-    <ul><li>Rodič vidí na záložke Body cieľ dieťaťa a pokrok k nemu. Odmenu, na ktorú už body stačia, vie vydať sám, aj keď dieťa appku nemá. Nová večerná pripomienka zápisu bodov: zapneš si ju, len ak chceš, na čas, ktorý ti sedí, a deťom nič nechodí. Keď body zapisuješ za dieťa, appka ponúkne, ako mu dať vlastný prístup: na jeho zariadení alebo na tomto telefóne. Opravy chýb a vyššia stabilita.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.7.4</span></summary>
-    <ul><li>Skúšobná karta „Skús si to&quot; v Schváliť sa po zamietnutí už nevracia a dá sa zrušiť jedným ťuknutím. Rýchle dvojité ťuknutie už nespustí akciu dvakrát. Ak nemáš zapnuté upozornenia, appka ti ich spoľahlivo ponúkne aj na iPhone. Názov aktívnej záložky je čitateľnejší a postup pripojenia dieťaťa sedí s tým, čo vidíš v appke. Na Androide appka žiada menej povolení. Opravy chýb a vyššia stabilita.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.7.3</span></summary>
-    <ul><li>Obchod dieťaťa ukazuje odmeny, na ktoré už stačia body, hneď navrchu so značkou „Máš na to&quot;. Po výpadku siete sa appka spoľahlivejšie načíta sama a notifikácie sa po obnovení pripojenia znova zapnú. Ukážka bez prihlásenia už pri ukončení nehlási chyby a odkaz na ňu je na prihlásení celý viditeľný. Opravy chýb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.7.2</span></summary>
-    <ul><li>Domov dieťaťa začína džbánom a tlačidlom „Čo dnes spravíš?&quot;. Vybraná odmena sa odkrýva po dielikoch za každú schválenú úlohu. Podržanie pri odovzdaní úlohy dáva jasnú odozvu. Rodič môže pri neschválení napísať dôvod. Po založení rodiny appka pomôže dať dieťaťu prístup. Nový nedeľný súhrn týždňa pre rodičov, voliteľne aj e-mailom. Lepšia čitateľnosť v tmavom režime a opravy chýb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.7.1</span></summary>
-    <ul><li>Založenie rodiny je priamočiarejšie: meno rodiča sa predvyplní krstným menom, pri viacerých deťoch appka povie, keď sa niektoré nepodarilo pridať, a pri pridávaní ďalšieho člena sa najprv opýta, či máte opísaný kód. Nadpisy obrazoviek už nepreskakujú na dva riadky, nápovedy po osvojení zmiznú a pri štyroch a viac deťoch sa dlaždice prehľadne zalomia. Spoľahlivejšie odhlásenie a opravy chýb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.7.0</span></summary>
-    <ul><li>Appka sa po návrate z pozadia spoľahlivejšie načíta, aj keď sa sieť ešte len pripája. Lepšie zobrazenie pri veľkom písme a jednoduchšie pridávanie úloh a odmien v Katalógu. Pripravené na iOS 27 a nové verzie Androidu. Opravy chýb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.6.10</span></summary>
-    <ul><li>Na iPhone s iOS 26 má spodná lišta aj prepínače (Dieťa / Rodič / Rodina, Katalóg, Pravidlá, znamienko bodov) sklenenú šošovku, ktorá sa pri prepnutí plynulo presunie a zväčší obsah pod sebou. Po schválení poslednej položky karta odíde a ostane prehľad Všetko vybavené so zoznamom Dnes rozhodnuté, kde sa dá rozhodnutie do 24 hodín vrátiť. Android: menšia a rýchlejšia appka vďaka optimalizácii kódu. Opravy chýb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.6.9</span></summary>
-    <ul><li>Na iPade, tablete a Macu je appka v dvoch stĺpcoch: záložky v bočnom paneli, zoznamy vedľa súhrnov a detail člena rodiny ako panel vpravo. S klávesnicou fungujú skratky: Cmd+1 až 5 prepína záložky, Tab pohľad Rodič/Dieťa, Enter a Delete rozhodujú pri schvaľovaní, šípky listujú karty a Z vráti rozhodnutie; podržaním Cmd sa ukáže prehľad. Na Androide má notifikácia ikonu vo farbe appky. Opravy chýb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.6.8</span></summary>
-    <ul><li>Tmavý režim: v Konte si vyberieš Svetlý, Tmavý alebo Podľa systému. Rodič má novú záložku História ako dieťa, po dňoch a aj s neuznanými úlohami, hlasové odkazy si tam prehrá aj vymaže. Karty v Schvaľovaní sa posúvajú ľahšie. Úvodná obrazovka má voľbu pre dieťa s vlastným kontom. Keď prihlásenie vyprší, appka ťa pošle rovno na prihlásenie. Opravy chýb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.6.7</span></summary>
-    <ul><li>Domov dieťaťa ako príbehy: každá dnešná úloha na celú obrazovku, podržaním ju nahlási, na konci džbán s cieľom. Schvaľovanie je jednoduchšie: jedna hlavná akcia, viac úloh naraz, rozhodnutie sa dá odvolať do 24 hodín. Hlasové odkazy k úlohám, rodič odpovie hlasom. Rodič nahlasuje úlohy za dieťa aj na vlastnom telefóne. Voliteľný zámok rodiča. Nový návod s ukážkami. V Rodine sa dá dobrovoľne prispieť na prevádzku. Lepšia podpora veľkého písma a čítačiek. Opravy chýb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.6.6</span></summary>
-    <ul><li>Schvaľovanie je jednoduchšie: jedna hlavná akcia na karte, viac úloh naraz jedným odkazom, rozhodnutie sa dá odvolať do 24 hodín aj po zavretí appky. Hlasové odkazy: dieťa nahrá odkaz k úlohe, rodič odpovie hlasom hneď, odkazy sa dajú vymazať. Rodič na vlastnom telefóne nahlasuje úlohy za dieťa rovnako ako na tablete. Pohľad Dieťa / Rodič / Rodina na každej záložke, voliteľný zámok rodiča, plávajúce Zapísať body. Lepšia podpora veľkého písma a čítačiek obrazovky. Opravy chýb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.6.5</span></summary>
-    <ul><li>Hlasové odkazy: dieťa môže k úlohe nahrať krátky odkaz, rodič si ho vypočuje pri schvaľovaní a odpovie tiež hlasom. Pohľad Dieťa / Rodič / Rodina sa prepína pilulkou vpravo hore, rodič potvrdí všetky čakajúce úlohy naraz. Ikonu úlohy a odmeny vyberieš z mriežky podľa tém. Po každej akcii rodiča príde potvrdenie. Voliteľný zámok rodiča cez Face ID alebo odtlačok. Bočný panel na iPade na šírku, lišta zo skla v iOS 26. Opravy prídu aj bez čakania na obchod. Oprava pádu pri nahrávaní hlasu.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.6.4</span></summary>
-    <ul><li>Hlasové odkazy: dieťa môže k úlohe nahrať krátky odkaz, rodič si ho vypočuje pri schvaľovaní a odpovie tiež hlasom. Pohľad Dieťa / Rodič / Rodina sa prepína pilulkou vpravo hore, rodič potvrdí všetky čakajúce úlohy naraz. Ikonu úlohy a odmeny vyberieš z mriežky podľa tém. Po každej akcii rodiča príde potvrdenie. Voliteľný zámok rodiča cez Face ID alebo odtlačok. Bočný panel na iPade na šírku, lišta zo skla v iOS 26. Opravy prídu aj bez čakania na obchod. Ďalšie opravy chýb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.6.3</span></summary>
-    <ul><li>Hlasové odkazy: dieťa môže k úlohe nahrať krátky odkaz, rodič si ho vypočuje pri schvaľovaní a odpovie tiež hlasom. Pod mincami na Domove je názov úlohy a po ťuknutí si dieťa vyberie, či úlohu pošle hneď alebo s odkazom. Pohľad Dieťa / Rodič / Rodina sa prepína pilulkou vpravo hore. Rodič môže potvrdiť všetky čakajúce úlohy naraz. Bočný panel na iPade na šírku a na Macu, lišta zo skla v iOS 26. Jednoduchší prístup dieťaťa do appky. Ďalšie opravy chýb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.6.2</span></summary>
-    <ul><li>Nový vzhľad: spodná lišta so štyrmi záložkami pre dieťa (Domov, Úlohy, Obchod, História) aj rodiča (Schváliť, Body, Katalóg, Rodina). Domov s džbánom a mincami úloh, schvaľovanie ako balíček kariet s možnosťou rozhodnutie odvolať, rýchle body na dve klepnutia. Jednoduchšie pridanie člena rodiny a dieťaťa. Android: oprava prihlásenia, po ktorej appka nevidela rodinu. Ďalšie opravy chýb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.6.1</span></summary>
-    <ul><li>Opravy chýb a drobné vylepšenia v záložke Rodina.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.6.0</span></summary>
-    <ul><li>Nová záložka Rodina: všetci členovia na jednom mieste, pri každom rola a stav prístupu. Pridať člena sú tri otázky: koho, ako sa volá a ako sa dostane do appky. Dieťa môže mať vlastný telefón, spoločný tablet alebo zatiaľ nič, body mu zapisuje rodič. Kód patrí konkrétnemu členovi a pred vstupom ukáže, do ktorej rodiny a ako sa pripájaš. Prístup sa dá pozastaviť a vrátiť. Posledný rodič pri odchode odovzdá rodinu inému dospelému. Prepísaný návod. Opravy chýb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.28</span></summary>
-    <ul><li>Opravy bezpečnostných chýb. Záznam zmien v nastaveniach rodiny je čitateľnejší. Archív notifikácií už pri vybavených žiadostiach nepíše, že čakajú na schválenie, a keď nič nečaká, appka to povie jasne. Bublina s pomocou pri posúvaní uhne a nezakrýva tlačidlá.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.27</span></summary>
-    <ul><li>Opravy bezpečnostných chýb. Záznam zmien v nastaveniach rodiny je čitateľnejší. Archív notifikácií už pri vybavených žiadostiach nepíše, že čakajú na schválenie, a keď nič nečaká, appka to povie jasne. Bublina s pomocou pri posúvaní uhne a nezakrýva tlačidlá.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.26</span></summary>
-    <ul><li>Nahlásené úlohy a žiadosti o odmenu schváliš priamo z notifikácie: tlačidlá Schváliť, Zamietnuť a Neskôr sú aj na hodinkách Apple Watch a Wear OS, takže nemusíš vyťahovať telefón. Dieťa, ktoré používa spárovaný tablet, sa už nezobrazuje ako neprihlásené. Na tablete na šírku sedí obchod s odmenami, úvodné nastavenie aj oslava. Odchod z rodiny a zmazanie konta fungujú spoľahlivo.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.25</span></summary>
-    <ul><li>Bonusy za sériu ti teraz povedia, ako na tom si: pod úlohou vidíš, koľko dní už máš a koľko ešte chýba, a keď na bonus dosiahneš, štvorček pulzuje. Klepnutie bez nároku už neposiela rodičovi žiadosť, ktorú by aj tak zamietol. Sériu je možné počítať aj z konkrétnych úloh, takže bonus za pohyb naozaj sleduje pohyb. Detská obrazovka neukazuje tie isté veci dvakrát a archív notifikácií je v jazyku, ktorý máš nastavený. Panel Napíš nám má odsadenie od okrajov.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.24</span></summary>
-    <ul><li>Bonusy za sériu ti teraz povedia, ako na tom si: pod úlohou vidíš, koľko dní už máš a koľko ešte chýba, a keď na bonus dosiahneš, štvorček pulzuje. Klepnutie bez nároku už neposiela rodičovi žiadosť, ktorú by aj tak zamietol. Detská obrazovka neukazuje tie isté veci dvakrát a archív notifikácií je konečne v jazyku, ktorý máš v appke nastavený. Panel Napíš nám má odsadenie od okrajov a tlačidlá na konci pridávania člena majú normálnu šírku.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.23</span></summary>
-    <ul><li>Pridávanie člena rodiny je teraz sprievodca: pýta sa po jednej otázke — koho pridávaš, ktoré dieťa, či dostane vlastný telefón alebo bude používať váš spoločný tablet, a ako mu kód doručíš. Žiadne vypnuté tlačidlá bez vysvetlenia a jedno jediné miesto na pridanie dieťaťa namiesto troch. Konto bez prístupu sa už nezasekne — vedie odkaz do Mojho konta a odchod z rodiny stačí potvrdiť. Návod v appke je členený na osem situácií podľa toho, čo práve riešiš.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.22</span></summary>
-    <ul><li>Návod v appke je prerobený z kapitol na situácie: osem tém podľa toho, čo práve riešiš, od stiahnutia appky cez pripojenie telefónu dieťaťa a pridanie druhého rodiča až po bežný deň s bodmi a riešenie problémov. Časté otázky ostávajú, zvyšok odpovedí je priamo pri situácii, ktorej sa týka. Opravili sme aj odsek, ktorý sa na niektorých telefónoch nezmestil do karty a časť vety nebolo vidieť.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.21</span></summary>
-    <ul><li>Na spoločnom tablete už otvorenie appky jedným dieťaťom nezmaže z lišty notifikáciu súrodenca – zmiznú len tie, ktoré patria práve prihlásenému dieťaťu, aj po úplnom zavretí appky. Návod v appke opisuje pripojenie zariadenia dieťaťa bez konta a PIN pri viacerých deťoch na jednom zariadení. Opravy bezpečnostných chýb a drobné vylepšenia.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.20</span></summary>
-    <ul><li>Na tablete, kde sa strieda viac detí, nesú notifikácie meno dieťaťa a každé dieťa vidí len svoje posledné udalosti. Klepnutie na notifikáciu prepne na správne dieťa, aj rodičovi s viacerými deťmi. Rodič môže dieťaťu v Rodina → Nastavenie nastaviť PIN: na spoločnom zariadení sa dieťa zapne až po jeho zadaní. Potvrdenia po odoslaní pozvánky sú vidieť aj s otvorenou klávesnicou a pri zariadeniach detí je jasné, kto je práve prihlásený.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.19</span></summary>
-    <ul><li>Klepnutie na notifikáciu o úlohe alebo odmene prepne na správne dieťa. Potvrdenia po odoslaní pozvánky a pri úpravách zariadenia sú vidieť aj s otvorenou klávesnicou. Pri zariadeniach detí je jasne označené, kto je práve prihlásený, a zariadenie si zmeny prevezme hneď po otvorení appky.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.18</span></summary>
-    <ul><li>Na tablete, kde sa strieda viac detí, nesú notifikácie meno dieťaťa a archív posledných udalostí vidí každé dieťa len svoj. Klepnutie na notifikáciu prepne na správne dieťa. Rodič môže dieťaťu v Rodina → Nastavenie nastaviť PIN: na spoločnom zariadení sa naň potom dá prepnúť len po jeho zadaní a po otvorení appky je zamknuté, kým PIN nesedí. Bez PIN-u sa deti prepínajú voľne ako doteraz.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.17</span></summary>
-    <ul><li>Dieťa už nepotrebuje vlastné konto. Rodič v Rodina → Členovia vytvorí kód pre zariadenie, dieťa ho zadá na úvodnej obrazovke pod Pripojiť zariadenie dieťaťa a ostane prihlásené. Na jednom tablete sa môže striedať viac detí, dieťa môže mať viac zariadení a rodič ich kedykoľvek odpojí. Deti prepínaš šípkou pri mene v hornej lište. Jazyk sa vyberá kódom namiesto vlajky, prihlasovacia obrazovka je prehľadnejšia a jazyk s farbou nájdeš v Moje konto.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.16</span></summary>
-    <ul><li>Vydanie o bezpečnosti a stabilite: opravy bezpečnostných chýb a drobné vylepšenia. Na Androide sa po prenose appky na nový telefón treba prihlásiť znova. Opravili sme aj chybu, pri ktorej sa obrazovka po dlhšom čase v pozadí nenačítala.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.15</span></summary>
-    <ul><li>Oprava zamŕzania po odomknutí telefónu. Oznam od PointJar sa už neukazuje v systémovom okne, ktoré na niektorých telefónoch s Androidom prestalo reagovať na klepnutie a appku bolo treba vypnúť. Popup je teraz súčasťou appky a zavrieš ho tlačidlom aj gestom späť. Keď sa appka otvorí skôr, než telefónu nabehne pripojenie, načítanie sa skúsi znova dvakrát namiesto raz.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.14</span></summary>
-    <ul><li>Ďalšia oprava zamŕzania. Keď sa appka otvorila skôr, než telefónu nabehlo pripojenie, načítanie zlyhalo a obrazovka ostala stáť, kým si appku nereštartoval. Teraz to appka po chvíli sama skúsi znova a obrazovka sa načíta bez zásahu. Opakuje sa len načítanie údajov, nie zápis, takže nahlásená úloha ani schválenie sa tým nemôžu zapísať dvakrát.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.13</span></summary>
-    <ul><li>Oprava zamŕzania. Keď appka zostala dlhšie otvorená na pozadí, po návrate sa obrazovka občas nenačítala a pomohol až reštart. Prihlásenie sa teraz obnoví skôr, než appka požiada o dáta, a keď sa to aj tak nepodarí, skúsi to sama ešte raz. Záložky Rodič a Nastavenie sa po návrate z pozadia obnovia rovnako ako detská obrazovka, takže hneď vidíš aktuálny stav. Načítanie má aj časový limit, aby sa appka pri slabom spojení neprestala ovládať.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.12</span></summary>
-    <ul><li>Pozývanie do rodiny je po novom v jednom bloku a v poradí, v akom o tom človek premýšľa: koho pridávaš, pri dieťati aj ktoré, a až potom či mu pošleš kód alebo e-mail. Pri novom dieťati appka rovno vysvetlí, prečo treba e-mail — kódu sa meno dieťaťa priradiť nedá. Výber dieťaťa sa ukáže vždy, keď rodina nejaké má. Pri viacerých deťoch kruhy držia rovnakú veľkosť a popisy záložiek ustúpia ikonám, aby sa všetko zmestilo.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.11</span></summary>
-    <ul><li>Pri viacerých deťoch je na kruhu každého vidieť, koľko úloh a žiadostí mu čaká na schválenie — aj keď práve nie je vybraté. Karta so zostatkom nesie meno dieťaťa a pruh pomeru ukazuje aj body, nielen počet úloh. V Rodine sme upratali Členov a Nastavenia: tiché hodiny majú vlastné tlačidlo Uložiť, odstránenie prístupu sa pýta na potvrdenie a dieťa s vlastným kontom pozveš e-mailom priamo v Nastaveniach.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.10</span></summary>
-    <ul><li>Tiché hodiny už platia na všetky notifikácie, nielen na pripomienky. V nastavenom okne správa príde potichu, bez zvuku a bez rozsvietenia obrazovky, a ráno ju nájdeš ako každú inú. Odhlásenie z konta je teraz úplné. Meno a e-mail dopĺňa telefón sám. Prepínač detí je výraznejší: vybraté dieťa poskočí, nevybraté sú len obrysom. Hláška pri zlom kóde sa ukáže tam, kde klepneš.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.9</span></summary>
-    <ul><li>Dvojité klepnutie na Pridať dieťa už nezaloží dve deti s rovnakým menom. Kým sa zápis dokončuje, ďalšie klepnutie sa zahodí — platí to pre úlohy, odmeny, body aj členov rodiny. Keď sa dáta nepodarí načítať, aplikácia to teraz sama nahlási podpore, takže o výpadku vieme skôr, než nám napíšete. Aktualizovali sme aj zásady ochrany súkromia a podmienky používania, účinné od 12. 9. 2026.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.8</span></summary>
-    <ul><li>Opravili sme chybu, pri ktorej obrazovka Dieťa tvrdila, že rodina nemá dieťa, hoci ho má. Stávalo sa to vtedy, keď sa dáta nepodarilo načítať. Teraz aplikácia rozozná výpadok od prázdneho zoznamu a ukáže hlášku s tlačidlom Skúsiť znova. Bublina s pomocou už neprekrýva posledný riadok textu.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.7</span></summary>
-    <ul><li>V histórii dieťaťa teraz pribudne aj úloha alebo odmena, ktorú rodič neuznal. Oslava za schválenú odmenu sa spustí hneď, aj keď máte aplikáciu otvorenú. Vibrácie sú silnejšie a pre každú udalosť iné, vibruje už aj obrazovka rodiča. Oslavy majú nové animácie a body sa na karte prepočítajú. Kto má v telefóne zapnuté obmedzenie pohybu, dostane oslavu bez lietajúcich častíc. Keď si dieťa zruší konto, rodičia dostanú správu a v Členoch je to označené.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.6</span></summary>
-    <ul><li>Ak dieťa klepne na úlohu omylom, teraz ju vie vziať späť. Rovnako aj žiadosť o odmenu. Pri výmene odmeny pribudlo potvrdenie, aby sa body neminuli náhodou. Rodiny s viacerými deťmi prepínajú deti kruhovými avatarmi v spodnom pruhu. Záložka Ľudia sa teraz volá Členovia. Úvod po založení rodiny je kratší a listuje sa. Dôležité oznamy vidíte priamo v aplikácii. Opravili sme zamrznutie obrazovky po prvom prihlásení.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.5</span></summary>
-    <ul><li>Každé dieťa má teraz naozaj svoje: keď pozvete druhé dieťa e-mailom, dostane vlastný profil aj vlastné body. Pri pozývaní vidíte, ktoré deti sú voľné a kedy vznikne nové. Uvítacia obrazovka je kratšia, štúdie sú v rozbaľovači Čo na to výskum. Keď niečo nevyjde, chybu uvidíte priamo pri tlačidle. Keď člen opustí rodinu, ostatní o tom dostanú upozornenie. Premenovanie dieťaťa sa prejaví všade.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.4</span></summary>
-    <ul><li>Rodina rastie s vami: druhý rodič má rovnaké práva ako zakladateľ, detí môže byť viac a prepínate sa medzi nimi. Správa rodiny je v záložke Rodina: vidíte stav pozvánok, pošlete ich znova alebo zrušíte, dieťa sa dá z rodiny odstrániť (história ostáva). Notifikácie po kategóriách, tiché hodiny pripomienok a archív notifikácií v appke. Potvrdenie Zapísať body? pri priamom zápise, rezervované body pri čakajúcej odmene, vlastné meno člena. Uvítací e-mail príde až po vstupe do rodiny.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.3</span></summary>
-    <ul><li>Rodič a Rodina: rola s plnými právami sa volá Rodič, správa rodiny je v záložke Rodina. Pri zakladaní rodiny pridáte naraz viac detí, každé má vlastný riadok pre kód či pozvánku. Dieťa sa dá z rodiny odstrániť v Rodina → Nastavenia (história ostáva). Keď posledný rodič odíde, ten, kto správu preberá, dostane upozornenie. Jasnejšie hlášky pri zlyhaní kódu, opravené texty pri prihlásení, demo ukazuje dve deti.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.2</span></summary>
-    <ul><li>Rodina rastie s vami: druhý rodič má rovnaké práva ako zakladateľ a detí môže byť viac, medzi nimi sa prepínate. Pozvánky: v zozname ľudí vidíte, či pozvaný potvrdil, viete pozvánku poslať znova alebo zrušiť; kto sa prihlási bez kódu, požiada rodinu jedným klepnutím. Kód platí 7 dní. Notifikácie po kategóriách, tiché hodiny pripomienok, archív notifikácií, potvrdenie „Zapísať body?“ pri priamom zápise, rezervované body pri čakajúcej odmene, vlastné meno člena.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.5.0</span></summary>
-    <ul><li>Čo je vo vydaní:</li><li>• pushky pre celú rodinu: cieľ dosiahnutý, nový level, nový člen (aj divák); pripomienky rodičom na čakajúce schválenia po 4, 10 a 18 hodinách</li><li>• archív notifikácií „Čo sa stalo naposledy&quot; na obrazovke dieťaťa a rodiča, celá rodina v Admin → Zmeny</li><li>• pozvánka e-mailom s potvrdením; odkaz z e-mailu otvorí appku (Universal Links / App Links)</li><li>• písmo Baloo 2 namiesto Fredoky (chýbali č ľ ť ď ň ř ě ů), ikona zjednotená s iOS</li><li>• časové pásmo rodiny z telefónu rodiča, „dnes&quot; a denné limity od tej istej polnoci ako DB</li><li>• odznak a lišta notifikácií sa čistia pri otvorení appky</li><li>• aktualizovaný návod a právne texty (účinnosť 7. 9. 2026)</li><li>• bezpečnostné opravy</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.4.0</span></summary>
-    <ul><li>Dieťa si vyberá vlastného avatara zo 40 postavičiek, rodič ho môže zmeniť.</li><li>Úlohy sú v kategóriách, ktoré sa rozbaľujú klepnutím.</li><li>Po založení rodiny appka pomôže pridať dieťa, druhého rodiča a diváka: kódom alebo e-mailom účtu, ktorý sa po prihlásení pripojí sám.</li><li>Pozvánka má odkaz na stiahnutie a kód sa na novom zariadení vyplní sám.</li><li>Nová obrazovka Prečo vznikol PointJar so štúdiami za úlohami a odmenami.</li><li>Lepšie zobrazenie pri veľkom písme, podpora na každej obrazovke.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.3.3</span></summary>
-    <ul><li>Hravejšia obrazovka dieťaťa a rýchlejšia cesta k tomu, čo sa deje.</li><li>- Džbán, ktorý sa naozaj plní: pri pripísaní bodov hladina vyskočí a pružne sa usadí. Číslo zostatku sa prepočíta, štvorčeky úloh a karty odmien poskočia.</li><li>- Jemné vibrácie pri klepnutí, pri pripísaní bodov a pri veľkej oslave.</li><li>- Školská výzva: privítanie pri prvom otvorení, odlíšený pás s postupom a trvalý odznak po splnení.</li><li>- Klepnutie na notifikáciu alebo na bodku otvorí správnu obrazovku a zvýrazní, čoho sa týka.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.3.2</span></summary>
-    <ul><li>Školská výzva: od 8. do 30. septembra zbieraj splnené úlohy priamo na obrazovke dieťaťa a získaj medailu.</li><li>- Opravená chyba, pri ktorej sa po návrate na obrazovku dieťaťa alebo rodiča zobrazila karta „Niečo sa pokazilo&quot; namiesto obsahu.</li><li>- Spoľahlivejšie hlásenie chýb: ak sa predsa niečo stane, správa nám príde aj po reštarte appky.</li><li>Ďakujeme všetkým, ktorí chybu nahlásili.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verzia 1.3.1</span></summary>
-    <ul><li>Opravná verzia.</li><li>- Opravená chyba, pri ktorej sa po návrate na obrazovku dieťaťa alebo rodiča zobrazila karta „Niečo sa pokazilo&quot; namiesto obsahu.</li><li>- Spoľahlivejšie hlásenie chýb: ak sa predsa niečo stane, správa nám príde aj po reštarte appky.</li><li>Ďakujeme všetkým, ktorí chybu nahlásili.</li></ul>
-  </details></div>
-<div data-lang="cs">
-  <div class="card hero">
-    <h2>Co přibylo v jednotlivých verzích</h2>
-    <p>Aplikaci vylepšujeme průběžně.</p>
-  </div>
-  <div class="card novinky">
-    <span class="verzia">Verze 1.7.10</span> <span class="stav">V App Storu a Google Play</span>
-    <ul><li>Dítě má hned na co šetřit. Po založení rodiny a prvních bodech mu vybereš první odměnu z nabídky nebo přidáš vlastní. Cíl dítěte teď nastavíš, změníš i zrušíš přímo v kartě Odměny na záložce Body. Opravy chyb a vyšší stabilita.</li></ul>
-  </div>
-  <h2 class="starsieNadpis">Starší verze</h2>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.7.9</span></summary>
-    <ul><li>Po založení rodiny dáš dítěti první body jedním ťuknutím, hned na poslední obrazovce úvodu. Džbán tak není prázdný a hned vidíš, jak zapisování bodů funguje. Appka klidněji zvládá krátké výpadky připojení. Opravy chyb a vyšší stabilita.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.7.8</span></summary>
-    <ul><li>Sváteční nápady na úkoly a odměny v katalogu, zimní uvítání a oslavy. Výraznější a čitelnější tlačítka a přepínače. Když nastavíš připomínku na pozdní večer, appka upozorní, že přijde se zvukem i během tichých hodin. Návod radí, co dělat, když na Androidu meškají upozornění při šetření baterie. Tlačítka v e-mailech otevřou přímo appku. Opravy chyb a vyšší stabilita.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.7.7</span></summary>
-    <ul><li>Méně upozornění: více úkolů nahlášených nebo schválených krátce po sobě přijde v jedné notifikaci a večerní připomínka chodí jen tehdy, když dává smysl. V Můj účet přibyla karta E-maily, kde zvlášť zapneš nebo vypneš tipy, nedělní souhrn a zprávu o novém členovi. Dítě si upozornění zapne přímo v Historii. Při chybě načítání nám hned napíšeš. Odkazy z webu otevřou přímo appku. Opravy chyb a vyšší stabilita.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.7.6</span></summary>
-    <ul><li>Úkoly otevřeš klepnutím na celý řádek a dítě hned vidí, kolik bodů už dnes získalo. Popisky a texty jsou lépe čitelné díky vyššímu kontrastu. Bez připojení appka jasně řekne, že jsi offline. Na iPhonu s iOS 26 dostaly skleněný vzhled i přepínač rolí, oznámení a Historie, kde název dne zůstává při posouvání nahoře. Opravy chyb a vyšší stabilita.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.7.5</span></summary>
-    <ul><li>Rodič vidí na záložce Body cíl dítěte a pokrok k němu. Odměnu, na kterou už body stačí, umí vydat sám, i když dítě appku nemá. Nová večerní připomínka zápisu bodů: zapneš si ji, jen když chceš, na čas, který ti sedí, a dětem nic nechodí. Když body zapisuješ za dítě, appka nabídne, jak mu dát vlastní přístup: na jeho zařízení nebo na tomto telefonu. Opravy chyb a vyšší stabilita.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.7.4</span></summary>
-    <ul><li>Zkušební karta „Vyzkoušej si to&quot; ve Schválit se po zamítnutí už nevrací a dá se zrušit jedním ťuknutím. Rychlé dvojité ťuknutí už nespustí akci dvakrát. Pokud nemáš zapnutá upozornění, appka ti je spolehlivě nabídne i na iPhonu. Název aktivní záložky je čitelnější a postup připojení dítěte odpovídá tomu, co vidíš v appce. Na Androidu appka žádá méně oprávnění. Opravy chyb a vyšší stabilita.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.7.3</span></summary>
-    <ul><li>Obchod dítěte ukazuje odměny, na které už stačí body, hned nahoře se značkou „Máš na to&quot;. Po výpadku sítě se appka spolehlivěji načte sama a notifikace se po obnovení připojení znovu zapnou. Ukázka bez přihlášení už při ukončení nehlásí chyby a odkaz na ni je na přihlášení celý viditelný. Opravy chyb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.7.2</span></summary>
-    <ul><li>Domov dítěte začíná džbánem a tlačítkem „Co dnes uděláš?&quot;. Vybraná odměna se odkrývá po dílcích za každý schválený úkol. Podržení při odevzdání úkolu dává jasnou odezvu. Rodič může při neschválení napsat důvod. Po založení rodiny appka pomůže dát dítěti přístup. Nový nedělní souhrn týdne pro rodiče, volitelně i e-mailem. Lepší čitelnost v tmavém režimu a opravy chyb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.7.1</span></summary>
-    <ul><li>Založení rodiny je přímočařejší: jméno rodiče se předvyplní křestním jménem, u více dětí appka řekne, když se některé nepodařilo přidat, a při přidávání dalšího člena se nejdřív zeptá, jestli máte opsaný kód. Nadpisy obrazovek už nepřeskakují na dva řádky, nápovědy po osvojení zmizí a u čtyř a více dětí se dlaždice přehledně zalomí. Spolehlivější odhlášení a opravy chyb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.7.0</span></summary>
-    <ul><li>Appka se po návratu z pozadí spolehlivěji načte, i když se síť teprve připojuje. Lepší zobrazení při velkém písmu a jednodušší přidávání úkolů a odměn v Katalogu. Připraveno na iOS 27 a nové verze Androidu. Opravy chyb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.6.10</span></summary>
-    <ul><li>Na iPhonu s iOS 26 má spodní lišta i přepínače (Dítě / Rodič / Rodina, Katalog, Pravidla, znaménko bodů) skleněnou čočku, která se při přepnutí plynule přesune a zvětší obsah pod sebou. Po schválení poslední položky karta odejde a zůstane přehled Všechno vyřízeno se seznamem Dnes rozhodnuto, kde se dá rozhodnutí do 24 hodin vrátit. Android: menší a rychlejší appka díky optimalizaci kódu. Opravy chyb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.6.9</span></summary>
-    <ul><li>Na iPadu, tabletu a Macu je appka ve dvou sloupcích: záložky v bočním panelu, seznamy vedle souhrnů a detail člena rodiny jako panel vpravo. S klávesnicí fungují zkratky: Cmd+1 až 5 přepíná záložky, Tab pohled Rodič/Dítě, Enter a Delete rozhodují při schvalování, šipky listují karty a Z vrátí rozhodnutí; podržením Cmd se ukáže přehled. Na Androidu má notifikace ikonu v barvě appky. Opravy chyb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.6.8</span></summary>
-    <ul><li>Tmavý režim: v Účtu si vybereš Světlý, Tmavý nebo Podle systému. Rodič má novou záložku Historie jako dítě, po dnech a i s neuznanými úkoly, hlasové vzkazy si tam přehraje i smaže. Karty ve Schvalování se posouvají snáz. Úvodní obrazovka má volbu pro dítě s vlastním účtem. Když přihlášení vyprší, appka tě pošle rovnou na přihlášení. Opravy chyb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.6.7</span></summary>
-    <ul><li>Domov dítěte jako příběhy: každý dnešní úkol na celou obrazovku, podržením ho nahlásí, na konci džbán s cílem. Schvalování je jednodušší: jedna hlavní akce, více úkolů najednou, rozhodnutí jde odvolat do 24 hodin. Hlasové vzkazy k úkolům, rodič odpoví hlasem. Rodič hlásí úkoly za dítě i na vlastním telefonu. Volitelný zámek rodiče. Nový návod s ukázkami. V Rodině jde dobrovolně přispět na provoz. Lepší podpora velkého písma a čteček. Opravy chyb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.6.6</span></summary>
-    <ul><li>Schvalování je jednodušší: jedna hlavní akce na kartě, více úkolů najednou jedním odkazem, rozhodnutí jde odvolat do 24 hodin i po zavření appky. Hlasové vzkazy: dítě nahraje vzkaz k úkolu, rodič odpoví hlasem hned, vzkazy jde smazat. Rodič na vlastním telefonu hlásí úkoly za dítě stejně jako na tabletu. Pohled Dítě / Rodič / Rodina na každé záložce, volitelný zámek rodiče, plovoucí Zapsat body. Lepší podpora velkého písma a čteček obrazovky. Opravy chyb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.6.5</span></summary>
-    <ul><li>Hlasové vzkazy: dítě může k úkolu nahrát krátký vzkaz, rodič si ho poslechne při schvalování a odpoví také hlasem. Pohled Dítě / Rodič / Rodina se přepíná pilulkou vpravo nahoře, rodič potvrdí všechny čekající úkoly najednou. Ikonu úkolu a odměny vybereš z mřížky podle témat. Po každé akci rodiče přijde potvrzení. Volitelný zámek rodiče přes Face ID nebo otisk. Boční panel na iPadu na šířku, lišta ze skla v iOS 26. Opravy přijdou i bez čekání na obchod. Oprava pádu při nahrávání hlasu.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.6.4</span></summary>
-    <ul><li>Hlasové vzkazy: dítě může k úkolu nahrát krátký vzkaz, rodič si ho poslechne při schvalování a odpoví také hlasem. Pohled Dítě / Rodič / Rodina se přepíná pilulkou vpravo nahoře, rodič potvrdí všechny čekající úkoly najednou. Ikonu úkolu a odměny vybereš z mřížky podle témat. Po každé akci rodiče přijde potvrzení. Volitelný zámek rodiče přes Face ID nebo otisk. Boční panel na iPadu na šířku, lišta ze skla v iOS 26. Opravy přijdou i bez čekání na obchod. Další opravy chyb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.6.3</span></summary>
-    <ul><li>Hlasové vzkazy: dítě může k úkolu nahrát krátký vzkaz, rodič si ho poslechne při schvalování a odpoví také hlasem. Pod mincemi na Domově je název úkolu a po klepnutí si dítě vybere, zda úkol pošle hned nebo se vzkazem. Pohled Dítě / Rodič / Rodina se přepíná pilulkou vpravo nahoře. Rodič může potvrdit všechny čekající úkoly najednou. Boční panel na iPadu na šířku a na Macu, lišta ze skla v iOS 26. Jednodušší přístup dítěte do appky. Další opravy chyb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.6.2</span></summary>
-    <ul><li>Nový vzhled: spodní lišta se čtyřmi záložkami pro dítě (Domov, Úkoly, Obchod, Historie) i rodiče (Schválit, Body, Katalog, Rodina). Domov se sklenicí a mincemi úkolů, schvalování jako balíček karet s možností rozhodnutí odvolat, rychlé body na dvě klepnutí. Jednodušší přidání člena rodiny a dítěte. Android: oprava přihlášení, po kterém aplikace neviděla rodinu. Další opravy chyb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.6.1</span></summary>
-    <ul><li>Opravy chyb a drobná vylepšení v záložce Rodina.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.6.0</span></summary>
-    <ul><li>Nová záložka Rodina: všichni členové na jednom místě, u každého role a stav přístupu. Přidat člena jsou tři otázky: koho, jak se jmenuje a jak se dostane do aplikace. Dítě může mít vlastní telefon, společný tablet nebo zatím nic, body mu zapisuje rodič. Kód patří konkrétnímu členovi a před vstupem ukáže, do které rodiny a jak se připojuješ. Přístup lze pozastavit a vrátit. Poslední rodič při odchodu předá rodinu jinému dospělému. Přepsaný návod. Opravy chyb.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.28</span></summary>
-    <ul><li>Opravy bezpečnostních chyb. Záznam změn v nastavení rodiny je čitelnější. Archiv oznámení už u vyřízených žádostí nepíše, že čekají na schválení, a když nic nečeká, aplikace to řekne jasně. Bublina s nápovědou při posouvání uhne a nezakrývá tlačítka.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.27</span></summary>
-    <ul><li>Opravy bezpečnostních chyb. Záznam změn v nastavení rodiny je čitelnější. Archiv oznámení už u vyřízených žádostí nepíše, že čekají na schválení, a když nic nečeká, aplikace to řekne jasně. Bublina s nápovědou při posouvání uhne a nezakrývá tlačítka.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.26</span></summary>
-    <ul><li>Nahlášené úkoly a žádosti o odměnu schválíš přímo z oznámení: tlačítka Schválit, Zamítnout a Později jsou i na hodinkách Apple Watch a Wear OS, takže nemusíš vytahovat telefon. Dítě, které používá spárovaný tablet, se už nezobrazuje jako nepřihlášené. Na tabletu na šířku sedí obchod s odměnami, úvodní nastavení i oslava. Odchod z rodiny a smazání účtu fungují spolehlivě.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.25</span></summary>
-    <ul><li>Bonusy za sérii ti teď řeknou, jak na tom jsi: pod úkolem vidíš, kolik dní už máš a kolik ještě chybí, a když na bonus dosáhneš, čtvereček pulzuje. Klepnutí bez nároku už neposílá rodiči žádost, kterou by stejně zamítl. Sérii lze počítat i z konkrétních úkolů, takže bonus za pohyb opravdu sleduje pohyb. Dětská obrazovka neukazuje tytéž věci dvakrát a archiv oznámení je v jazyce, který máš nastavený. Panel Napiš nám má odsazení od okrajů.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.24</span></summary>
-    <ul><li>Bonusy za sérii ti teď řeknou, jak na tom jsi: pod úkolem vidíš, kolik dní už máš a kolik ještě chybí, a když na bonus dosáhneš, čtvereček pulzuje. Klepnutí bez nároku už neposílá rodiči žádost, kterou by stejně zamítl. Dětská obrazovka neukazuje tytéž věci dvakrát a archiv oznámení je konečně v jazyce, který máš v aplikaci nastavený. Panel Napiš nám má odsazení od okrajů a tlačítka na konci přidávání člena mají normální šířku.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.23</span></summary>
-    <ul><li>Přidávání člena rodiny je teď průvodce: ptá se po jedné otázce — koho přidáváš, které dítě, jestli dostane vlastní telefon nebo bude používat váš společný tablet, a jak mu kód doručíš. Žádná vypnutá tlačítka bez vysvětlení a jediné místo na přidání dítěte místo tří. Účet bez přístupu se už nezasekne — vede odkaz do Mého účtu a odchod z rodiny stačí potvrdit. Návod v aplikaci je členěný na osm situací podle toho, co právě řešíš.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.22</span></summary>
-    <ul><li>Návod v appce je předělaný z kapitol na situace: osm témat podle toho, co právě řešíš, od stažení appky přes připojení telefonu dítěte a přidání druhého rodiče až po běžný den s body a řešení problémů. Časté otázky zůstávají, zbytek odpovědí je přímo u situace, které se týká. Opravili jsme také odstavec, který se na některých telefonech nevešel do karty a část věty nebylo vidět.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.21</span></summary>
-    <ul><li>Na společném tabletu už otevření aplikace jedním dítětem nesmaže z lišty notifikaci sourozence – zmizí jen ty, které patří právě přihlášenému dítěti, i po úplném zavření aplikace. Návod v aplikaci popisuje připojení zařízení dítěte bez účtu a PIN u více dětí na jednom zařízení. Opravy bezpečnostních chyb a drobná vylepšení.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.20</span></summary>
-    <ul><li>Na tabletu, kde se střídá více dětí, nesou notifikace jméno dítěte a každé dítě vidí jen své poslední události. Klepnutí na notifikaci přepne na správné dítě, i rodiči s více dětmi. Rodič může dítěti v Rodina → Nastavení nastavit PIN: na společném zařízení se dítě zapne až po jeho zadání. Potvrzení po odeslání pozvánky jsou vidět i s otevřenou klávesnicí a u zařízení dětí je jasné, kdo je právě přihlášený.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.19</span></summary>
-    <ul><li>Klepnutí na notifikaci o úkolu nebo odměně přepne na správné dítě. Potvrzení po odeslání pozvánky a při úpravách zařízení jsou vidět i s otevřenou klávesnicí. U zařízení dětí je jasně označeno, kdo je právě přihlášený, a zařízení si změny převezme hned po otevření aplikace.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.18</span></summary>
-    <ul><li>Na tabletu, kde se střídá více dětí, nesou notifikace jméno dítěte a archiv posledních událostí vidí každé dítě jen svůj. Klepnutí na notifikaci přepne na správné dítě. Rodič může dítěti v Rodina → Nastavení nastavit PIN: na společném zařízení se na něj pak dá přepnout jen po jeho zadání a po otevření aplikace je zamčené, dokud PIN nesedí. Bez PIN se děti přepínají volně jako dosud.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.17</span></summary>
-    <ul><li>Dítě už nepotřebuje vlastní účet. Rodič v Rodina → Členové vytvoří kód pro zařízení, dítě ho zadá na úvodní obrazovce pod Připojit zařízení dítěte a zůstane přihlášené. Na jednom tabletu se může střídat více dětí, dítě může mít více zařízení a rodič je kdykoli odpojí. Děti přepínáš šipkou u jména v horní liště. Jazyk se vybírá kódem místo vlajky, přihlašovací obrazovka je přehlednější a jazyk s barvou najdeš v Můj účet.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.16</span></summary>
-    <ul><li>Vydání o bezpečnosti a stabilitě: opravy bezpečnostních chyb a drobná vylepšení. Na Androidu je po přenosu aplikace na nový telefon potřeba se přihlásit znovu. Opravili jsme i chybu, při které se obrazovka po delší době na pozadí nenačetla.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.15</span></summary>
-    <ul><li>Oprava zamrzávání po odemknutí telefonu. Oznámení od PointJar se už neukazuje v systémovém okně, které na některých telefonech s Androidem přestalo reagovat na klepnutí a appku bylo třeba vypnout. Popup je teď součástí appky a zavřeš ho tlačítkem i gestem zpět. Když se appka otevře dřív, než telefonu naběhne připojení, načtení se zkusí znovu dvakrát místo jednou.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.14</span></summary>
-    <ul><li>Další oprava zamrzávání. Když se appka otevřela dřív, než telefonu naběhlo připojení, načtení selhalo a obrazovka zůstala stát, dokud jsi appku nerestartoval. Teď to appka po chvíli sama zkusí znovu a obrazovka se načte bez zásahu. Opakuje se jen načítání údajů, ne zápis, takže nahlášený úkol ani schválení se tím nemohou zapsat dvakrát.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.13</span></summary>
-    <ul><li>Oprava zamrzávání. Když appka zůstala dlouho otevřená na pozadí, po návratu se obrazovka občas nenačetla a pomohl až restart. Přihlášení se teď obnoví dřív, než si appka řekne o data, a když se to přesto nepovede, zkusí to sama ještě jednou. Záložky Rodič a Nastavení se po návratu z pozadí obnoví stejně jako dětská obrazovka, takže hned vidíš aktuální stav. Načítání má i časový limit, aby appka při slabém spojení nepřestala reagovat.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.12</span></summary>
-    <ul><li>Zvaní do rodiny je nově v jednom bloku a v pořadí, v jakém o tom člověk přemýšlí: koho přidáváš, u dítěte i které, a teprve potom jestli mu pošleš kód nebo e-mail. U nového dítěte appka rovnou vysvětlí, proč je potřeba e-mail — kódu se jméno dítěte přiřadit nedá. Výběr dítěte se ukáže vždy, když rodina nějaké má. U více dětí drží kruhy stejnou velikost a popisy záložek ustoupí ikonám, aby se vše vešlo.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.11</span></summary>
-    <ul><li>U více dětí je na kruhu každého vidět, kolik úkolů a žádostí mu čeká na schválení — i když právě není vybrané. Karta se zůstatkem nese jméno dítěte a pruh poměru ukazuje i body, nejen počet úkolů. V Rodině jsme uklidili Členy a Nastavení: tiché hodiny mají vlastní tlačítko Uložit, odebrání přístupu se ptá na potvrzení a dítě s vlastním účtem pozveš e-mailem přímo v Nastavení.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.10</span></summary>
-    <ul><li>Tiché hodiny už platí na všechny notifikace, nejen na připomínky. V nastaveném okně přijde zpráva potichu, bez zvuku a bez rozsvícení obrazovky, a ráno ji najdeš jako každou jinou. Odhlášení z účtu je teď úplné. Jméno a e-mail doplní telefon sám. Přepínač dětí je výraznější: vybrané dítě poskočí, nevybrané jsou jen obrysem. Hláška u špatného kódu se ukáže tam, kde klepneš.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.9</span></summary>
-    <ul><li>Dvojité klepnutí na Přidat dítě už nezaloží dvě děti se stejným jménem. Dokud se zápis dokončuje, další klepnutí se zahodí — platí to pro úkoly, odměny, body i členy rodiny. Když se data nepodaří načíst, aplikace to teď sama nahlásí podpoře, takže o výpadku víme dřív, než nám napíšete. Aktualizovali jsme také zásady ochrany soukromí a podmínky použití, účinné od 12. 9. 2026.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.8</span></summary>
-    <ul><li>Opravili jsme chybu, kdy obrazovka Dítě tvrdila, že rodina nemá dítě, přestože ho má. Stávalo se to tehdy, když se data nepodařilo načíst. Teď aplikace rozezná výpadek od prázdného seznamu a ukáže hlášku s tlačítkem Zkusit znovu. Bublina s nápovědou už nepřekrývá poslední řádek textu.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.7</span></summary>
-    <ul><li>V historii dítěte teď přibude i úkol nebo odměna, kterou rodič neuznal. Oslava za schválenou odměnu se spustí hned, i když máte aplikaci otevřenou. Vibrace jsou silnější a pro každou událost jiné, vibruje už i obrazovka rodiče. Oslavy mají nové animace a body se na kartě přepočítají. Kdo má v telefonu zapnuté omezení pohybu, dostane oslavu bez létajících částic. Když si dítě zruší účet, rodiče dostanou zprávu a v Členech je to označené.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.6</span></summary>
-    <ul><li>Když dítě klepne na úkol omylem, teď ho umí vzít zpět. Stejně tak žádost o odměnu. Při výměně odměny přibylo potvrzení, aby se body neutratily náhodou. Rodiny s více dětmi přepínají děti kruhovými avatary ve spodním pruhu. Záložka Lidé se teď jmenuje Členové. Úvod po založení rodiny je kratší a listuje se. Důležitá oznámení vidíte přímo v aplikaci. Opravili jsme zamrznutí obrazovky po prvním přihlášení.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.5</span></summary>
-    <ul><li>Každé dítě má teď opravdu své: když pozvete druhé dítě e-mailem, dostane vlastní profil i vlastní body. Při zvaní vidíte, které děti jsou volné a kdy vznikne nové. Uvítací obrazovka je kratší, studie jsou v rozbalovači Co na to výzkum. Když něco nevyjde, chybu uvidíte přímo u tlačítka. Když člen opustí rodinu, ostatní dostanou upozornění. Přejmenování dítěte se projeví všude.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.4</span></summary>
-    <ul><li>Rodina roste s vámi: druhý rodič má stejná práva jako zakladatel, dětí může být víc a přepínáte se mezi nimi. Správa rodiny je v záložce Rodina: vidíte stav pozvánek, pošlete je znovu nebo zrušíte, dítě lze z rodiny odebrat (historie zůstává). Notifikace podle kategorií, tiché hodiny připomínek a archiv notifikací v aplikaci. Potvrzení Zapsat body? při přímém zápisu, rezervované body při čekající odměně, vlastní jméno člena. Uvítací e-mail přijde až po vstupu do rodiny.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.3</span></summary>
-    <ul><li>Rodič a Rodina: role s plnými právy se jmenuje Rodič, správa rodiny je v záložce Rodina. Při zakládání rodiny přidáte najednou víc dětí, každé má vlastní řádek pro kód či pozvánku. Dítě lze z rodiny odebrat v Rodina → Nastavení (historie zůstává). Když poslední rodič odejde, ten, kdo správu přebírá, dostane upozornění. Jasnější hlášky při selhání kódu, opravené texty při přihlášení, demo ukazuje dvě děti.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.2</span></summary>
-    <ul><li>Rodina roste s vámi: druhý rodič má stejná práva jako zakladatel a dětí může být víc, mezi nimi se přepínáte. Pozvánky: v seznamu lidí vidíte, zda pozvaný potvrdil, pozvánku pošlete znovu nebo zrušíte; kdo se přihlásí bez kódu, požádá rodinu jedním klepnutím. Kód platí 7 dní. Notifikace po kategoriích, tiché hodiny připomínek, archiv notifikací, potvrzení „Zapsat body?“ při přímém zápisu, rezervované body u čekající odměny, vlastní jméno člena.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.5.0</span></summary>
-    <ul><li>Co je ve vydání:</li><li>• notifikace pro celou rodinu: cíl dosažen, nový level, nový člen (i divák); připomínky rodičům na čekající schválení po 4, 10 a 18 hodinách</li><li>• archiv notifikací „Co se stalo naposledy&quot; na obrazovce dítěte a rodiče, celá rodina v Admin → Změny</li><li>• pozvánka e-mailem s potvrzením; odkaz z e-mailu otevře appku (Universal Links / App Links)</li><li>• písmo Baloo 2 místo Fredoky (chyběly č ľ ť ď ň ř ě ů), ikona sjednocená s iOS</li><li>• časové pásmo rodiny z telefonu rodiče, „dnes&quot; a denní limity od stejné půlnoci jako DB</li><li>• odznak a lišta notifikací se čistí při otevření appky</li><li>• aktualizovaný návod a právní texty (účinnost 7. 9. 2026)</li><li>• bezpečnostní opravy</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.4.0</span></summary>
-    <ul><li>Dítě si vybírá vlastního avatara ze 40 postaviček, rodič ho může změnit.</li><li>Úkoly jsou v kategoriích, které se rozbalují klepnutím.</li><li>Po založení rodiny appka pomůže přidat dítě, druhého rodiče a diváka: kódem nebo e-mailem účtu, který se po přihlášení připojí sám.</li><li>Pozvánka má odkaz ke stažení a kód se na novém zařízení vyplní sám.</li><li>Nová obrazovka Proč vznikl PointJar se studiemi za úkoly a odměnami.</li><li>Lepší zobrazení při velkém písmu, podpora na každé obrazovce.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.3.3</span></summary>
-    <ul><li>Hravější obrazovka dítěte a rychlejší cesta k tomu, co se děje.</li><li>- Džbán, který se opravdu plní: při připsání bodů hladina vyskočí a pružně se usadí. Číslo zůstatku se přepočítá, čtverečky úkolů a karty odměn poskočí.</li><li>- Jemné vibrace při klepnutí, při připsání bodů a při velké oslavě.</li><li>- Školní výzva: přivítání při prvním otevření, odlišený pás s postupem a trvalý odznak po splnění.</li><li>- Klepnutí na notifikaci nebo na tečku otevře správnou obrazovku a zvýrazní, čeho se týká.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.3.2</span></summary>
-    <ul><li>Školní výzva: od 8. do 30. září sbírej splněné úkoly přímo na obrazovce dítěte a získej medaili.</li><li>- Opravena chyba, kdy se po návratu na obrazovku dítěte nebo rodiče zobrazila karta „Něco se pokazilo&quot; místo obsahu.</li><li>- Spolehlivější hlášení chyb: pokud se přece něco stane, zpráva nám přijde i po restartu aplikace.</li><li>Děkujeme všem, kdo chybu nahlásili.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Verze 1.3.1</span></summary>
-    <ul><li>Opravná verze.</li><li>- Opravena chyba, kdy se po návratu na obrazovku dítěte nebo rodiče zobrazila karta „Něco se pokazilo&quot; místo obsahu.</li><li>- Spolehlivější hlášení chyb: pokud se přece něco stane, zpráva nám přijde i po restartu aplikace.</li><li>Děkujeme všem, kdo chybu nahlásili.</li></ul>
-  </details></div>
-<div data-lang="de">
-  <div class="card hero">
-    <h2>Was sich in welcher Version geändert hat</h2>
-    <p>Wir verbessern die App laufend.</p>
-  </div>
-  <div class="card novinky">
-    <span class="verzia">Version 1.7.10</span> <span class="stav">Im App Store und bei Google Play</span>
-    <ul><li>Dein Kind hat sofort etwas, worauf es sparen kann. Nach dem Anlegen der Familie und den ersten Punkten wählst du eine erste Belohnung aus oder fügst eine eigene hinzu. Das Ziel deines Kindes kannst du jetzt auch selbst festlegen, ändern oder entfernen, in der Karte Belohnungen im Tab Punkte. Fehlerbehebungen und mehr Stabilität.</li></ul>
-  </div>
-  <h2 class="starsieNadpis">Ältere Versionen</h2>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.7.9</span></summary>
-    <ul><li>Nach dem Anlegen der Familie gibst du deinem Kind die ersten Punkte mit einem Tipp, gleich auf dem letzten Bildschirm der Einrichtung. Das Glas ist nicht mehr leer und du siehst sofort, wie das Vergeben von Punkten funktioniert. Die App kommt mit kurzen Verbindungsabbrüchen besser zurecht. Fehlerbehebungen und mehr Stabilität.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.7.8</span></summary>
-    <ul><li>Festliche Ideen für Aufgaben und Belohnungen im Katalog, ein winterlicher Empfang und Feiern. Deutlichere Schaltflächen und Schalter. Stellst du eine Erinnerung spät am Abend ein, weist die App darauf hin, dass sie auch in den Ruhezeiten mit Ton kommt. Die Anleitung erklärt, was zu tun ist, wenn Android Mitteilungen zum Akkusparen verzögert. Schaltflächen in unseren E-Mails öffnen direkt die App. Fehlerbehebungen und mehr Stabilität.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.7.7</span></summary>
-    <ul><li>Weniger Mitteilungen: mehrere kurz nacheinander gemeldete oder bestätigte Aufgaben kommen jetzt in einer Mitteilung, und die Abenderinnerung kommt nur, wenn sie hilft. Unter Mein Konto gibt es die neue Karte E-Mails, dort schaltest du Tipps, die Sonntagszusammenfassung und Mails über neue Mitglieder einzeln ein oder aus. Kinder aktivieren Mitteilungen direkt im Verlauf. Lädt etwas nicht, schreibst du uns sofort. Links aus dem Web öffnen direkt die App. Fehlerbehebungen und mehr Stabilität.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.7.6</span></summary>
-    <ul><li>Aufgaben öffnest du mit einem Tipp auf die ganze Zeile, und Kinder sehen sofort, wie viele Punkte sie heute schon gesammelt haben. Hinweise und Beschriftungen sind dank höherem Kontrast besser lesbar. Ohne Verbindung sagt die App klar, dass du offline bist. Auf dem iPhone mit iOS 26 haben jetzt auch Rollenwechsel, Mitteilungen und Verlauf den Glas-Look, und der Tagestitel bleibt beim Scrollen oben. Fehlerbehebungen und mehr Stabilität.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.7.5</span></summary>
-    <ul><li>Eltern sehen im Tab Punkte jetzt das Ziel des Kindes und den Fortschritt. Reichen die Punkte, kannst du die Belohnung selbst vergeben, auch wenn dein Kind die App nicht nutzt. Neue Abend-Erinnerung ans Eintragen der Punkte: nur wenn du willst, zur passenden Uhrzeit; Kinder bekommen nichts. Trägst du Punkte für ein Kind ein, zeigt die App, wie es einen eigenen Zugang bekommt: auf seinem Gerät oder auf diesem Handy. Fehlerbehebungen und mehr Stabilität.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.7.4</span></summary>
-    <ul><li>Die Karte „Probier es aus&quot; unter Freigeben kommt nach dem Ablehnen nicht mehr zurück und lässt sich mit einem Tipp abbrechen. Ein schnelles Doppeltippen löst keine Aktion mehr doppelt aus. Sind Benachrichtigungen aus, bietet die App sie jetzt auch auf dem iPhone zuverlässig an. Der Name des aktiven Tabs ist besser lesbar, und die Schritte zum Verbinden des Kindes passen zur App. Auf Android fragt die App nach weniger Berechtigungen. Fehlerbehebungen und mehr Stabilität.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.7.3</span></summary>
-    <ul><li>Der Laden des Kindes zeigt Belohnungen, für die die Punkte schon reichen, jetzt ganz oben mit dem Hinweis „Reicht schon&quot;. Nach einem Netzausfall lädt die App zuverlässiger von selbst, und Benachrichtigungen werden nach der Verbindung wieder eingeschaltet. Die Demo ohne Anmeldung meldet beim Beenden keine Fehler mehr, und der Link dazu ist auf der Anmeldeseite vollständig sichtbar. Fehlerbehebungen.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.7.2</span></summary>
-    <ul><li>Das Zuhause des Kindes beginnt jetzt mit dem Glas und der Schaltfläche „Was machst du heute?&quot;. Die gewählte Belohnung wird für jede bestätigte Aufgabe Stück für Stück aufgedeckt. Beim Halten zum Abgeben einer Aufgabe gibt es klare Rückmeldung. Eltern können beim Ablehnen einen Grund angeben. Nach dem Anlegen der Familie hilft die App, dem Kind Zugang zu geben. Neu: sonntägliche Wochenübersicht für Eltern, wahlweise per E-Mail. Bessere Lesbarkeit im dunklen Modus und Fehlerbehebungen.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.7.1</span></summary>
-    <ul><li>Das Anlegen der Familie ist geradliniger: der Name des Elternteils wird mit dem Vornamen vorausgefüllt, bei mehreren Kindern sagt die App, wenn eines nicht hinzugefügt werden konnte, und beim Hinzufügen eines weiteren Mitglieds fragt sie zuerst, ob du den Code notiert hast. Bildschirmtitel springen nicht mehr auf zwei Zeilen, Hinweise verschwinden, sobald du dich auskennst, und ab vier Kindern brechen die Kacheln sauber um. Zuverlässigeres Abmelden und Fehlerbehebungen.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.7.0</span></summary>
-    <ul><li>Die App lädt zuverlässiger, wenn du zu ihr zurückkehrst, während sich das Netz noch verbindet. Bessere Darstellung bei großer Schrift und einfacheres Hinzufügen von Aufgaben und Belohnungen im Katalog. Bereit für iOS 27 und neue Android-Versionen. Fehlerbehebungen.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.6.10</span></summary>
-    <ul><li>Auf dem iPhone mit iOS 26 haben untere Leiste und Umschalter (Kind / Eltern / Familie, Katalog, Regeln, Vorzeichen) eine Glaslinse, die beim Wechsel sanft gleitet und den Inhalt darunter vergrößert. Nach der letzten Entscheidung beim Freigeben verschwindet die Karte; es bleibt Alles erledigt mit der Liste Heute entschieden, in der sich eine Entscheidung 24 Stunden lang zurücknehmen lässt. Android: kleinere, schnellere App dank Codeoptimierung. Fehlerbehebungen.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.6.9</span></summary>
-    <ul><li>Auf iPad, Tablet und Mac nutzt die App zwei Spalten: Tabs in einer Seitenleiste, Listen neben Übersichten und die Details eines Familienmitglieds als Panel rechts. Mit Tastatur gibt es Kurzbefehle: Cmd+1 bis 5 wechseln die Tabs, Tab die Ansicht Eltern/Kind, Enter und Delete entscheiden beim Freigeben, Pfeile blättern Karten und Z macht eine Entscheidung rückgängig; Cmd gedrückt halten zeigt die Übersicht. Auf Android hat die Benachrichtigung ein Symbol in App-Farbe. Fehlerbehebungen.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.6.8</span></summary>
-    <ul><li>Dunkelmodus: im Konto Hell, Dunkel oder Wie System wählen. Eltern haben einen neuen Tab Verlauf wie das Kind, nach Tagen und mit abgelehnten Aufgaben, dort lassen sich Sprachnachrichten abspielen und löschen. Karten beim Freigeben lassen sich leichter wischen. Der Startbildschirm hat eine Option für ein Kind mit eigenem Konto. Läuft die Anmeldung ab, führt die App direkt zur Anmeldung. Fehlerbehebungen.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.6.7</span></summary>
-    <ul><li>Das Zuhause des Kindes als Storys: jede heutige Aufgabe füllt den Bildschirm, gedrückt halten meldet sie erledigt, am Ende der Krug mit dem Ziel. Freigeben ist einfacher: eine Hauptaktion, mehrere Aufgaben auf einmal, 24 Stunden widerrufbar. Sprachnachrichten zu Aufgaben, Eltern antworten per Sprache. Eltern melden Aufgaben für das Kind auch am Handy. Elternsperre. Neue Anleitung mit Bildern. Unter Familie freiwilliger Beitrag. Große Schrift und Screenreader. Fehlerbehebungen.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.6.6</span></summary>
-    <ul><li>Freigeben ist einfacher: eine Hauptaktion pro Karte, mehrere Aufgaben per Link auf einmal, Entscheidungen lassen sich 24 Stunden widerrufen, auch nach dem Schließen der App. Sprachnachrichten: das Kind nimmt eine Nachricht zur Aufgabe auf, die Eltern antworten sofort per Sprache, löschen möglich. Eltern melden am Handy Aufgaben für das Kind wie am Tablet. Ansicht Kind / Eltern / Familie auf jedem Tab, Elternsperre, schwebender Button Eintragen. Große Schrift und Screenreader. Fehlerbehebungen.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.6.5</span></summary>
-    <ul><li>Sprachnachrichten: Ein Kind kann zu einer Aufgabe eine kurze Nachricht aufnehmen, die Eltern hören sie beim Freigeben und antworten per Sprache. Die Ansicht Kind / Eltern / Familie wechselt die Pille oben rechts; Eltern geben alle wartenden Aufgaben auf einmal frei. Symbole für Aufgaben und Belohnungen wählst du aus einem Raster nach Themen. Jede Aktion der Eltern wird bestätigt. Optionale Elternsperre per Face ID oder Fingerabdruck. Absturz beim Aufnehmen einer Sprachnachricht behoben.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.6.4</span></summary>
-    <ul><li>Sprachnachrichten: Ein Kind kann zu einer Aufgabe eine kurze Nachricht aufnehmen, die Eltern hören sie beim Freigeben und antworten per Sprache. Die Ansicht Kind / Eltern / Familie wechselt die Pille oben rechts; Eltern geben alle wartenden Aufgaben auf einmal frei. Symbole für Aufgaben und Belohnungen wählst du aus einem Raster nach Themen. Jede Aktion der Eltern wird bestätigt. Optionale Elternsperre per Face ID oder Fingerabdruck. Seitenleiste auf dem iPad quer, Glasleiste in iOS 26. Weitere Fehlerbehebungen.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.6.3</span></summary>
-    <ul><li>Sprachnachrichten: Ein Kind kann zu einer Aufgabe eine kurze Nachricht aufnehmen, die Eltern hören sie beim Freigeben und antworten ebenfalls per Sprache. Die Aufgabenmünzen auf Start zeigen jetzt den Namen, und nach dem Antippen wählt das Kind, ob es die Aufgabe sofort oder mit Nachricht sendet. Die Ansicht Kind / Eltern / Familie wechselt die Pille oben rechts. Eltern können alle wartenden Aufgaben auf einmal freigeben. Seitenleiste auf dem iPad im Querformat und am Mac, Glasleiste in iOS 26. Einfacherer Zugang für das Kind. Weitere Fehlerbehebungen.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.6.2</span></summary>
-    <ul><li>Neues Design: eine untere Leiste mit vier Reitern für das Kind (Start, Aufgaben, Laden, Verlauf) und die Eltern (Freigeben, Punkte, Katalog, Familie). Start mit Glas und Aufgabenmünzen, Freigaben als Kartenstapel mit Rückgängig, Schnellpunkte mit zwei Tipps. Einfacheres Hinzufügen von Familienmitgliedern und Kindern. Android: Anmeldefehler behoben, nach dem die App die Familie nicht sah. Weitere Fehlerbehebungen.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.6.1</span></summary>
-    <ul><li>Fehlerbehebungen und kleine Verbesserungen im Reiter Familie.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.6.0</span></summary>
-    <ul><li>Neuer Reiter Familie: alle Mitglieder an einem Ort mit Rolle und Zugangsstatus. Mitglied hinzufügen sind drei Fragen: wer, Name und wie die Person in die App kommt. Ein Kind kann ein eigenes Handy, ein gemeinsames Tablet oder vorerst nichts haben. Ein Code gehört einem Mitglied und zeigt vor dem Beitritt, welcher Familie du als wer beitrittst. Zugang lässt sich pausieren und zurückgeben. Der letzte Elternteil übergibt die Familie beim Verlassen. Neue Anleitung. Fehlerbehebungen.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.28</span></summary>
-    <ul><li>Sicherheitskorrekturen. Das Änderungsprotokoll in den Familieneinstellungen ist leichter lesbar. Das Mitteilungsarchiv zeigt erledigte Wünsche nicht mehr als wartend an, und wenn nichts wartet, sagt die App das klar. Die Hilfe-Blase weicht beim Scrollen aus und verdeckt keine Schaltflächen mehr.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.27</span></summary>
-    <ul><li>Sicherheitskorrekturen. Das Änderungsprotokoll in den Familieneinstellungen ist leichter lesbar. Das Mitteilungsarchiv zeigt erledigte Wünsche nicht mehr als wartend an, und wenn nichts wartet, sagt die App das klar. Die Hilfe-Blase weicht beim Scrollen aus und verdeckt keine Schaltflächen mehr.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.26</span></summary>
-    <ul><li>Gemeldete Aufgaben und Belohnungswünsche bestätigst du direkt aus der Mitteilung: die Schaltflächen Genehmigen, Ablehnen und Später gibt es auch auf der Apple Watch und auf Wear OS Uhren, du musst das Handy nicht herausholen. Ein Kind mit gekoppeltem Tablet erscheint nicht mehr als nicht angemeldet. Auf dem Tablet im Querformat passen Belohnungsshop, Einrichtung und Feier. Familie verlassen und Konto löschen funktionieren zuverlässig.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.25</span></summary>
-    <ul><li>Serien-Boni sagen dir jetzt, wo du stehst: unter der Aufgabe siehst du, wie viele Tage du schon hast und wie viele noch fehlen, und sobald du den Bonus erreichst, pulsiert das Kästchen. Ein Tippen ohne Anspruch schickt den Eltern keine Anfrage mehr, die sie ohnehin ablehnen würden. Eine Serie lässt sich auch aus bestimmten Aufgaben zählen, so misst der Bewegungsbonus wirklich Bewegung. Der Kinderbildschirm zeigt nicht mehr dasselbe doppelt, und das Mitteilungsarchiv ist in deiner Sprache. Das Feld Schreib uns hat Abstand zum Rand.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.24</span></summary>
-    <ul><li>Serien-Boni sagen dir jetzt, wo du stehst: unter der Aufgabe siehst du, wie viele Tage du schon hast und wie viele noch fehlen, und sobald du den Bonus erreichst, pulsiert das Kästchen. Ein Tippen ohne Anspruch schickt den Eltern keine Anfrage mehr, die sie ohnehin ablehnen würden. Der Kinderbildschirm zeigt nicht mehr dasselbe doppelt, und das Mitteilungsarchiv ist endlich in der Sprache, die du in der App eingestellt hast. Das Feld Schreib uns hat Abstand zum Rand, und die Schaltflächen am Ende des Hinzufügens haben wieder normale Breite.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.23</span></summary>
-    <ul><li>Das Hinzufügen eines Familienmitglieds ist jetzt ein Assistent: eine Frage nach der anderen - wen du hinzufügst, welches Kind, ob es ein eigenes Handy bekommt oder euer gemeinsames Tablet nutzt, und wie du ihm den Code gibst. Keine deaktivierten Schaltflächen ohne Erklärung und nur noch eine Stelle zum Hinzufügen eines Kindes statt drei. Ein Konto ohne Zugang ist keine Sackgasse mehr - es führt zu Mein Konto, und das Verlassen der Familie genügt zu bestätigen. Die Anleitung ist in acht Situationen gegliedert.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.22</span></summary>
-    <ul><li>Die Anleitung in der App ist von Kapiteln auf Situationen umgestellt: acht Themen danach, was du gerade brauchst - von der Installation über das Verbinden des Kindertelefons und das Hinzufügen des zweiten Elternteils bis zum normalen Alltag mit Punkten und zur Fehlersuche. Die häufigen Fragen bleiben, die übrigen Antworten stehen direkt bei der passenden Situation. Außerdem haben wir einen Absatz korrigiert, der auf manchen Telefonen nicht in seine Karte passte.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.21</span></summary>
-    <ul><li>Auf einem gemeinsamen Tablet löscht das Öffnen der App durch ein Kind nicht mehr die Benachrichtigung des Geschwisters – nur die des angemeldeten Kindes verschwinden, auch nach komplettem Schließen. Die Anleitung in der App erklärt das Verbinden eines Kindergeräts ohne Konto und PINs bei mehreren Kindern auf einem Gerät. Sicherheitskorrekturen und kleine Verbesserungen.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.20</span></summary>
-    <ul><li>Auf einem Tablet, das sich mehrere Kinder teilen, tragen Benachrichtigungen den Namen des Kindes und jedes Kind sieht nur seine eigenen letzten Ereignisse. Ein Tipp auf die Benachrichtigung wechselt zum richtigen Kind, auch bei Eltern. Eltern können unter Familie → Einstellungen eine PIN setzen: auf dem gemeinsamen Gerät öffnet sich das Konto erst nach der Eingabe. Bestätigungen bleiben bei offener Tastatur sichtbar und bei den Geräten der Kinder ist klar, wer angemeldet ist.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.19</span></summary>
-    <ul><li>Ein Tipp auf eine Aufgaben- oder Belohnungsbenachrichtigung wechselt zum richtigen Kind. Bestätigungen nach dem Senden einer Einladung und beim Bearbeiten eines Geräts sind auch bei geöffneter Tastatur sichtbar. Bei den Geräten der Kinder ist klar markiert, wer gerade angemeldet ist, und ein Gerät übernimmt Änderungen sofort beim Öffnen der App.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.18</span></summary>
-    <ul><li>Auf einem Tablet, das sich mehrere Kinder teilen, tragen Benachrichtigungen jetzt den Namen des Kindes und jedes Kind sieht nur seine eigenen letzten Ereignisse. Ein Tipp auf die Benachrichtigung wechselt zum richtigen Kind. Eltern können unter Familie → Einstellungen eine PIN setzen: auf dem gemeinsamen Gerät lässt sich das Kind dann nur nach Eingabe auswählen und bleibt nach dem Öffnen der App gesperrt, bis die PIN stimmt. Ohne PIN wechseln Kinder frei wie bisher.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.17</span></summary>
-    <ul><li>Kinder brauchen kein eigenes Konto mehr. Eltern erstellen unter Familie → Mitglieder einen Gerätecode, das Kind gibt ihn auf dem Startbildschirm unter Gerät eines Kindes verbinden ein und bleibt angemeldet. Mehrere Kinder teilen sich ein Tablet, ein Kind nutzt mehrere Geräte, Eltern trennen sie jederzeit. Kinder wechselst du über den Pfeil neben dem Namen oben. Sprache per Kürzel statt Flagge, aufgeräumter Anmeldebildschirm, Sprache und Farbe findest du in Mein Konto.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.16</span></summary>
-    <ul><li>Eine Version zu Sicherheit und Stabilität: Sicherheitskorrekturen und kleine Verbesserungen. Unter Android musst du dich nach einem Wechsel auf ein neues Telefon erneut anmelden. Behoben ist auch ein Fehler, bei dem ein länger im Hintergrund liegender Bildschirm nicht lud.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.15</span></summary>
-    <ul><li>Fehlerbehebung zum Einfrieren nach dem Entsperren des Telefons. Hinweise von PointJar erscheinen nicht mehr in einem Systemfenster, das auf manchen Android-Telefonen nicht mehr auf Tippen reagierte, sodass die App beendet werden musste. Der Hinweis ist jetzt Teil der App und lässt sich per Taste oder Zurück-Geste schließen. Öffnet sich die App, bevor die Verbindung steht, wird das Laden zweimal statt einmal wiederholt.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.14</span></summary>
-    <ul><li>Weitere Fehlerbehebung zum Einfrieren. Wurde die App geöffnet, bevor die Verbindung des Telefons stand, schlug das Laden fehl und der Bildschirm blieb stehen, bis die App neu gestartet wurde. Jetzt wartet die App kurz und versucht es selbst noch einmal, der Bildschirm lädt ohne Zutun. Wiederholt wird nur das Laden, nie das Speichern, damit nichts doppelt erfasst wird.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.13</span></summary>
-    <ul><li>Fehlerbehebung: Einfrieren. Blieb die App längere Zeit im Hintergrund geöffnet, wurde der Bildschirm nach der Rückkehr manchmal nicht geladen und nur ein Neustart half. Die App erneuert die Anmeldung jetzt, bevor sie Daten abruft, und versucht es bei einem Fehlschlag selbst noch einmal. Die Tabs Eltern und Einstellungen aktualisieren sich nach der Rückkehr aus dem Hintergrund wie der Kinderbildschirm. Das Laden hat zudem ein Zeitlimit, damit die App bei schwacher Verbindung nicht hängen bleibt.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.12</span></summary>
-    <ul><li>Das Einladen in die Familie steckt jetzt in einem einzigen Block, in der Reihenfolge, in der man darüber nachdenkt: wen du hinzufügst, bei einem Kind auch welches, und erst dann, ob du einen Code oder eine E-Mail schickst. Bei einem neuen Kind erklärt die App gleich, warum eine E-Mail nötig ist — ein Code kann den Namen des Kindes nicht mitnehmen. Die Kinderauswahl erscheint immer, wenn die Familie mindestens ein Kind hat. Bei mehreren Kindern behalten die Kreise ihre Größe.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.11</span></summary>
-    <ul><li>Bei mehreren Kindern zeigt jeder Kreis, wie viele Aufgaben und Anfragen auf deine Freigabe warten — auch bei nicht ausgewählten Kindern. Die Punktekarte trägt den Namen des Kindes, und der Verhältnisbalken zeigt Punkte, nicht nur die Anzahl. Wir haben auch Mitglieder und Einstellungen aufgeräumt: die Ruhezeiten haben einen eigenen Speichern-Knopf, das Entfernen des Zugangs fragt nach, und ein Kind mit eigenem Konto lädst du direkt in den Einstellungen ein.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.10</span></summary>
-    <ul><li>Die Ruhezeiten gelten jetzt für alle Mitteilungen, nicht nur für Erinnerungen. Im eingestellten Fenster kommt eine Nachricht lautlos an, ohne Ton und ohne den Bildschirm zu wecken, und liegt morgens bereit wie jede andere. Das Abmelden ist jetzt vollständig. Namen und E-Mail füllt das Telefon selbst aus. Die Kinderauswahl ist deutlicher. Die Meldung beim falschen Code erscheint dort, wo du getippt hast.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.9</span></summary>
-    <ul><li>Doppeltes Tippen auf Kind hinzufügen legt nicht mehr zwei Kinder mit demselben Namen an. Solange gespeichert wird, werden weitere Tipps ignoriert — das gilt auch für Aufgaben, Belohnungen, Punkte und Familienmitglieder. Wenn Daten nicht geladen werden können, meldet die App das jetzt selbst an den Support, so erfahren wir von einer Störung, bevor Sie uns schreiben. Außerdem haben wir Datenschutz und Nutzungsbedingungen aktualisiert, gültig ab 12. 9. 2026.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.8</span></summary>
-    <ul><li>Wir haben einen Fehler behoben, bei dem der Kind-Bildschirm behauptete, die Familie habe kein Kind, obwohl sie eines hat. Das passierte, wenn Daten nicht geladen werden konnten. Die App unterscheidet jetzt einen Fehler von einer leeren Liste und zeigt eine Meldung mit Erneut versuchen. Die Hilfe-Blase verdeckt nicht mehr die letzte Zeile.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.7</span></summary>
-    <ul><li>Im Verlauf des Kindes erscheint jetzt auch eine Aufgabe oder Belohnung, die ein Elternteil nicht anerkannt hat. Die Feier für eine genehmigte Belohnung startet sofort, auch bei geöffneter App. Vibrationen sind stärker und je nach Ereignis anders, auch der Elternbildschirm vibriert. Feiern haben neue Animationen, Punkte zählen auf der Karte hoch. Mit reduzierter Bewegung kommt die Feier ohne Partikel. Löscht ein Kind sein Konto, erfahren es die Eltern.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.6</span></summary>
-    <ul><li>Tippt ein Kind versehentlich auf eine Aufgabe, kann es das jetzt zurücknehmen. Ebenso eine Belohnungsanfrage. Beim Einlösen einer Belohnung fragen wir nach einer Bestätigung, damit keine Punkte aus Versehen ausgegeben werden. Familien mit mehreren Kindern wechseln über runde Avatare in der unteren Leiste. Der Tab Leute heißt jetzt Mitglieder. Die Einführung nach dem Anlegen der Familie ist kürzer. Wichtige Hinweise erscheinen direkt in der App.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.5</span></summary>
-    <ul><li>Jedes Kind hat jetzt wirklich sein eigenes: Ladet ihr ein zweites Kind per E-Mail ein, bekommt es ein eigenes Profil und eigene Punkte. Beim Einladen seht ihr, welche Kinder frei sind und wann ein neues entsteht. Der Willkommensbildschirm ist kürzer, die Studien stecken im Bereich Was die Forschung sagt. Klappt etwas nicht, erscheint der Fehler direkt am Button. Verlässt ein Mitglied die Familie, werden die anderen benachrichtigt.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.4</span></summary>
-    <ul><li>Die Familie wächst mit euch: Ein zweiter Elternteil hat dieselben Rechte wie der Gründer, es kann mehrere Kinder geben, ihr wechselt zwischen ihnen. Der Reiter Familie zeigt den Status der Einladungen, erneut senden, zurückziehen, Kind entfernen (Historie bleibt). Benachrichtigungen nach Kategorien, Ruhezeiten für Erinnerungen, Archiv in der App. Bestätigung Punkte eintragen? bei direkter Eingabe, reservierte Punkte bei wartender Belohnung. Willkommens-E-Mail erst nach dem Beitritt.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.3</span></summary>
-    <ul><li>Eltern und Familie: Die Rolle mit vollen Rechten heißt jetzt Elternteil, die Verwaltung liegt im Reiter Familie. Beim Anlegen der Familie fügt ihr gleich mehrere Kinder hinzu, jedes mit eigener Zeile für Code oder Einladung. Ein Kind lässt sich unter Familie → Einstellungen entfernen (Historie bleibt). Geht der letzte Elternteil, wird der Nachfolger benachrichtigt. Klarere Meldungen bei Code-Fehlern, korrigierte Anmeldetexte, die Demo zeigt zwei Kinder.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.2</span></summary>
-    <ul><li>Die Familie wächst mit: Ein zweiter Elternteil hat dieselben Rechte wie der Gründer, und es können mehrere Kinder dabei sein, zwischen denen ihr wechselt. Einladungen: In der Personenliste seht ihr, ob die Einladung bestätigt wurde, und könnt sie erneut senden oder zurückziehen; wer sich ohne Code anmeldet, bittet die Familie mit einem Tipp. Codes gelten 7 Tage. Benachrichtigungen nach Kategorien, Ruhezeiten, Archiv, Bestätigung „Punkte eintragen?“, reservierte Punkte, eigener Name.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.5.0</span></summary>
-    <ul><li>Das ist neu:</li><li>• Benachrichtigungen für die ganze Familie: Ziel erreicht, neues Level, neues Mitglied (auch Zuschauer); Erinnerungen an Eltern bei offenen Bestätigungen nach 4, 10 und 18 Stunden</li><li>• Benachrichtigungsarchiv „Was zuletzt passiert ist&quot; auf dem Kinder- und Elternbildschirm, ganze Familie unter Admin → Änderungen</li><li>• Einladung per E-Mail mit Bestätigung; der Link aus der E-Mail öffnet direkt die App (Universal Links / App Links)</li><li>• Schrift Baloo 2 statt Fredoka (č ľ ť ď ň ř ě ů fehlten), Symbol an iOS angeglichen</li><li>• Zeitzone der Familie vom Telefon des Elternteils; „heute&quot; und Tageslimits beginnen um dieselbe Mitternacht wie die Datenbank</li><li>• Badge und Benachrichtigungsleiste werden beim Öffnen der App geleert</li><li>• aktualisierte Anleitung und Rechtstexte (gültig ab 7. 9. 2026)</li><li>• Sicherheitskorrekturen</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.4.0</span></summary>
-    <ul><li>Kinder wählen ihren Avatar aus 40 Figuren, Eltern können ihn ändern.</li><li>Aufgaben sind in Kategorien, die sich per Tipp aufklappen.</li><li>Nach dem Anlegen der Familie hilft die App, Kind, zweiten Elternteil und Zuschauer hinzuzufügen: per Code oder Konto-E-Mail, die automatisch beitritt.</li><li>Einladungen enthalten einen Download-Link, der Code füllt sich am neuen Gerät selbst aus.</li><li>Neuer Bildschirm Warum es PointJar gibt, mit den Studien hinter Aufgaben und Belohnungen.</li><li>Bessere Darstellung bei großer Schrift.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.3.3</span></summary>
-    <ul><li>Verspielterer Kinderbildschirm, schnellerer Weg zum Geschehen.</li><li>- Das Glas füllt sich wirklich: Bei neuen Punkten springt der Pegel und federt ein. Der Kontostand zählt hoch, Kästchen und Belohnungskarten hüpfen.</li><li>- Sanfte Vibrationen beim Tippen, bei Punkten und bei großen Feiern.</li><li>- Schulstart-Challenge: Begrüßung beim ersten Start, eigene Fortschrittskarte, dauerhaftes Abzeichen.</li><li>- Ein Tipp auf eine Mitteilung oder den Punkt öffnet den passenden Bildschirm und hebt den Eintrag hervor.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.3.2</span></summary>
-    <ul><li>Schulstart-Challenge: Vom 8. bis 30. September erledigte Aufgaben direkt auf dem Kinderbildschirm sammeln und eine Medaille holen.</li><li>- Behoben: Beim Zurückkehren zum Kinder- oder Elternbildschirm erschien manchmal die Karte „Etwas ist schiefgelaufen&quot; statt des Inhalts.</li><li>- Zuverlässigere Fehlermeldungen: Falls doch etwas passiert, erreicht uns der Bericht auch nach einem Neustart der App.</li><li>Danke an alle, die den Fehler gemeldet haben.</li></ul>
-  </details>
-  <details class="card novinky">
-    <summary><span class="verzia">Version 1.3.1</span></summary>
-    <ul><li>Fehlerbehebung.</li><li>- Behoben: Beim Zurückkehren zum Kinder- oder Elternbildschirm erschien manchmal die Karte „Etwas ist schiefgelaufen&quot; statt des Inhalts.</li><li>- Zuverlässigere Fehlermeldungen: Falls doch etwas passiert, erreicht uns der Bericht auch nach einem Neustart der App.</li><li>Danke an alle, die den Fehler gemeldet haben.</li></ul>
-  </details></div>
 </main>
 <footer class="pata">
-  <div class="pataVnutro" data-lang="en">
-      <div class="pataZnacka"><a class="znacka" href="./"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
+  <div class="pataVnutro aktivny" data-lang="en">
+      <div class="pataZnacka"><a class="znacka" href="/"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
 <clipPath id="pata-en"><rect x="12.5" y="18.5" width="27" height="38" rx="6.5"></rect></clipPath>
 <rect x="12.5" y="34" width="27" height="26" fill="#FF5A1F" clip-path="url(#pata-en)"></rect>
 <rect x="11" y="17" width="30" height="41" rx="8" stroke="currentColor" stroke-width="3.5"></rect>
@@ -1338,95 +655,20 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
 <rect x="16.5" y="13.2" width="19" height="3" rx="1.5" fill="currentColor"></rect>
 </svg><span>PointJar</span></a><p>A family points game. Free, no ads, no tracking.</p></div>
       <div><h3>Pages</h3><ul>
-        <li><a href="./">Home</a></li>
-        <li><a href="./pribeh.html">Our story</a></li>
-        <li><a href="./podpora.html">Guide</a></li>
-        <li><a href="./novinky.html">What&#39;s new</a></li>
-        <li><a href="./testovanie.html">Test the app</a></li>
-        <li><a href="./podpor.html">Support the project</a></li>
-        <li><a href="./kontakt.html">Contact</a></li>
+        <li><a href="/">Home</a></li>
+        <li><a href="/pribeh.html">Our story</a></li>
+        <li><a href="/podpora.html">Guide</a></li>
+        <li><a href="/novinky.html">What&#39;s new</a></li>
+        <li><a href="/testovanie.html">Test the app</a></li>
+        <li><a href="/podpor.html">Support the project</a></li>
+        <li><a href="/kontakt.html">Contact</a></li>
       </ul></div>
       <div><h3>Legal</h3><ul>
-        <li><a href="./privacy.html">Privacy</a></li>
-        <li><a href="./terms.html">Terms</a></li>
-        <li><a href="./delete-account.html">Delete account</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/terms.html">Terms</a></li>
+        <li><a href="/delete-account.html">Delete account</a></li>
       </ul></div>
-      <p class="pataDrobne">© 2026 Matej Darovec · <a href="mailto:support@pointjar.app">support@pointjar.app</a></p>
-    </div>
-  <div class="pataVnutro" data-lang="sk">
-      <div class="pataZnacka"><a class="znacka" href="./"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
-<clipPath id="pata-sk"><rect x="12.5" y="18.5" width="27" height="38" rx="6.5"></rect></clipPath>
-<rect x="12.5" y="34" width="27" height="26" fill="#FF5A1F" clip-path="url(#pata-sk)"></rect>
-<rect x="11" y="17" width="30" height="41" rx="8" stroke="currentColor" stroke-width="3.5"></rect>
-<rect x="14.5" y="1.5" width="23" height="6" rx="3" fill="currentColor"></rect>
-<rect x="12" y="7" width="28" height="4.4" rx="2.2" fill="currentColor"></rect>
-<rect x="16.5" y="13.2" width="19" height="3" rx="1.5" fill="currentColor"></rect>
-</svg><span>PointJar</span></a><p>Rodinná hra o bodoch. Zadarmo, bez reklám a bez sledovania.</p></div>
-      <div><h3>Stránky</h3><ul>
-        <li><a href="./">Domov</a></li>
-        <li><a href="./pribeh.html">Príbeh</a></li>
-        <li><a href="./podpora.html">Návod</a></li>
-        <li><a href="./novinky.html">Čo pribudlo</a></li>
-        <li><a href="./testovanie.html">Testovanie</a></li>
-        <li><a href="./podpor.html">Podporiť projekt</a></li>
-        <li><a href="./kontakt.html">Kontakt</a></li>
-      </ul></div>
-      <div><h3>Právne</h3><ul>
-        <li><a href="./privacy.html">Zásady</a></li>
-        <li><a href="./terms.html">Podmienky</a></li>
-        <li><a href="./delete-account.html">Vymazať konto</a></li>
-      </ul></div>
-      <p class="pataDrobne">© 2026 Matej Darovec · <a href="mailto:support@pointjar.app">support@pointjar.app</a></p>
-    </div>
-  <div class="pataVnutro" data-lang="cs">
-      <div class="pataZnacka"><a class="znacka" href="./"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
-<clipPath id="pata-cs"><rect x="12.5" y="18.5" width="27" height="38" rx="6.5"></rect></clipPath>
-<rect x="12.5" y="34" width="27" height="26" fill="#FF5A1F" clip-path="url(#pata-cs)"></rect>
-<rect x="11" y="17" width="30" height="41" rx="8" stroke="currentColor" stroke-width="3.5"></rect>
-<rect x="14.5" y="1.5" width="23" height="6" rx="3" fill="currentColor"></rect>
-<rect x="12" y="7" width="28" height="4.4" rx="2.2" fill="currentColor"></rect>
-<rect x="16.5" y="13.2" width="19" height="3" rx="1.5" fill="currentColor"></rect>
-</svg><span>PointJar</span></a><p>Rodinná hra o bodech. Zdarma, bez reklam a bez sledování.</p></div>
-      <div><h3>Stránky</h3><ul>
-        <li><a href="./">Domů</a></li>
-        <li><a href="./pribeh.html">Příběh</a></li>
-        <li><a href="./podpora.html">Návod</a></li>
-        <li><a href="./novinky.html">Co přibylo</a></li>
-        <li><a href="./testovanie.html">Testování</a></li>
-        <li><a href="./podpor.html">Podpořit projekt</a></li>
-        <li><a href="./kontakt.html">Kontakt</a></li>
-      </ul></div>
-      <div><h3>Právní</h3><ul>
-        <li><a href="./privacy.html">Zásady</a></li>
-        <li><a href="./terms.html">Podmínky</a></li>
-        <li><a href="./delete-account.html">Smazat účet</a></li>
-      </ul></div>
-      <p class="pataDrobne">© 2026 Matej Darovec · <a href="mailto:support@pointjar.app">support@pointjar.app</a></p>
-    </div>
-  <div class="pataVnutro" data-lang="de">
-      <div class="pataZnacka"><a class="znacka" href="./"><svg viewBox="0 0 52 60" fill="none" aria-hidden="true">
-<clipPath id="pata-de"><rect x="12.5" y="18.5" width="27" height="38" rx="6.5"></rect></clipPath>
-<rect x="12.5" y="34" width="27" height="26" fill="#FF5A1F" clip-path="url(#pata-de)"></rect>
-<rect x="11" y="17" width="30" height="41" rx="8" stroke="currentColor" stroke-width="3.5"></rect>
-<rect x="14.5" y="1.5" width="23" height="6" rx="3" fill="currentColor"></rect>
-<rect x="12" y="7" width="28" height="4.4" rx="2.2" fill="currentColor"></rect>
-<rect x="16.5" y="13.2" width="19" height="3" rx="1.5" fill="currentColor"></rect>
-</svg><span>PointJar</span></a><p>Ein Familien-Punktespiel. Kostenlos, ohne Werbung, ohne Tracking.</p></div>
-      <div><h3>Seiten</h3><ul>
-        <li><a href="./">Start</a></li>
-        <li><a href="./pribeh.html">Geschichte</a></li>
-        <li><a href="./podpora.html">Anleitung</a></li>
-        <li><a href="./novinky.html">Was neu ist</a></li>
-        <li><a href="./testovanie.html">App testen</a></li>
-        <li><a href="./podpor.html">Projekt unterstützen</a></li>
-        <li><a href="./kontakt.html">Kontakt</a></li>
-      </ul></div>
-      <div><h3>Rechtliches</h3><ul>
-        <li><a href="./privacy.html">Datenschutz</a></li>
-        <li><a href="./terms.html">Bedingungen</a></li>
-        <li><a href="./delete-account.html">Konto löschen</a></li>
-      </ul></div>
-      <p class="pataDrobne">© 2026 Matej Darovec · <a href="mailto:support@pointjar.app">support@pointjar.app</a></p>
+      <p class="pataDrobne">© 2026 Matej Darovec · <a href="mailto:support@pointjar.app">support@pointjar.app</a><br><span class="pataJazyky"><a href="/novinky.html" hreflang="en" lang="en" data-volba-jazyka="en" aria-current="true">English</a> · <a href="/sk/novinky.html" hreflang="sk" lang="sk" data-volba-jazyka="sk">Slovenčina</a> · <a href="/cs/novinky.html" hreflang="cs" lang="cs" data-volba-jazyka="cs">Čeština</a> · <a href="/de/novinky.html" hreflang="de" lang="de" data-volba-jazyka="de">Deutsch</a></span></p>
     </div>
 </footer>
 
@@ -1556,7 +798,14 @@ if(ciel){document.querySelectorAll('[data-obchod-podla-telefonu]').forEach(funct
     var v=menu&&menu.querySelector('[data-kod]'); if(v) v.textContent=KODY[k]||'';
     polozky.forEach(function(b){b.setAttribute('aria-selected', String(b.dataset.k===volba));});
   }
+  // Stránka s vlastnou adresou pre každý jazyk: voľba jazyka je prechod na inú adresu.
+  var pevny=document.documentElement.getAttribute('data-jazyk'), subor=document.documentElement.getAttribute('data-subor')||'';
+  function prejdi(k){ if(k!==pevny) location.href=(k==='en'?'/':'/'+k+'/')+subor+location.hash; }
   function zvol(volba){
+    if(pevny){
+      try{if(volba==='auto')localStorage.removeItem(KLUC);else localStorage.setItem(KLUC,volba);}catch(e){}
+      ukazJazyk(pevny,volba); prejdi(volba==='auto'?prehliadac():volba); return;
+    }
     if(volba==='auto'){try{localStorage.removeItem(KLUC);}catch(e){} ukazJazyk(prehliadac(),'auto');}
     else{try{localStorage.setItem(KLUC,volba);}catch(e){} ukazJazyk(volba,volba);}
   }
@@ -1569,7 +818,12 @@ if(ciel){document.querySelectorAll('[data-obchod-podla-telefonu]').forEach(funct
   }
   var url=new URLSearchParams(location.search).get('lang');
   var ulozeny=null; try{ulozeny=localStorage.getItem(KLUC);}catch(e){}
-  if(url&&podporovane.indexOf(url)>-1) zvol(url);
+  // Odkazy na jazyky v pätke: bez uloženia by anglická adresa vrátila človeka do jeho jazyka.
+  [].forEach.call(document.querySelectorAll('[data-volba-jazyka]'),function(a){a.addEventListener('click',function(){
+    try{localStorage.setItem(KLUC,a.getAttribute('data-volba-jazyka'));}catch(e){}
+  });});
+  if(pevny) ukazJazyk(pevny, ulozeny!==pevny&&prehliadac()===pevny?'auto':pevny);
+  else if(url&&podporovane.indexOf(url)>-1) zvol(url);
   else if(ulozeny&&podporovane.indexOf(ulozeny)>-1) ukazJazyk(ulozeny,ulozeny);
   else ukazJazyk(prehliadac(),'auto');
 })();
