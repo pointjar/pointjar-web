@@ -496,8 +496,9 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
       <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">Confirm or Decline</h3><p>One tap on “✓ Confirm” or “Decline” decides. Swiping a card only moves between cards, it never decides.</p></div></div>
       <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Undoing</h3><p>Within 24 hours a decision can be undone with “↺ Undo decision”, even after closing the app. If the child has already spent the approved points, the app warns that the balance will go below zero.</p></div></div>
       <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Several tasks at once</h3><p>When at least three tasks are waiting, “Approve all tasks” appears below the stack. Reward requests are confirmed one by one.</p></div></div>
-      <div class="krokSit"><span class="znakSit">5</span><div><h3 class="navodPodnadpis">Voice reply</h3><p>Tap “Reply by voice”, record a reply and send it. The child gets it right away, even before a decision, so it can also be a question.</p></div></div>
-      <div class="krokSit"><span class="znakSit">6</span><div><h3 class="navodPodnadpis">Right from the notification</h3><p>A reported task’s notification has Approve, Decline and Later buttons. On iPhone, Face ID or the phone passcode is required before deciding; on Android the app opens.</p></div></div>
+      <div class="krokSit"><span class="znakSit">5</span><div><h3 class="navodPodnadpis">Praise</h3><p>After you confirm a task, one tap adds a short praise, for example “Done without any help”. The child sees it on Home and in History next to the points. It is optional.</p></div></div>
+      <div class="krokSit"><span class="znakSit">6</span><div><h3 class="navodPodnadpis">Voice reply</h3><p>Tap “Reply by voice”, record a reply and send it. The child gets it right away, even before a decision, so it can also be a question.</p></div></div>
+      <div class="krokSit"><span class="znakSit">7</span><div><h3 class="navodPodnadpis">Right from the notification</h3><p>A reported task’s notification has Approve, Decline and Later buttons. On iPhone, Face ID or the phone passcode is required before deciding; on Android the app opens.</p></div></div>
       </article>
       <article class="situacia" id="body" hidden>
       <div class="situaciaHlava"><span class="stitok">How to use PointJar</span><h2>⚡ Giving points</h2><p class="navodUvod">You can also give points yourself when you see something good, without the child reporting anything.</p></div>
@@ -511,9 +512,10 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
       <div class="situaciaHlava"><span class="stitok">How to use PointJar</span><h2>📋 Tasks, rewards and deductions</h2><p class="navodUvod">The catalog is shared by the whole family; points, goal and history belong to each child.</p></div>
       <div class="navodZabery"><img src="/assets/navod/en-katalog.webp" width="270" height="587" loading="lazy" alt="Catalog of tasks, rewards and deductions"></div>
       <div class="krokSit"><span class="znakSit">1</span><div><h3 class="navodPodnadpis">New task or deduction</h3><p>Catalog → Tasks or Deductions → “New behavior”: name, points (a minus means a deduction), an icon from the grid, a category and how many times a day it can be given.</p></div></div>
-      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">New reward</h3><p>Catalog → Rewards → “New reward”: name, price in points, an icon and optionally a photo from your phone.</p></div></div>
-      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">Editing and turning off</h3><p>Tap “Edit” on an item. “Turn off (hide from the list)” hides it from the children and from quick points; the history stays.</p></div></div>
-      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Who changes the catalog</h3><p>A parent. A viewer can only see it.</p></div></div>
+      <div class="krokSit"><span class="znakSit">2</span><div><h3 class="navodPodnadpis">For whom and when</h3><p>For each task, choose whether it is for all children or only some, and whether it applies every day, Monday to Friday, at the weekend or on days you pick. The child sees only their own tasks for today.</p></div></div>
+      <div class="krokSit"><span class="znakSit">3</span><div><h3 class="navodPodnadpis">New reward</h3><p>Catalog → Rewards → “New reward”: name, price in points, an icon and optionally a photo from your phone.</p></div></div>
+      <div class="krokSit"><span class="znakSit">4</span><div><h3 class="navodPodnadpis">Editing and turning off</h3><p>Tap “Edit” on an item. “Turn off (hide from the list)” hides it from the children and from quick points; the history stays.</p></div></div>
+      <div class="krokSit"><span class="znakSit">5</span><div><h3 class="navodPodnadpis">Who changes the catalog</h3><p>A parent. A viewer can only see it.</p></div></div>
       </article>
       <article class="situacia" id="pohlad" hidden>
       <div class="situaciaHlava"><span class="stitok">How to use PointJar</span><h2>👀 Switching views</h2><p class="navodUvod">The pill at the top right switches between the child’s view, Parent and Family.</p></div>
@@ -560,7 +562,7 @@ var w=document.createElement('div');w.className='video videoRam';w.appendChild(f
       </article>
       <article class="situacia" id="faq" hidden>
       <div class="situaciaHlava"><span class="stitok">How to use PointJar</span><h2>FAQ</h2></div>
-      <details><summary>We have several children, does that work?</summary><p>Yes. You can enter up to six when creating the family and add more any time in Family. Each child has their own points, goal and history; tasks and rewards are shared.</p></details>
+      <details><summary>We have several children, does that work?</summary><p>Yes. You can enter up to six when creating the family and add more any time in Family. Each child has their own points, goal and history; rewards are shared, and you choose who each task is for.</p></details>
       <details><summary>Does the level drop after a deduction or a reward?</summary><p>No. The level grows from all points ever earned and never drops. Deductions and rewards only lower the balance in the jar.</p></details>
       <details><summary>How many points can I take away per day?</summary><p>In total at most the daily cap from Family rules, and never below zero. A larger deduction is reduced automatically.</p></details>
       <details><summary>How does a child change their avatar?</summary><p>They tap their avatar next to the greeting on Home and pick a character. A parent changes it in Family after tapping the child.</p></details>
